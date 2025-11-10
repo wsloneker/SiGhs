@@ -1,0 +1,79 @@
+,Num Nodes,Generation Density,Weighted,True Hypothesis,H0 Rejection Percent,Num Simulations Complete
+0,100,0.1,Weighted,H0: Identical Graphs,0.0,100
+1,100,0.1,Weighted,H1: Density Lowered by 25%,0.0,100
+2,100,0.1,Weighted,H2: Density Lowered by 50%,6.0,100
+3,100,0.1,Weighted,H1: Maximum Lowered by 25%,0.0,100
+4,100,0.1,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+5,100,0.1,Unweighted,H0: Identical Graphs,0.0,100
+6,100,0.1,Unweighted,H1: Density Lowered by 25%,17.0,100
+7,100,0.1,Unweighted,H2: Density Lowered by 50%,43.0,100
+8,100,0.2,Weighted,H0: Identical Graphs,0.0,100
+9,100,0.2,Weighted,H1: Density Lowered by 25%,0.0,100
+10,100,0.2,Weighted,H2: Density Lowered by 50%,0.0,100
+11,100,0.2,Weighted,H1: Maximum Lowered by 25%,0.0,100
+12,100,0.2,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+13,100,0.2,Unweighted,H0: Identical Graphs,0.0,100
+14,100,0.2,Unweighted,H1: Density Lowered by 25%,0.0,100
+15,100,0.2,Unweighted,H2: Density Lowered by 50%,95.0,100
+16,100,0.3,Weighted,H0: Identical Graphs,0.0,100
+17,100,0.3,Weighted,H1: Density Lowered by 25%,0.0,100
+18,100,0.3,Weighted,H2: Density Lowered by 50%,0.0,100
+19,100,0.3,Weighted,H1: Maximum Lowered by 25%,0.0,100
+20,100,0.3,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+21,100,0.3,Unweighted,H0: Identical Graphs,0.0,100
+22,100,0.3,Unweighted,H1: Density Lowered by 25%,98.0,100
+23,100,0.3,Unweighted,H2: Density Lowered by 50%,93.0,100
+24,100,0.4,Weighted,H0: Identical Graphs,0.0,100
+25,100,0.4,Weighted,H1: Density Lowered by 25%,0.0,100
+26,100,0.4,Weighted,H2: Density Lowered by 50%,0.0,100
+27,100,0.4,Weighted,H1: Maximum Lowered by 25%,0.0,100
+28,100,0.4,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+29,100,0.4,Unweighted,H0: Identical Graphs,0.0,100
+30,100,0.4,Unweighted,H1: Density Lowered by 25%,100.0,100
+31,100,0.4,Unweighted,H2: Density Lowered by 50%,100.0,100
+32,100,0.5,Weighted,H0: Identical Graphs,0.0,100
+33,100,0.5,Weighted,H1: Density Lowered by 25%,0.0,100
+34,100,0.5,Weighted,H2: Density Lowered by 50%,0.0,100
+35,100,0.5,Weighted,H1: Maximum Lowered by 25%,0.0,100
+36,100,0.5,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+37,100,0.5,Unweighted,H0: Identical Graphs,0.0,100
+38,100,0.5,Unweighted,H1: Density Lowered by 25%,100.0,100
+39,100,0.5,Unweighted,H2: Density Lowered by 50%,99.0,100
+40,100,0.6,Weighted,H0: Identical Graphs,0.0,100
+41,100,0.6,Weighted,H1: Density Lowered by 25%,0.0,100
+42,100,0.6,Weighted,H2: Density Lowered by 50%,0.0,100
+43,100,0.6,Weighted,H1: Maximum Lowered by 25%,0.0,100
+44,100,0.6,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+45,100,0.6,Unweighted,H0: Identical Graphs,0.0,100
+46,100,0.6,Unweighted,H1: Density Lowered by 25%,100.0,100
+47,100,0.6,Unweighted,H2: Density Lowered by 50%,28.0,100
+48,100,0.7,Weighted,H0: Identical Graphs,0.0,100
+49,100,0.7,Weighted,H1: Density Lowered by 25%,0.0,100
+50,100,0.7,Weighted,H2: Density Lowered by 50%,0.0,100
+51,100,0.7,Weighted,H1: Maximum Lowered by 25%,0.0,100
+52,100,0.7,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+53,100,0.8,Weighted,H0: Identical Graphs,0.0,100
+54,100,0.8,Weighted,H1: Density Lowered by 25%,0.0,100
+55,100,0.8,Weighted,H2: Density Lowered by 50%,0.0,100
+56,100,0.8,Weighted,H1: Maximum Lowered by 25%,0.0,100
+57,100,0.8,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+58,200,0.1,Weighted,H0: Identical Graphs,0.0,100
+59,200,0.1,Weighted,H1: Density Lowered by 25%,0.0,100
+60,200,0.1,Weighted,H2: Density Lowered by 50%,2.0,100
+61,200,0.1,Weighted,H1: Maximum Lowered by 25%,0.0,100
+62,200,0.1,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+63,200,0.2,Weighted,H0: Identical Graphs,0.0,100
+64,200,0.2,Weighted,H1: Density Lowered by 25%,0.0,100
+65,200,0.2,Weighted,H2: Density Lowered by 50%,1.0,100
+66,200,0.2,Weighted,H1: Maximum Lowered by 25%,0.0,100
+67,200,0.2,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+68,200,0.3,Weighted,H0: Identical Graphs,0.0,100
+69,200,0.3,Weighted,H1: Density Lowered by 25%,0.0,100
+70,200,0.3,Weighted,H2: Density Lowered by 50%,0.0,100
+71,200,0.3,Weighted,H1: Maximum Lowered by 25%,0.0,100
+72,200,0.3,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
+73,200,0.4,Weighted,H0: Identical Graphs,0.0,100
+74,200,0.4,Weighted,H1: Density Lowered by 25%,0.0,100
+75,200,0.4,Weighted,H2: Density Lowered by 50%,0.0,100
+76,200,0.4,Weighted,H1: Maximum Lowered by 25%,0.0,100
+77,200,0.4,Weighted,H2: Maximum Weight Lowered by 50%,0.0,100
