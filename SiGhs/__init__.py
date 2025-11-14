@@ -1,5 +1,6 @@
-from .stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
-from .Pipeline import Pipeline
+from Pipeline import Pipeline
+from SiFt import SiFt
+from stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
 
 import bokeh.io
 import geckodriver_autoinstaller
@@ -21,7 +22,7 @@ geckodriver_autoinstaller.install()
 
 
 class SiGhs():
-    def __init__(self, g1, g2, sim=10**3, controlled=True,  metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=True, weight2=True, aligned_nodes=False, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, sim=10**3,  metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=True, weight2=True, aligned_nodes=False, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         self.ty = ty
         self.graph1 = self.process_graph(g1)
@@ -31,7 +32,6 @@ class SiGhs():
         self.sparse1 = False
         self.sparse2 = False
         self.aligned_nodes = aligned_nodes
-        self.controlled = controlled
         if not self.weight1:
             arr = self.networkx2ei(self.graph1)
             for i in range(0, arr.shape[1]):
@@ -70,43 +70,41 @@ class SiGhs():
         self.ne2 = self.graph2.number_of_edges()
         self.return_graphs = return_graphs
         self.sig_level = sig_level
-        self.num_samples = 500
-        self.og_mean_diff, self.og_sig_diff = self.get_feature_differences(self.graph1, self.graph2)
-    def graph2feat(self, g, num_samples):
-        n_nodes = g.number_of_nodes()
-        mu = [1.0 for i in range(0, n_nodes)]
-        Sigma = self.networkx2adj(g)
-        for i in range(0, n_nodes):
-            Sigma[i][i] = 1
-        feat = np.random.multivariate_normal(mu, Sigma, size=num_samples)
-        return feat
-    def feat_mean(self, feat1):
-        return np.mean(feat1, axis=0)
-    def feat_means(self, feat1, feat2):
-        return self.feat_mean(feat1), self.feat_mean(feat2)
-    def feat_corr(self, feat1):
-        s = set()
-        adj = np.zeros((feat1.shape[1], feat1.shape[1]))
-        for i in range(0, feat1.shape[1]):
-            for j in range(0, feat1.shape[1]):
-                if (i, j) not in s:
-                    res = abs(pearsonr(feat1[:, i], feat1[:, j])[0])
-                    adj[i][j] = res
-                    s.add((i, j))
-        return adj
-    def feat_corrs(self, feat1, feat2):
-        return self.feat_corr(feat1), self.feat_corr(feat2)
-    def adj_diff(self, adj1, adj2):
-        diff = adj1 - adj2
-        return diff
-    def get_feature_differences(self, g1, g2):
-        feat1 = self.graph2feat(g1, self.num_samples)
-        feat2 = self.graph2feat(g2, self.num_samples)
-        mn1, mn2 = self.feat_means(feat1, feat2)
-        s1, s2 = self.feat_corrs(feat1, feat2)
-        mean_diff = self.adj_diff(mn1, mn2)
-        sig_diff = self.adj_diff(s1, s2)
-        return mean_diff, sig_diff
+    # def graph2feat(self, g, num_samples):
+    #     n_nodes = g.number_of_nodes()
+    #     mu = [1.0 for i in range(0, n_nodes)]
+    #     Sigma = self.networkx2adj(g)
+    #     for i in range(0, n_nodes):
+    #         Sigma[i][i] = 1
+    #     feat = np.random.multivariate_normal(mu, Sigma, size=num_samples)
+    #     return feat
+    # def feat_mean(self, feat1):
+    #     return np.mean(feat1, axis=0)
+    # def feat_means(self, feat1, feat2):
+    #     return self.feat_mean(feat1), self.feat_mean(feat2)
+    # def feat_corr(self, feat1):
+    #     s = set()
+    #     adj = np.zeros((feat1.shape[1], feat1.shape[1]))
+    #     for i in range(0, feat1.shape[1]):
+    #         for j in range(0, feat1.shape[1]):
+    #             if (i, j) not in s:
+    #                 res = abs(pearsonr(feat1[:, i], feat1[:, j])[0])
+    #                 adj[i][j] = res
+    #                 s.add((i, j))
+    #     return adj
+    # def feat_corrs(self, feat1, feat2):
+    #     return self.feat_corr(feat1), self.feat_corr(feat2)
+    # def adj_diff(self, adj1, adj2):
+    #     diff = adj1 - adj2
+    #     return diff
+    # def get_feature_differences(self, g1, g2):
+    #     feat1 = self.graph2feat(g1, self.num_samples)
+    #     feat2 = self.graph2feat(g2, self.num_samples)
+    #     mn1, mn2 = self.feat_means(feat1, feat2)
+    #     s1, s2 = self.feat_corrs(feat1, feat2)
+    #     mean_diff = self.adj_diff(mn1, mn2)
+    #     sig_diff = self.adj_diff(s1, s2)
+    #     return mean_diff, sig_diff
     def process_graph(self, graph1, nn='unknown'):
         if isinstance(graph1, str): # see if the graph is a file
             graph1 = self.eifile2networkx(graph1, num_nodes=nn) # convert to networkx file if relevent
@@ -272,8 +270,6 @@ class SiGhs():
             p2 = list1[1, i]
             elist1.append((p1, p2))
         return elist1, list1
-        # return elist1
-    # def pipeline2g(self, instance1, list1, g1, weighted, direc, edge_weights, out_node):
     def pipeline2g(self, instance1, list1, g1, weighted):
         l1 = []
         l2 = []
@@ -489,18 +485,7 @@ class SiGhs():
         '''
         l1 = []
         l2 = []
-        # if self.weight1:
-        #     edge_weights1, out_node1 = self.weight_dict(self.graph1, self.dir1)
-        # else:
-        #     edge_weights1 = dict()
-        #     out_node1 = dict()
-        # if self.weight2:
-        #     edge_weights2, out_node2 = self.weight_dict(self.graph2, self.dir2)
-        # else:
-        #     edge_weights2 = dict()
-        #     out_node2 = dict()
         res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2, self.weight1, self.weight2) for sim in tqdm(range(self.sim)))
-        # res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2, self.weight1, self.weight2, self.dir1, self.dir2, edge_weights1, edge_weights2, out_node1, out_node2) for sim in tqdm(range(self.sim)))
         ct = 1
         tr_edge = []
         for el in res:
@@ -518,39 +503,41 @@ class SiGhs():
         df = pd.DataFrame(tr_edge, columns=['OG 1 Num Edges', 'OG 2 Num Edges', 'New 1 Num Edges', 'New 2 Num Edges'])
         df.to_csv(f'{self.file_name}EdgesPerRun.csv', index=False) # save dataframe
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
+        sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level)
+        sift.results()
         
-        res = Parallel(n_jobs=-1)(delayed(self.get_feature_differences)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        mn_cts = np.zeros((1, self.num_nodes))
-        sig_cts = np.zeros((self.num_nodes, self.num_nodes))
-        for i in range(0, self.sim):
-            mn = res[i][0]
-            sig = res[i][1]
-            for j in range(0, mn.shape[0]):
-                if mn[j] >= self.og_mean_diff[j]:
-                    mn_cts[0][j] += 1
-            for j in range(0, sig.shape[0]):
-                for k in range(0, sig.shape[1]):
-                    if sig[j][k] >= self.og_sig_diff[j][k]:
-                        sig_cts[j][k] += 1
-        mn_cts /= self.sim
-        sig_cts /= self.sim
-        lst = []
-        for i in range(0, mn_cts.shape[1]):
-            if mn_cts[0, i] <= self.sig_level:
-                s = 'Significant'
-            else:
-                s = 'Not Significant'
-            lst.append([i, mn_cts[0, i], s, self.og_mean_diff[i]])
-        pd.DataFrame(lst, columns=['Node', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}NodeSignificance.csv', index=False)
-        lst = []
-        for i in range(0, sig_cts.shape[0]):
-            for j in range(0, sig_cts.shape[1]):
-                if sig_cts[i, j] <= self.sig_level:
-                    s = 'Significant'
-                else:
-                    s = 'Not Significant'
-                lst.append([i, j, sig_cts[i, j], s, self.og_sig_diff[i][j]])
-        pd.DataFrame(lst, columns=['P1', 'P2', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}EdgeSignificance.csv', index=False)
+        # res = Parallel(n_jobs=-1)(delayed(self.get_feature_differences)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
+        # mn_cts = np.zeros((1, self.num_nodes))
+        # sig_cts = np.zeros((self.num_nodes, self.num_nodes))
+        # for i in range(0, self.sim):
+        #     mn = res[i][0]
+        #     sig = res[i][1]
+        #     for j in range(0, mn.shape[0]):
+        #         if mn[j] >= self.og_mean_diff[j]:
+        #             mn_cts[0][j] += 1
+        #     for j in range(0, sig.shape[0]):
+        #         for k in range(0, sig.shape[1]):
+        #             if sig[j][k] >= self.og_sig_diff[j][k]:
+        #                 sig_cts[j][k] += 1
+        # mn_cts /= self.sim
+        # sig_cts /= self.sim
+        # lst = []
+        # for i in range(0, mn_cts.shape[1]):
+        #     if mn_cts[0, i] <= self.sig_level:
+        #         s = 'Significant'
+        #     else:
+        #         s = 'Not Significant'
+        #     lst.append([i, mn_cts[0, i], s, self.og_mean_diff[i]])
+        # pd.DataFrame(lst, columns=['Node', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}NodeSignificance.csv', index=False)
+        # lst = []
+        # for i in range(0, sig_cts.shape[0]):
+        #     for j in range(0, sig_cts.shape[1]):
+        #         if sig_cts[i, j] <= self.sig_level:
+        #             s = 'Significant'
+        #         else:
+        #             s = 'Not Significant'
+        #         lst.append([i, j, sig_cts[i, j], s, self.og_sig_diff[i][j]])
+        # pd.DataFrame(lst, columns=['P1', 'P2', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}EdgeSignificance.csv', index=False)
         # self.met = self.flatten(self.met) # make sure the result is flattened to add to a dataframe
         results = [] # create dataframe
         for i in range(0, len(self.met)):
