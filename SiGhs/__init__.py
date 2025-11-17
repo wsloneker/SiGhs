@@ -1,6 +1,6 @@
-from Pipeline import Pipeline
-from SiFt import SiFt
-from stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
+from .Pipeline import Pipeline
+from .SiFt import SiFt
+from .stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
 
 import bokeh.io
 import geckodriver_autoinstaller
@@ -503,7 +503,7 @@ class SiGhs():
         df = pd.DataFrame(tr_edge, columns=['OG 1 Num Edges', 'OG 2 Num Edges', 'New 1 Num Edges', 'New 2 Num Edges'])
         df.to_csv(f'{self.file_name}EdgesPerRun.csv', index=False) # save dataframe
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level)
+        sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level, ty=self.ty, return_graphs=self.return_graphs)
         sift.results()
         
         # res = Parallel(n_jobs=-1)(delayed(self.get_feature_differences)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
@@ -586,19 +586,6 @@ class SiGhs():
                 # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
                 # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
                 s1.add_layout(s1.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
-                # s2 = iqplot.stripbox(data=curr, q="Difference", title="Perturbed Differences Boxplot", jitter=True, palette=pal)
-                # # boxplot of perturbed differences --> strip boxplot chosen to also directly convey all perturbed differences
-                # # this allows for visualization of ALL data
-                # # jitter allows for vertical spacing for easier visualization
-                # s2.vspan(
-                #     x=[self.og_difference],
-                #     line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
-                # )
-                # # create a solid orange line denoting the original graph between the two graphs so users can better visualize significance
-                # s2.vspan(
-                #     x=[v],
-                #     line_width=[2.5], line_color="#eaf900", legend_label=f'P-val', line_dash="dashed"
-                # )
                 # # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
                 # # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
                 # s2.add_layout(s2.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
@@ -637,7 +624,7 @@ class SiGhs():
                 fig1.savefig(f'{self.file_name}eCDF.png') 
                 plt.clf()
                 fig, ax = plt.subplots()
-                sns.histplot(data=curr, x='Difference', label='Difference Samples', ax=ax)
+                sns.histplot(data=curr, x='Difference', label='Perturbed Differences', ax=ax)
                 plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
                 plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
                 fig.legend()

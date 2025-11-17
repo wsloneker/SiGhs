@@ -1,4 +1,5 @@
-from .Helper import Helper
+
+from. Helper import Helper
 from .Formatter import Formatter
 from .RandomNetwork import RandomNetwork
 from .RandomSubnetwork import RandomSubnetwork

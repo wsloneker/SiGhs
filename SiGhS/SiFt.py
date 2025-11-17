@@ -1,4 +1,4 @@
-from stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
+from .stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
 
 import bokeh.io
 import geckodriver_autoinstaller
@@ -20,8 +20,10 @@ warnings.simplefilter('ignore')
 geckodriver_autoinstaller.install()
 
 class SiFt():
-    def __init__(self, g1, g2, og_diff='', preprocessed=True, sim=10**3, metric_calculation=network_portrait_divergence(weighted=True), weight1=True, weight2=True, file_name='', sig_level=0.05): 
+    def __init__(self, g1, g2, og_diff='', preprocessed=True, sim=10**3, metric_calculation=network_portrait_divergence(weighted=True), weight1=True, weight2=True, file_name='', sig_level=0.05, ty='bokeh', return_graphs=True): 
         super(SiFt, self).__init__()
+        self.ty = ty
+        self.return_graphs = return_graphs
         if not preprocessed:
             self.graph1 = self.process_graph(g1)
             self.graph2 = self.process_graph(g2)
@@ -288,107 +290,57 @@ class SiFt():
         vs2 = Parallel(n_jobs=-1)(delayed(self.graph_diff)(Gr2[i], self.graph1) for i in tqdm(range(self.num_nodes)))
         
         results = []
-        for i in range(0, self.num_nodes):
+        lst1 = []
+        lst2 = []
+        for i in tqdm(range(0, self.num_nodes)):
             og_diff1 = vs1[i]
             og_diff2 = vs2[i]
-            d1 = nd1[i]
-            d2 = nd2[i]
-            diff_diff1 = self.og_difference - og_diff1
-            diff_diff2 = self.og_difference - og_diff2
-            cat = 'Node Dropped from Graph 1'
-            if diff_diff1 > 0:
-                diffs1 = Parallel(n_jobs=-1)(delayed(self.graph_diff_diff)(self.graph1, self.ei1, d1, self.graph2, self.og_difference, diff_diff1) for sim in tqdm(range(self.sim)))
-                pval = np.sum(diffs1) / len(diffs1)
-                is_sig = pval <= self.sig_level
-            else:
-                pval = 'Untested; Difference Does Not Decrease'
-                is_sig = 'n/a'
-            results.append([pval, i, cat, is_sig, og_diff1, self.og_difference, diff_diff1])
-            cat = 'Node Dropped from Graph 2'
-            if diff_diff2:
-                diffs1 = Parallel(n_jobs=-1)(delayed(self.graph_diff_diff)(self.graph2, self.ei2, d2, self.graph1, self.og_difference, diff_diff2) for sim in tqdm(range(self.sim)))
-                pval = np.sum(diffs1) / len(diffs1)
-                is_sig = pval <= self.sig_level
-            else:
-                pval = 'Untested; Difference Does Not Decrease'
-                is_sig = 'n/a'
-            results.append([pval, i, cat, is_sig, og_diff2, self.og_difference, diff_diff2])
-        cols = ['p-val', 'Node', 'Dropped From Which Graph', 'Significant?', 'Difference of Node Dropped to Other OG', 'G1 vs G2 Difference', 'OG Difference Between Differences (OG - New)']
-        df = pd.DataFrame(results, columns=cols)
+            cat = 1
+            results.append([i, cat, og_diff1, self.og_difference, og_diff1 < self.og_difference])
+            cat = 2
+            results.append([i, cat, og_diff2, self.og_difference, og_diff2 < self.og_difference])
+        df = pd.DataFrame(results, columns=['Node', 'Node Masked from Which Graph?', 'Masked Node Graph vs Full Other Graph', 'Original Difference', 'New Difference Smaller than OG?'])
         df.to_csv(f'{self.file_name}NodesWhichSignificantlyContributeToDifference.csv', index=False) # save dataframe
         return df
-    def edge_significance_results(self):
-        Gr1 = Parallel(n_jobs=-1)(delayed(self.edge_mask)(self.graph1, self.ei1[0, i], self.ei1[0, i]) for i in tqdm(range(self.ei1.shape[1])))
-        Gr2 = Parallel(n_jobs=-1)(delayed(self.edge_mask)(self.graph2, self.ei2[0, i], self.ei2[0, i]) for i in tqdm(range(self.ei2.shape[1])))
-        vs1 = Parallel(n_jobs=-1)(delayed(self.graph_diff)(Gr1[i], self.graph2) for i in tqdm(range(self.ne1)))
-        vs2 = Parallel(n_jobs=-1)(delayed(self.graph_diff)(Gr2[i], self.graph1) for i in tqdm(range(self.ne2)))
-        
-        results = []
-        
-        for i in range(0, self.ne1):
-            p1 = self.ei1[0, i]
-            p2 = self.ei1[1, i]
-            og_diff1 = vs1[i]
-            d1 = 1
-            diff_diff1 = self.og_difference - og_diff1
-            cat = 'Edge Dropped from Graph 1'
-            if diff_diff1 > 0:
-                diffs1 = Parallel(n_jobs=-1)(delayed(self.graph_diff_diff)(self.graph1, self.ei1, d1, self.graph2, self.og_difference, diff_diff1) for sim in tqdm(range(self.sim)))
-                pval = np.sum(diffs1) / len(diffs1)
-                is_sig = pval <= self.sig_level
-            else:
-                pval = 'Untested; Difference Does Not Decrease'
-                is_sig = 'n/a'
-            results.append([pval, p1, p2, cat, is_sig, og_diff1, self.og_difference, diff_diff1])
-            
-        for i in range(0, self.ne2):
-            p1 = self.ei2[0, i]
-            p2 = self.ei2[1, i]
-            og_diff1 = vs2[i]
-            d1 = 1
-            diff_diff1 = self.og_difference - og_diff1
-            cat = 'Edge Dropped from Graph 2'
-            if diff_diff1 > 0:
-                diffs1 = Parallel(n_jobs=-1)(delayed(self.graph_diff_diff)(self.graph2, self.ei2, d1, self.graph1, self.og_difference, diff_diff1) for sim in tqdm(range(self.sim)))
-                pval = np.sum(diffs1) / len(diffs1)
-                is_sig = pval <= self.sig_level
-            else:
-                pval = 'Untested; Difference Does Not Decrease'
-                is_sig = 'n/a'
-            results.append([pval, p1, p2, cat, is_sig, og_diff1, self.og_difference, diff_diff1])
-            
-            
-        cols = ['p-val', 'P1', 'P2', 'Dropped From Which Graph', 'Significant?', 'Difference of Edge Dropped to Other OG', 'G1 vs G2 Difference', 'OG Difference Between Differences (OG - New)']
-        df = pd.DataFrame(results, columns=cols)
-        df.to_csv(f'{self.file_name}EdgesWhichSignificantlyContributeToDifference.csv', index=False) # save dataframe
-        return df
+    def sig_graphs(self, df, nodeoredge, cat):
+        curr = df[df['Node Masked from Which Graph?'] == cat]
+        pal = ['#fc592b']
+        if self.ty == 'bokeh':
+            s1 = iqplot.striphistogram(data=curr, q="Masked Node Graph vs Full Other Graph", title="Node Removal Differences Histogram", conf_int=True, palette=pal)
+            s1.vspan(
+                x=[self.og_difference],
+                line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
+            )
+            s1.add_layout(s1.legend[0], 'right')
+            s3 = iqplot.ecdf(data=curr, q="Masked Node Graph vs Full Other Graph", title="Node Removal Differences eCDF", conf_int=True, palette=pal)
+            s3.vspan(
+                x=[self.og_difference],
+                line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
+            )
+            s3.add_layout(s3.legend[0], 'right')
+            fig = bokeh.layouts.column(s1, s3)
+            p = f"{self.file_name}Graph{nodeoredge}DifferenceGraph{cat}SignificanceTestResults.png"
+            bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
+        else:
+            fig, ax = plt.subplots()
+            sns.ecdfplot(data=curr, x='Masked Node Graph vs Full Other Graph', ax=ax, label='Node Removal Differences')
+            plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
+            fig.legend()
+            fig1 = fig.get_figure()
+            fig1.savefig(f'{self.file_name}{nodeoredge}DifferenceGraph{cat}eCDF.png') 
+            plt.clf()
+            fig, ax = plt.subplots()
+            sns.histplot(data=curr, x='Masked Node Graph vs Full Other Graph', label='Node Removal Differences', ax=ax)
+            plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
+            plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
+            fig.legend()
+            fig2 = fig.get_figure()
+            fig2.savefig(f'{self.file_name}{nodeoredge}DifferenceGraph{cat}Histogram.png')  
+            plt.clf()
     def results(self):
         self.ei1 = self.networkx2ei(self.graph1)
         self.ei2 = self.networkx2ei(self.graph2)
         df = self.node_significance_results()
-        
-        g1 = df[df['Dropped From Which Graph'] == 'Node Dropped from Graph 1']
-        g1 = g1[g1['Significant?'] == True]
-        nodes = list(g1['Node'])
-        print(f'Significant Nodes for Graph 1: {nodes}')
-        
-        g2 = df[df['Dropped From Which Graph'] == 'Node Dropped from Graph 2']
-        g2 = g2[g2['Significant?'] == True]
-        nodes = list(g2['Node'])
-        print(f'Significant Nodes for Graph 2: {nodes}')
-        
-        df = self.edge_significance_results()
-        
-        g1 = df[df['Dropped From Which Graph'] == 'Edge Dropped from Graph 1']
-        g1 = g1[g1['Significant?'] == True]
-        p1 = list(g1['P1'])
-        p2 = list(g1['P1'])
-        res = zip(p1, p2)
-        print(f'Significant Edges for Graph 1: {list(res)}')
-        
-        g2 = df[df['Dropped From Which Graph'] == 'Edge Dropped from Graph 2']
-        g2 = g2[g2['Significant?'] == True]
-        p1 = list(g2['P1'])
-        p2 = list(g2['P1'])
-        res = zip(p1, p2)
-        print(f'Significant Edges for Graph 2: {list(res)}')
+        if self.return_graphs:
+            self.sig_graphs(df, 'Node', 1)
+            self.sig_graphs(df, 'Node', 2)
