@@ -1,4 +1,4 @@
-from SiGhs import SiGhs
+from SiGhS import SiGhs
 import networkx as nx
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"]="TRUE"
