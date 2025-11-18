@@ -570,22 +570,22 @@ class SiGhs():
         pal = ['#fc592b']
         if self.return_graphs:
             if self.ty == 'bokeh':
-                # Return significance graphs is return_graphs=True
-                s1 = iqplot.striphistogram(data=curr, q="Difference", title="Perturbed Differences Histogram", conf_int=True, palette=pal)
-                # histogram of perturbed differences
-                # a 95% confidence interval is included to help visualize the randomness of generating these datasets
-                s1.vspan(
-                    x=[self.og_difference],
-                    line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
-                )
-                # create a solid orange line denoting the original graph between the two graphs so users can better visualize significance
-                s1.vspan(
-                    x=[v],
-                    line_width=[2.5], line_color="#eaf900", legend_label=f'P-val', line_dash="dashed"
-                )
-                # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
-                # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
-                s1.add_layout(s1.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
+                # # Return significance graphs is return_graphs=True
+                # s1 = iqplot.striphistogram(data=curr, q="Difference", title="Perturbed Differences Histogram", conf_int=True, palette=pal)
+                # # histogram of perturbed differences
+                # # a 95% confidence interval is included to help visualize the randomness of generating these datasets
+                # s1.vspan(
+                #     x=[self.og_difference],
+                #     line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
+                # )
+                # # create a solid orange line denoting the original graph between the two graphs so users can better visualize significance
+                # s1.vspan(
+                #     x=[v],
+                #     line_width=[2.5], line_color="#eaf900", legend_label=f'P-val', line_dash="dashed"
+                # )
+                # # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
+                # # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
+                # s1.add_layout(s1.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
                 # # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
                 # # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
                 # s2.add_layout(s2.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
@@ -595,17 +595,17 @@ class SiGhs():
                 # a 95% confidence interval is included to help visualize the randomness of generating these datasets
                 s3.vspan(
                     x=[self.og_difference],
-                    line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
+                    line_width=[2.5], line_color='#fcb000', legend_label='Original Difference', line_dash="solid"
                 )
                 # create a solid orange line denoting the original graph between the two graphs so users can better visualize significance
                 s3.vspan(
                     x=[v],
-                    line_width=[2.5], line_color="#eaf900", legend_label=f'P-val', line_dash="dashed"
+                    line_width=[2.5], line_color="#eaf900", legend_label=f'P-value', line_dash="dashed"
                 )
                 # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
                 s3.add_layout(s3.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
                 # fig = bokeh.layouts.column(s1, s2, s3)
-                fig = bokeh.layouts.column(s1, s3)
+                # fig = bokeh.layouts.column(s1, s3)
                 # s = 'temporary.svg'
                 p = f"{self.file_name}SignificanceTestResults.png"
                 # export_svg(fig, filename=s)
@@ -613,7 +613,8 @@ class SiGhs():
                 # surface.write_to_png(p)
                 #fig = bokeh.layouts.gridplot([s1, s2, s3], ncols=1) # get figure containing all graphs
                 # bokeh.io.show(fig) # create and return figure
-                bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
+                # bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
+                bokeh.io.export_png(s3, filename=p)
             else:
                 fig, ax = plt.subplots()
                 sns.ecdfplot(data=curr, x='Difference', ax=ax, label='Perturbed Differences')
@@ -623,14 +624,14 @@ class SiGhs():
                 fig1 = fig.get_figure()
                 fig1.savefig(f'{self.file_name}eCDF.png') 
                 plt.clf()
-                fig, ax = plt.subplots()
-                sns.histplot(data=curr, x='Difference', label='Perturbed Differences', ax=ax)
-                plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
-                plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
-                fig.legend()
-                fig2 = fig.get_figure()
-                fig2.savefig(f'{self.file_name}Histogram.png')  
-                plt.clf()
+                # fig, ax = plt.subplots()
+                # sns.histplot(data=curr, x='Difference', label='Perturbed Differences', ax=ax)
+                # plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
+                # plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
+                # fig.legend()
+                # fig2 = fig.get_figure()
+                # fig2.savefig(f'{self.file_name}Histogram.png')  
+                # plt.clf()
         # return the metric chosen so user knows which was used (espicially in the case wherein no node correspondance was chosen)
         # return the original difference between graphs as this may be informative, and the p value
         print(f'Difference Metric: {self.chosen_metric}, Difference: {self.og_difference:.4f}, P-Value: {p_val:.4f}')

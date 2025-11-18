@@ -306,21 +306,22 @@ class SiFt():
         curr = df[df['Node Masked from Which Graph?'] == cat]
         pal = ['#fc592b']
         if self.ty == 'bokeh':
-            s1 = iqplot.striphistogram(data=curr, q="Masked Node Graph vs Full Other Graph", title="Node Removal Differences Histogram", conf_int=True, palette=pal)
-            s1.vspan(
-                x=[self.og_difference],
-                line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
-            )
-            s1.add_layout(s1.legend[0], 'right')
+            # s1 = iqplot.striphistogram(data=curr, q="Masked Node Graph vs Full Other Graph", title="Node Removal Differences Histogram", conf_int=True, palette=pal)
+            # s1.vspan(
+            #     x=[self.og_difference],
+            #     line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
+            # )
+            # s1.add_layout(s1.legend[0], 'right')
             s3 = iqplot.ecdf(data=curr, q="Masked Node Graph vs Full Other Graph", title="Node Removal Differences eCDF", conf_int=True, palette=pal)
             s3.vspan(
                 x=[self.og_difference],
                 line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
             )
             s3.add_layout(s3.legend[0], 'right')
-            fig = bokeh.layouts.column(s1, s3)
+            # fig = bokeh.layouts.column(s1, s3)
             p = f"{self.file_name}Graph{nodeoredge}DifferenceGraph{cat}SignificanceTestResults.png"
-            bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
+            # bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
+            bokeh.io.export_png(s3, filename=p)
         else:
             fig, ax = plt.subplots()
             sns.ecdfplot(data=curr, x='Masked Node Graph vs Full Other Graph', ax=ax, label='Node Removal Differences')
@@ -329,14 +330,14 @@ class SiFt():
             fig1 = fig.get_figure()
             fig1.savefig(f'{self.file_name}{nodeoredge}DifferenceGraph{cat}eCDF.png') 
             plt.clf()
-            fig, ax = plt.subplots()
-            sns.histplot(data=curr, x='Masked Node Graph vs Full Other Graph', label='Node Removal Differences', ax=ax)
-            plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
-            plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
-            fig.legend()
-            fig2 = fig.get_figure()
-            fig2.savefig(f'{self.file_name}{nodeoredge}DifferenceGraph{cat}Histogram.png')  
-            plt.clf()
+            # fig, ax = plt.subplots()
+            # sns.histplot(data=curr, x='Masked Node Graph vs Full Other Graph', label='Node Removal Differences', ax=ax)
+            # plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
+            # plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
+            # fig.legend()
+            # fig2 = fig.get_figure()
+            # fig2.savefig(f'{self.file_name}{nodeoredge}DifferenceGraph{cat}Histogram.png')  
+            # plt.clf()
     def results(self):
         self.ei1 = self.networkx2ei(self.graph1)
         self.ei2 = self.networkx2ei(self.graph2)
