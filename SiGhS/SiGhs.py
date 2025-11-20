@@ -1,6 +1,6 @@
-from .Pipeline import Pipeline
-from .SiFt import SiFt
-from .stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
+from Pipeline import Pipeline
+from SiFt import SiFt
+from stat_functions import draw_bootstrap_sample, network_portrait_divergence
 
 import bokeh.io
 import geckodriver_autoinstaller
@@ -8,6 +8,7 @@ import iqplot
 from joblib import Parallel, delayed
 import matplotlib.pyplot as plt
 import networkx as nx
+from networkx.algorithms.smallworld import random_reference
 import numpy as np
 import random
 import pandas as pd
@@ -22,7 +23,7 @@ geckodriver_autoinstaller.install()
 
 
 class SiGhs():
-    def __init__(self, g1, g2, sim=10**3,  metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=True, weight2=True, aligned_nodes=False, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, sim=10**3, compart_model='NormLap', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=False, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         self.ty = ty
         self.graph1 = self.process_graph(g1)
@@ -32,6 +33,7 @@ class SiGhs():
         self.sparse1 = False
         self.sparse2 = False
         self.aligned_nodes = aligned_nodes
+        self.compart_model = compart_model
         if not self.weight1:
             arr = self.networkx2ei(self.graph1)
             for i in range(0, arr.shape[1]):
@@ -270,71 +272,71 @@ class SiGhs():
             p2 = list1[1, i]
             elist1.append((p1, p2))
         return elist1, list1
-    def pipeline2g(self, instance1, list1, g1, weighted):
+    def pipeline2g(self, instance1, list1, g1):
         l1 = []
         l2 = []
         l3 = []
-        if weighted:
-            weights = random.choices(list1[2, :], k=len(instance1))
         for i in range(0, len(instance1)):
             p1 = instance1[i][0]
             p2 = instance1[i][1]
             l1.append(p1)
             l2.append(p2)
-            if not weighted:
-                w = 1.0
-            else:
-                w = weights[i]
-                # p1 = int(p1)
-                # p2 = int(p2)
-                # if (p1, p2) in list(edge_weights.keys()):
-                #     w = edge_weights[(p1, p2)]
-                # else:
-                #     if direc:
-                #         lst = out_node[p1]
-                #     else:
-                #         lst = out_node[p1]
-                #         lst.extend(out_node[p2])
-                #     w = random.choices(lst, k=1)[0]
-            l3.append(w)
+            l3.append(1.0)
         gr1 = self.ei2networkx(np.array([l1, l2, l3]), num_nodes=g1.number_of_nodes())
         return gr1
-    # def weight_dict(self, g1, direc):
-    #     edge_weights = dict()
-    #     out_node = dict()
-    #     ei = self.networkx2ei(g1)
-    #     for i in range(0, ei.shape[1]):
-    #         p1 = int(ei[0, i])
-    #         p2 = int(ei[1, i])
-    #         w = ei[2, i]
-    #         edge_weights[(p1, p2)] = w
-    #         if not direc:
-    #             edge_weights[(p2, p1)] = w
-    #         if p1 not in list(out_node.keys()):
-    #             out_node[p1] = [w]
-    #         else:
-    #             out_node[p1].append(w)
-    #         if not direc:
-    #             if p2 not in list(out_node.keys()):
-    #                 out_node[p2] = [w]
-    #             else:
-    #                 out_node[p2].append(w)
-    #     return edge_weights, out_node
-    # def get_graphs(self, g1, g2, w1, w2, d1, d2, edge_weights1, edge_weights2, out_node1, out_node2):
-    def get_graphs(self, g1, g2, w1, w2):
-        elist1, list1 = self.g2pipeline(g1)
-        elist2, list2 = self.g2pipeline(g2)
-        # elist1 = self.g2pipeline(g1)
-        # elist2 = self.g2pipeline(g2)
-        pipe = Pipeline(elist1, elist2)
-        instance1 = pipe.get_neg_instance(idx=0)
-        instance2 = pipe.get_neg_instance(idx=1)
-        # instance1 = pipe.get_pos_instance(idx=0)
-        # instance2 = pipe.get_pos_instance(idx=1)
-        gr1 = self.pipeline2g(instance1, list1, g1, w1)
-        gr2 = self.pipeline2g(instance2, list2, g2, w2)
-        # gr1 = self.pipeline2g(instance1, g1, w1, d1, edge_weights1, out_node1)
-        # gr2 = self.pipeline2g(instance2, g2, w2, d2, edge_weights2, out_node2)
+    def stubmatching(self, g):
+        sequence = [d for v, d in G.degree()]
+        G = nx.configuration_model(sequence)
+        G = nx.Graph(G)
+        # G.remove_edges_from(nx.selfloop_edges(G))
+        arr = self.networkx2ei(G)
+        for i in range(0, arr.shape[1]):
+            p1 = arr[0, i]
+            p2 = arr[1, i]
+            G[p1][p2]["weight"] = 1.0
+        return G
+    def LRA(self, g):
+        gr = random_reference(g)
+        arr = self.networkx2ei(gr)
+        for i in range(0, arr.shape[1]):
+            p1 = arr[0, i]
+            p2 = arr[1, i]
+            gr[p1][p2]["weight"] = 1.0
+        return gr
+    def ChengLu(self, g):
+        z = [d for v, d in G.degree()]
+        gr = nx.expected_degree_graph(z)
+        arr = self.networkx2ei(gr)
+        for i in range(0, arr.shape[1]):
+            p1 = arr[0, i]
+            p2 = arr[1, i]
+            gr[p1][p2]["weight"] = 1.0
+        return gr
+    def curveball(self, g1):
+        sequence = [d for v, d in G.degree()]
+        gr = nx.random_degree_sequence_graph(sequence)
+        return gr
+    def get_graphs(self, g1, g2):
+        if self.compart_model == 'NormLap':
+            elist1, list1 = self.g2pipeline(g1)
+            elist2, list2 = self.g2pipeline(g2)
+            pipe = Pipeline(elist1, elist2)
+            instance1 = pipe.get_neg_instance(idx=0)
+            instance2 = pipe.get_neg_instance(idx=1)
+            gr1 = self.pipeline2g(instance1, list1, g1)
+            gr2 = self.pipeline2g(instance2, list2, g2)
+        elif self.compart_model == 'LRA':
+            gr1 = self.LRA(g1)
+            gr2 = self.LRA(g2)
+        elif self.compart_model == 'ChengLu':
+            gr1 = self.ChengLu(g1)
+            gr2 = self.ChengLu(g2)
+        elif self.compart_model == 'Stubmatching':
+            gr1 = self.stubmatching(g1)
+            gr2 = self.stubmatching(g2)
+        else: # curveball
+            gr1 = self.curveball(g1)
+            gr2 = self.curveball(g2)
         return gr1, gr2
     def graph_diff(self, gr1, gr2):
         '''
@@ -485,26 +487,26 @@ class SiGhs():
         '''
         l1 = []
         l2 = []
-        res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2, self.weight1, self.weight2) for sim in tqdm(range(self.sim)))
+        res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2) for sim in tqdm(range(self.sim)))
         ct = 1
         tr_edge = []
         for el in res:
             l1.append(el[0])
             l2.append(el[1])
-            tr_edge.append([self.graph1.number_of_edges(), self.graph2.number_of_edges(), el[0].number_of_edges(), el[1].number_of_edges()])
-            if ct % 5 == 0:
-                nx.draw(el[0])
-                plt.savefig(f'{self.file_name}Run{ct}Graph1.png') 
-                plt.clf()
-                nx.draw(el[1])
-                plt.savefig(f'{self.file_name}Run{ct}Graph2.png') 
-                plt.clf()
-                ct += 1
-        df = pd.DataFrame(tr_edge, columns=['OG 1 Num Edges', 'OG 2 Num Edges', 'New 1 Num Edges', 'New 2 Num Edges'])
-        df.to_csv(f'{self.file_name}EdgesPerRun.csv', index=False) # save dataframe
+        #     tr_edge.append([self.graph1.number_of_edges(), self.graph2.number_of_edges(), el[0].number_of_edges(), el[1].number_of_edges()])
+        #     if ct % 5 == 0:
+        #         nx.draw(el[0])
+        #         plt.savefig(f'{self.file_name}Run{ct}Graph1.png') 
+        #         plt.clf()
+        #         nx.draw(el[1])
+        #         plt.savefig(f'{self.file_name}Run{ct}Graph2.png') 
+        #         plt.clf()
+        #         ct += 1
+        # df = pd.DataFrame(tr_edge, columns=['OG 1 Num Edges', 'OG 2 Num Edges', 'New 1 Num Edges', 'New 2 Num Edges'])
+        # df.to_csv(f'{self.file_name}EdgesPerRun.csv', index=False) # save dataframe
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level, ty=self.ty, return_graphs=self.return_graphs)
-        sift.results()
+        # sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level, ty=self.ty, return_graphs=self.return_graphs)
+        # sift.results()
         
         # res = Parallel(n_jobs=-1)(delayed(self.get_feature_differences)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
         # mn_cts = np.zeros((1, self.num_nodes))

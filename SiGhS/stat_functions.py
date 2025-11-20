@@ -1,16 +1,115 @@
 from collections import Counter
+# import graphkernels.kernels as gk
 from math import sqrt
 import netlsd
 import networkx as nx
 import numba
 from numpy import concatenate, square, trace, amax
 import numpy as np
+import pyfglt.fglt as fg # Issues in higher python/package level...
 import random
 from scipy.sparse import csc_matrix, identity, diags
 from scipy.stats import entropy
 import warnings
 warnings.filterwarnings('ignore')
 warnings.simplefilter('ignore')
+
+# def graphkernel_difference():
+#     def __init__(self):
+#         super(graphkernel_difference, self).__init__()
+#         # https://academic.oup.com/bioinformatics/article/34/3/530/4209994?login=false --> chose best tradeoff
+#     def graph_difference(self, g1, g2):
+#         diff = gk.CalculateVertexHistKernel() - gk.CalculateVertexHistKernel()
+#         return diff
+
+def gcm_difference():
+    def __init__(self):
+        super(gcm_difference, self).__init__()
+        # Graphlet Correlation Matrix
+    def graph_difference(self, g1, g2):
+        F1 = fg.compute(g1)
+        F2 = fg.compute(g2)
+        gcm1 = fg.compute_graphlet_correlation_matrix(F1, method='spearman')
+        gcm2 = fg.compute_graphlet_correlation_matrix(F2, method='spearman')
+        diff = fg.gcm_distance(F1, F2)
+        return diff
+
+def gdda_difference():
+    def __init__(self):
+        super(gdda_difference, self).__init__()
+        # Graphlet Degree Distribution Agreement
+    def graph_difference(self, g1, g2)
+        F1 = fg.compute(g1)
+        F2 = fg.compute(g2)
+        diff = fg.compute_gdd_agreement(F1, F2)
+        return diff
+
+def rgfd_difference():
+    def __init__(self):
+        super(rgfd_difference, self).__init__()
+        # Relative Graphlets Frequency Distance
+    def graph_difference(self, g1, g2)
+        F1 = fg.compute(g1)
+        F2 = fg.compute(g2)
+        diff = fg.compute_rgf_distance(F1, F2)
+        return diff
+
+def averagepath_difference():
+    def __init__(self):
+        super(averagepath_difference, self).__init__()
+    def graph_difference(self, g1, g2):
+        diff = nx.average_shortest_path_length(g1) - nx.average_shortest_path_length(g2)
+        return diff
+
+def clustering_difference():
+    def __init__(self):
+        super(clustering_difference, self).__init__()
+    def graph_difference(self, g1, g2):
+        diff = nx.average_clustering(g1) - nx.average_clustering(g2)
+        return diff
+        
+def diameter_difference():
+    def __init__(self):
+        super(diameter_difference, self).__init__()
+    def graph_difference(self, g1, g2):
+        diff =  nx.diameter(g1) -  nx.diameter(g2)
+        return diff
+    
+def adjacency_difference():
+    def __init__(self): 
+        super(adjacency_difference, self).__init__()
+    def networkx2ei(self, g):
+        ei = [e for e in g.edges]
+        l1 = []
+        l2 = []
+        w = []
+        mx = 0
+        for i in range(0, len(ei)):
+            p1 = ei[i][0]
+            p2 = ei[i][1]
+            if 'weight' in g[p1][p2].keys():
+                we = g[p1][p2]["weight"]
+            else:
+                we = 1.0
+            w.append(we)
+            l1.append(p1)
+            l2.append(p2)
+        return np.array([l1, l2, w])
+    def networkx2adj(self, g):
+        arr = self.networkx2ei(g)
+        adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
+        for i in range(0, arr.shape[1]):
+            p1 = arr[0, i]
+            p2 = arr[1, i]
+            w = g[p1][p2]["weight"]
+            adj[int(p1)][int(p2)] = w
+        return adj
+    def graph_difference(self, graph1, graph2):
+        d = self.networkx2adj(graph1) - self.networkx2adj(graph1)
+        diff = np.linalg.norm(d)
+        return diff
+
+
 class deltacon_difference():
     def __init__(self): 
         super(deltacon_diff, self).__init__()

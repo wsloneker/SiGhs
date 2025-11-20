@@ -1,5 +1,5 @@
-from .Helper import Helper
-from .Formatter import Formatter
+from Helper import Helper
+from Formatter import Formatter
 import random
 import numpy as np
 

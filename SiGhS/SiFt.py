@@ -1,4 +1,4 @@
-from .stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
+from stat_functions import draw_bootstrap_sample, deltacon_difference, network_portrait_divergence, nsld_difference
 
 import bokeh.io
 import geckodriver_autoinstaller
