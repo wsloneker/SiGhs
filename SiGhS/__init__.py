@@ -1,6 +1,6 @@
-from Pipeline import Pipeline
-from SiFt import SiFt
-from stat_functions import draw_bootstrap_sample, network_portrait_divergence
+from .Pipeline import Pipeline
+from .SiFt import SiFt
+from .stat_functions import draw_bootstrap_sample, network_portrait_divergence
 
 import bokeh.io
 import geckodriver_autoinstaller

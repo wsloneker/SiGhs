@@ -1,12 +1,13 @@
 from collections import Counter
 # import graphkernels.kernels as gk
+import igraph as ig
 from math import sqrt
 import netlsd
 import networkx as nx
 import numba
 from numpy import concatenate, square, trace, amax
 import numpy as np
-import pyfglt.fglt as fg # Issues in higher python/package level...
+# import pyfglt.fglt as fg # Issues in higher python/package level...
 import random
 from scipy.sparse import csc_matrix, identity, diags
 from scipy.stats import entropy
@@ -14,7 +15,7 @@ import warnings
 warnings.filterwarnings('ignore')
 warnings.simplefilter('ignore')
 
-# def graphkernel_difference():
+# class graphkernel_difference():
 #     def __init__(self):
 #         super(graphkernel_difference, self).__init__()
 #         # https://academic.oup.com/bioinformatics/article/34/3/530/4209994?login=false --> chose best tradeoff
@@ -22,8 +23,8 @@ warnings.simplefilter('ignore')
 #         diff = gk.CalculateVertexHistKernel() - gk.CalculateVertexHistKernel()
 #         return diff
 
-def gcm_difference():
-    def __init__(self):
+class gcm_difference():
+    def __init__(self): 
         super(gcm_difference, self).__init__()
         # Graphlet Correlation Matrix
     def graph_difference(self, g1, g2):
@@ -34,48 +35,48 @@ def gcm_difference():
         diff = fg.gcm_distance(F1, F2)
         return diff
 
-def gdda_difference():
-    def __init__(self):
+class gdda_difference():
+    def __init__(self): 
         super(gdda_difference, self).__init__()
         # Graphlet Degree Distribution Agreement
-    def graph_difference(self, g1, g2)
+    def graph_difference(self, g1, g2):
         F1 = fg.compute(g1)
         F2 = fg.compute(g2)
         diff = fg.compute_gdd_agreement(F1, F2)
         return diff
 
-def rgfd_difference():
-    def __init__(self):
+class rgfd_difference():
+    def __init__(self): 
         super(rgfd_difference, self).__init__()
         # Relative Graphlets Frequency Distance
-    def graph_difference(self, g1, g2)
+    def graph_difference(self, g1, g2):
         F1 = fg.compute(g1)
         F2 = fg.compute(g2)
         diff = fg.compute_rgf_distance(F1, F2)
         return diff
 
-def averagepath_difference():
-    def __init__(self):
+class averagepath_difference():
+    def __init__(self): 
         super(averagepath_difference, self).__init__()
     def graph_difference(self, g1, g2):
         diff = nx.average_shortest_path_length(g1) - nx.average_shortest_path_length(g2)
         return diff
 
-def clustering_difference():
-    def __init__(self):
+class clustering_difference():
+    def __init__(self): 
         super(clustering_difference, self).__init__()
     def graph_difference(self, g1, g2):
         diff = nx.average_clustering(g1) - nx.average_clustering(g2)
         return diff
         
-def diameter_difference():
-    def __init__(self):
+class diameter_difference():
+    def __init__(self): 
         super(diameter_difference, self).__init__()
     def graph_difference(self, g1, g2):
         diff =  nx.diameter(g1) -  nx.diameter(g2)
         return diff
     
-def adjacency_difference():
+class adjacency_difference():
     def __init__(self): 
         super(adjacency_difference, self).__init__()
     def networkx2ei(self, g):
@@ -112,7 +113,7 @@ def adjacency_difference():
 
 class deltacon_difference():
     def __init__(self): 
-        super(deltacon_diff, self).__init__()
+        super(deltacon_difference, self).__init__()
         ''' 
             This function can calculate the DELTACON difference between two graphs, or equivalently 1 - DELTACON(graph1, graph2) as this function calculates graph simularity on a range 0 (non-similarity) to 1 (similarity). Thus, a returned value of 0 indicates identical graphs while a similarity of 1 indicates different graphs. This metric requires a node mapping (IE node 1 in graph 1 is equivalent to node 1 in graph 2).
         '''
@@ -181,8 +182,8 @@ class deltacon_difference():
         l2 = []
         ws = []
         for i in range(0, len(ei)):
-            p1 = ei[i][0]
-            p2 = ei[i][1]
+            p1 = int(ei[i][0])
+            p2 = int(ei[i][1])
             l1.append(p1)
             l2.append(p2)
             if g.get_edge_data(p1, p2) == {}:
@@ -201,8 +202,8 @@ class deltacon_difference():
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
         for i in range(0, arr.shape[1]):
-            p1 = arr[0, i]
-            p2 = arr[1, i]
+            p1 = int(arr[0, i])
+            p2 = int(arr[1, i])
             if g.get_edge_data(p1, p2) == {}:
                 w = 1.0
             else:

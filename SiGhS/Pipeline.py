@@ -1,8 +1,7 @@
-
-from Helper import Helper
-from Formatter import Formatter
-from RandomNetwork import RandomNetwork
-from RandomSubnetwork import RandomSubnetwork
+from .Helper import Helper
+from .Formatter import Formatter
+from .RandomNetwork import RandomNetwork
+from .RandomSubnetwork import RandomSubnetwork
 import numpy as np
 import scipy
 

@@ -1,7 +1,7 @@
 import numpy as np
-from Formatter import Formatter
-from Helper import Helper
-from RandomSubnetwork import RandomSubnetwork
+from .Formatter import Formatter
+from .Helper import Helper
+from .RandomSubnetwork import RandomSubnetwork
 
 
 class RandomNetwork:
