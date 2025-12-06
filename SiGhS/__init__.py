@@ -19,7 +19,7 @@ from tqdm import tqdm
 import warnings
 warnings.filterwarnings('ignore')
 warnings.simplefilter('ignore')
-geckodriver_autoinstaller.install()
+# geckodriver_autoinstaller.install()
 
 
 class SiGhs():
@@ -511,57 +511,25 @@ class SiGhs():
         res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2) for sim in tqdm(range(self.sim)))
         ct = 1
         tr_edge = []
+        run = 0
+        d1 = dict()
+        d2 = dict()
         for el in res:
-            l1.append(el[0])
-            l2.append(el[1])
-        #     tr_edge.append([self.graph1.number_of_edges(), self.graph2.number_of_edges(), el[0].number_of_edges(), el[1].number_of_edges()])
-        #     if ct % 5 == 0:
-        #         nx.draw(el[0])
-        #         plt.savefig(f'{self.file_name}Run{ct}Graph1.png') 
-        #         plt.clf()
-        #         nx.draw(el[1])
-        #         plt.savefig(f'{self.file_name}Run{ct}Graph2.png') 
-        #         plt.clf()
-        #         ct += 1
-        # df = pd.DataFrame(tr_edge, columns=['OG 1 Num Edges', 'OG 2 Num Edges', 'New 1 Num Edges', 'New 2 Num Edges'])
-        # df.to_csv(f'{self.file_name}EdgesPerRun.csv', index=False) # save dataframe
+            g1 = el[0]
+            g2 = el[1]
+            l1.append(g1)
+            l2.append(g2)
+            d1[run] = []
+            d2[run] = []
+            edges1 = g1.edges()
+            edges2 = g2.edges()
+            for u,v in edges1:
+                d1[run].append([u, v])
+            for u,v in edges2:
+                d2[run].append([u, v])
+            run += 1
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        # sift = SiFt(self.graph1, self.graph2, og_diff=self.og_difference, sim=self.sim, metric_calculation=self.metric_calculation, weight1=self.weight1, weight2=self.weight2, file_name=self.file_name, sig_level=self.sig_level, ty=self.ty, return_graphs=self.return_graphs)
-        # sift.results()
         
-        # res = Parallel(n_jobs=-1)(delayed(self.get_feature_differences)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        # mn_cts = np.zeros((1, self.num_nodes))
-        # sig_cts = np.zeros((self.num_nodes, self.num_nodes))
-        # for i in range(0, self.sim):
-        #     mn = res[i][0]
-        #     sig = res[i][1]
-        #     for j in range(0, mn.shape[0]):
-        #         if mn[j] >= self.og_mean_diff[j]:
-        #             mn_cts[0][j] += 1
-        #     for j in range(0, sig.shape[0]):
-        #         for k in range(0, sig.shape[1]):
-        #             if sig[j][k] >= self.og_sig_diff[j][k]:
-        #                 sig_cts[j][k] += 1
-        # mn_cts /= self.sim
-        # sig_cts /= self.sim
-        # lst = []
-        # for i in range(0, mn_cts.shape[1]):
-        #     if mn_cts[0, i] <= self.sig_level:
-        #         s = 'Significant'
-        #     else:
-        #         s = 'Not Significant'
-        #     lst.append([i, mn_cts[0, i], s, self.og_mean_diff[i]])
-        # pd.DataFrame(lst, columns=['Node', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}NodeSignificance.csv', index=False)
-        # lst = []
-        # for i in range(0, sig_cts.shape[0]):
-        #     for j in range(0, sig_cts.shape[1]):
-        #         if sig_cts[i, j] <= self.sig_level:
-        #             s = 'Significant'
-        #         else:
-        #             s = 'Not Significant'
-        #         lst.append([i, j, sig_cts[i, j], s, self.og_sig_diff[i][j]])
-        # pd.DataFrame(lst, columns=['P1', 'P2', 'p-val', 'Significant?', 'Original Difference']).to_csv(f'{self.file_name}EdgeSignificance.csv', index=False)
-        # self.met = self.flatten(self.met) # make sure the result is flattened to add to a dataframe
         results = [] # create dataframe
         for i in range(0, len(self.met)):
             results.append([self.met[i], 'Perturbed Difference']) # add differences to dataframe as record
@@ -579,18 +547,117 @@ class SiGhs():
         p_val = stat / len(self.met) # divide number of times perturbed differences are >= the original difference by number of perturbed differences
         # this will be the p value
         # return p_val, df, meaningful_nodes
-        return p_val, df
+        return p_val, df, d1, d2
+    def important_edges(self, df, d1, d2):
+        amt1 = dict()
+        amt2 = dict()
+        for i in range(0, self.sim):
+            curr = df[df['Run'] == i]
+            sig = list(df['Greater Than Alpha Value?'])[0]
+            c1 = np.array(d1[i])
+            for i in range(0, c1.shape[0]):
+                u = c1[i, 0]
+                v = c1[i, 1]
+                if (u, v) in list(amt1.keys()):
+                    if sig:
+                        i = 0
+                    else:
+                        i = 1
+                    amt1[(u, v)][i] += 1
+                else:
+                    amt1[(u, v)] = [0, 0]
+                    if sig:
+                        i = 0
+                    else:
+                        i = 1
+                    amt1[(u, v)][i] += 1
+            c2 = np.array(d2[i])
+            for i in range(0, c2.shape[0]):
+                u = c2[i, 0]
+                v = c2[i, 1]
+                if (u, v) in list(amt2.keys()):
+                    if sig:
+                        i = 0
+                    else:
+                        i = 1
+                    amt2[(u, v)][i] += 1
+                else:
+                    amt2[(u, v)] = [0, 0]
+                    if sig:
+                        i = 0
+                    else:
+                        i = 1
+                    amt2[(u, v)][i] += 1
+        curr = df[df['Run'] == 'og']
+        sig = list(df['Greater Than Alpha Value?'])[0]
+        subset = df[df['Greater Than Alpha Value?'] == True]
+        num_sig = subset.shape[0]
+        num_unsig = df.shape[0] - num_sig
+        c1 = np.array(d1[i])
+        for i in range(0, c1.shape[0]):
+            u = c1[i, 0]
+            v = c1[i, 1]
+            if (u, v) in list(amt1.keys()):
+                if sig:
+                    i = 0
+                else:
+                    i = 1
+                amt1[(u, v)][i] += 1
+            else:
+                amt1[(u, v)] = [0, 0]
+                if sig:
+                    i = 0
+                else:
+                    i = 1
+                amt1[(u, v)][i] += 1
+        c2 = np.array(d2[i])
+        for i in range(0, c2.shape[0]):
+            u = c2[i, 0]
+            v = c2[i, 1]
+            if (u, v) in list(amt2.keys()):
+                if sig:
+                    i = 0
+                else:
+                    i = 1
+                amt2[(u, v)][i] += 1
+            else:
+                amt2[(u, v)] = [0, 0]
+                if sig:
+                    i = 0
+                else:
+                    i = 1
+                amt2[(u, v)][i] += 1
+        lst = []
+        for key in list(amt1.keys()):
+            val = amt1[key]
+            lst.append([1, key[0], key[1], val[0], val[1]])
+        for key in list(amt2.keys()):
+            val = amt2[key]
+            lst.append([1, key[0], key[1], val[0], val[1]])
+        df = pd.DataFrame(lst, columns=['Graph', 'P1', 'P2', 'Times Appeared & Associated w/ Significant Graph', 'Times Appeared & Associated w/ Unsignificant Graph'])
+        df['% of Times Appeared & Associated w/ Significant Graph'] = df['Times Appeared & Associated w/ Significant Graph'] / (df['Times Appeared & Associated w/ Significant Graph'] + df['Times Appeared & Associated w/ Unsignificant Graph'])
+        df['% of Times Appeared & Associated w/ Unsignificant Graph'] = df['Times Appeared & Associated w/ Unsignificant Graph'] / (df['Times Appeared & Associated w/ Significant Graph'] + df['Times Appeared & Associated w/ Unsignificant Graph'])
+        df['Important Edge'] = df['% of Times Appeared & Associated w/ Significant Graph'] > df['% of Times Appeared & Associated w/ Unsignificant Graph']
+        return df
     def results(self):
         '''
             Generate significance and qualitative results as relevent
         '''
         # p_val, df, meaningful_nodes = self.significance_results() # get the p value and dataframe of all differences (generated and original)
-        p_val, df = self.significance_results() # get the p value and dataframe of all differences (generated and original)
+        p_val, df, d1, d2 = self.significance_results() # get the p value and dataframe of all differences (generated and original)
         curr = df[df['Calculation Source'] == 'Perturbed Difference'] # get rid of original difference in current dataframe for graph analysis
         lst = list(curr['Difference']) # get differences
         lst.sort()
         idx = int(self.sig_level * len(lst)) 
         v = lst[-idx] # get the difference that indicates significance in the generated differences at the denoted significance level
+        df['Greater Than Alpha Value?'] = df['Difference'].apply(lambda x: True if x >= v else False)
+        curr = df[df['Calculation Source'] == 'Perturbed Difference']
+        curr['Run'] = [i for i in range(0, self.sim)]
+        df1 = df[df['Calculation Source'] == 'OG Difference']
+        df1['Run'] = 'og'
+        df = pd.concat([curr, df1], axis=0)
+        edges = self.important_edges(df, d1, d2)
+        edges.to_csv(f'{self.file_name}ImportantEdges.csv')
         pal = ['#fc592b']
         if self.return_graphs:
             if self.ty == 'bokeh':
