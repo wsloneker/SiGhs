@@ -17,129 +17,201 @@
 15,H0: Identical Graphs,0.0,450,Stubmatching,NPD,False,Add-Drop,NPD + Stubmatching
 16,H5: 25% of Edges Perturbed,99.33333333333333,450,Stubmatching,NPD,True,Add-Drop,NPD + Stubmatching
 17,H10: 50% of Edges Perturbed,77.33333333333333,450,Stubmatching,NPD,True,Add-Drop,NPD + Stubmatching
-18,H0: Identical Graphs,0.0,450,MaximumEntropy,deltacon,False,Perturb,deltacon + MaximumEntropy
-19,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Perturb,deltacon + MaximumEntropy
-20,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Perturb,deltacon + MaximumEntropy
-21,H0: Identical Graphs,0.0,450,MaximumEntropy,deltacon,False,Add-Drop,deltacon + MaximumEntropy
-22,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Add-Drop,deltacon + MaximumEntropy
-23,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Add-Drop,deltacon + MaximumEntropy
-24,H0: Identical Graphs,0.0,450,ChengLu,deltacon,False,Perturb,deltacon + ChengLu
-25,H5: 25% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Perturb,deltacon + ChengLu
-26,H10: 50% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Perturb,deltacon + ChengLu
-27,H0: Identical Graphs,0.0,450,ChengLu,deltacon,False,Add-Drop,deltacon + ChengLu
-28,H5: 25% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Add-Drop,deltacon + ChengLu
-29,H10: 50% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Add-Drop,deltacon + ChengLu
-30,H0: Identical Graphs,0.0,450,Stubmatching,deltacon,False,Perturb,deltacon + Stubmatching
-31,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Perturb,deltacon + Stubmatching
-32,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Perturb,deltacon + Stubmatching
-33,H0: Identical Graphs,0.0,450,Stubmatching,deltacon,False,Add-Drop,deltacon + Stubmatching
-34,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Add-Drop,deltacon + Stubmatching
-35,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Add-Drop,deltacon + Stubmatching
-36,H0: Identical Graphs,0.0,450,MaximumEntropy,basic_spectral,False,Perturb,basic_spectral + MaximumEntropy
-37,H5: 25% of Edges Perturbed,88.44444444444444,450,MaximumEntropy,basic_spectral,True,Perturb,basic_spectral + MaximumEntropy
-38,H10: 50% of Edges Perturbed,98.66666666666667,450,MaximumEntropy,basic_spectral,True,Perturb,basic_spectral + MaximumEntropy
-39,H0: Identical Graphs,0.0,450,MaximumEntropy,basic_spectral,False,Add-Drop,basic_spectral + MaximumEntropy
-40,H5: 25% of Edges Perturbed,100.0,450,MaximumEntropy,basic_spectral,True,Add-Drop,basic_spectral + MaximumEntropy
-41,H10: 50% of Edges Perturbed,100.0,450,MaximumEntropy,basic_spectral,True,Add-Drop,basic_spectral + MaximumEntropy
-42,H0: Identical Graphs,0.0,450,ChengLu,basic_spectral,False,Perturb,basic_spectral + ChengLu
-43,H5: 25% of Edges Perturbed,88.44444444444444,450,ChengLu,basic_spectral,True,Perturb,basic_spectral + ChengLu
-44,H10: 50% of Edges Perturbed,98.66666666666667,450,ChengLu,basic_spectral,True,Perturb,basic_spectral + ChengLu
-45,H0: Identical Graphs,0.0,450,ChengLu,basic_spectral,False,Add-Drop,basic_spectral + ChengLu
-46,H5: 25% of Edges Perturbed,100.0,450,ChengLu,basic_spectral,True,Add-Drop,basic_spectral + ChengLu
-47,H10: 50% of Edges Perturbed,100.0,450,ChengLu,basic_spectral,True,Add-Drop,basic_spectral + ChengLu
-48,H0: Identical Graphs,0.0,450,Stubmatching,basic_spectral,False,Perturb,basic_spectral + Stubmatching
-49,H5: 25% of Edges Perturbed,88.44444444444444,450,Stubmatching,basic_spectral,True,Perturb,basic_spectral + Stubmatching
-50,H10: 50% of Edges Perturbed,98.66666666666667,450,Stubmatching,basic_spectral,True,Perturb,basic_spectral + Stubmatching
-51,H0: Identical Graphs,0.0,450,Stubmatching,basic_spectral,False,Add-Drop,basic_spectral + Stubmatching
-52,H5: 25% of Edges Perturbed,100.0,450,Stubmatching,basic_spectral,True,Add-Drop,basic_spectral + Stubmatching
-53,H10: 50% of Edges Perturbed,100.0,450,Stubmatching,basic_spectral,True,Add-Drop,basic_spectral + Stubmatching
-54,H0: Identical Graphs,0.0,450,MaximumEntropy,laplacian_spectral,False,Perturb,laplacian_spectral + MaximumEntropy
-55,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,laplacian_spectral,True,Perturb,laplacian_spectral + MaximumEntropy
-56,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,laplacian_spectral,True,Perturb,laplacian_spectral + MaximumEntropy
-57,H0: Identical Graphs,0.0,450,MaximumEntropy,laplacian_spectral,False,Add-Drop,laplacian_spectral + MaximumEntropy
-58,H5: 25% of Edges Perturbed,65.55555555555556,450,MaximumEntropy,laplacian_spectral,True,Add-Drop,laplacian_spectral + MaximumEntropy
-59,H10: 50% of Edges Perturbed,66.66666666666667,450,MaximumEntropy,laplacian_spectral,True,Add-Drop,laplacian_spectral + MaximumEntropy
-60,H0: Identical Graphs,0.0,450,ChengLu,laplacian_spectral,False,Perturb,laplacian_spectral + ChengLu
-61,H5: 25% of Edges Perturbed,0.0,450,ChengLu,laplacian_spectral,True,Perturb,laplacian_spectral + ChengLu
-62,H10: 50% of Edges Perturbed,0.0,450,ChengLu,laplacian_spectral,True,Perturb,laplacian_spectral + ChengLu
-63,H0: Identical Graphs,0.0,450,ChengLu,laplacian_spectral,False,Add-Drop,laplacian_spectral + ChengLu
-64,H5: 25% of Edges Perturbed,65.55555555555556,450,ChengLu,laplacian_spectral,True,Add-Drop,laplacian_spectral + ChengLu
-65,H10: 50% of Edges Perturbed,66.66666666666667,450,ChengLu,laplacian_spectral,True,Add-Drop,laplacian_spectral + ChengLu
-66,H0: Identical Graphs,0.0,450,Stubmatching,laplacian_spectral,False,Perturb,laplacian_spectral + Stubmatching
-67,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,laplacian_spectral,True,Perturb,laplacian_spectral + Stubmatching
-68,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,laplacian_spectral,True,Perturb,laplacian_spectral + Stubmatching
-69,H0: Identical Graphs,0.0,450,Stubmatching,laplacian_spectral,False,Add-Drop,laplacian_spectral + Stubmatching
-70,H5: 25% of Edges Perturbed,65.55555555555556,450,Stubmatching,laplacian_spectral,True,Add-Drop,laplacian_spectral + Stubmatching
-71,H10: 50% of Edges Perturbed,66.66666666666667,450,Stubmatching,laplacian_spectral,True,Add-Drop,laplacian_spectral + Stubmatching
-72,H0: Identical Graphs,0.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
-73,H5: 25% of Edges Perturbed,70.44444444444444,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
-74,H10: 50% of Edges Perturbed,81.11111111111111,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
-75,H0: Identical Graphs,0.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
-76,H5: 25% of Edges Perturbed,100.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
-77,H10: 50% of Edges Perturbed,100.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
-78,H0: Identical Graphs,0.0,450,ChengLu,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
-79,H5: 25% of Edges Perturbed,70.44444444444444,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
-80,H10: 50% of Edges Perturbed,81.11111111111111,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
-81,H0: Identical Graphs,0.0,450,ChengLu,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
-82,H5: 25% of Edges Perturbed,100.0,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
-83,H10: 50% of Edges Perturbed,100.0,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
-84,H0: Identical Graphs,0.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
-85,H5: 25% of Edges Perturbed,70.44444444444444,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
-86,H10: 50% of Edges Perturbed,81.11111111111111,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
-87,H0: Identical Graphs,0.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
-88,H5: 25% of Edges Perturbed,100.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
-89,H10: 50% of Edges Perturbed,100.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
-90,H0: Identical Graphs,0.0,450,MaximumEntropy,euclidean_adjacency,False,Perturb,euclidean_adjacency + MaximumEntropy
-91,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Perturb,euclidean_adjacency + MaximumEntropy
-92,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Perturb,euclidean_adjacency + MaximumEntropy
-93,H0: Identical Graphs,0.0,450,MaximumEntropy,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + MaximumEntropy
-94,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + MaximumEntropy
-95,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + MaximumEntropy
-96,H0: Identical Graphs,0.0,450,ChengLu,euclidean_adjacency,False,Perturb,euclidean_adjacency + ChengLu
-97,H5: 25% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Perturb,euclidean_adjacency + ChengLu
-98,H10: 50% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Perturb,euclidean_adjacency + ChengLu
-99,H0: Identical Graphs,0.0,450,ChengLu,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + ChengLu
-100,H5: 25% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + ChengLu
-101,H10: 50% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + ChengLu
-102,H0: Identical Graphs,0.0,450,Stubmatching,euclidean_adjacency,False,Perturb,euclidean_adjacency + Stubmatching
-103,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Perturb,euclidean_adjacency + Stubmatching
-104,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Perturb,euclidean_adjacency + Stubmatching
-105,H0: Identical Graphs,0.0,450,Stubmatching,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + Stubmatching
-106,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + Stubmatching
-107,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + Stubmatching
-108,H0: Identical Graphs,0.0,450,MaximumEntropy,canberra_adjacency,False,Perturb,canberra_adjacency + MaximumEntropy
-109,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Perturb,canberra_adjacency + MaximumEntropy
-110,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Perturb,canberra_adjacency + MaximumEntropy
-111,H0: Identical Graphs,0.0,450,MaximumEntropy,canberra_adjacency,False,Add-Drop,canberra_adjacency + MaximumEntropy
-112,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Add-Drop,canberra_adjacency + MaximumEntropy
-113,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Add-Drop,canberra_adjacency + MaximumEntropy
-114,H0: Identical Graphs,0.0,450,ChengLu,canberra_adjacency,False,Perturb,canberra_adjacency + ChengLu
-115,H5: 25% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Perturb,canberra_adjacency + ChengLu
-116,H10: 50% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Perturb,canberra_adjacency + ChengLu
-117,H0: Identical Graphs,0.0,450,ChengLu,canberra_adjacency,False,Add-Drop,canberra_adjacency + ChengLu
-118,H5: 25% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Add-Drop,canberra_adjacency + ChengLu
-119,H10: 50% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Add-Drop,canberra_adjacency + ChengLu
-120,H0: Identical Graphs,0.0,450,Stubmatching,canberra_adjacency,False,Perturb,canberra_adjacency + Stubmatching
-121,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Perturb,canberra_adjacency + Stubmatching
-122,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Perturb,canberra_adjacency + Stubmatching
-123,H0: Identical Graphs,0.0,450,Stubmatching,canberra_adjacency,False,Add-Drop,canberra_adjacency + Stubmatching
-124,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Add-Drop,canberra_adjacency + Stubmatching
-125,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Add-Drop,canberra_adjacency + Stubmatching
-126,H0: Identical Graphs,0.0,450,MaximumEntropy,jaccard_adjacency,False,Perturb,jaccard_adjacency + MaximumEntropy
-127,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Perturb,jaccard_adjacency + MaximumEntropy
-128,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Perturb,jaccard_adjacency + MaximumEntropy
-129,H0: Identical Graphs,0.0,450,MaximumEntropy,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + MaximumEntropy
-130,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + MaximumEntropy
-131,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + MaximumEntropy
-132,H0: Identical Graphs,0.0,450,ChengLu,jaccard_adjacency,False,Perturb,jaccard_adjacency + ChengLu
-133,H5: 25% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Perturb,jaccard_adjacency + ChengLu
-134,H10: 50% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Perturb,jaccard_adjacency + ChengLu
-135,H0: Identical Graphs,0.0,450,ChengLu,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + ChengLu
-136,H5: 25% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + ChengLu
-137,H10: 50% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + ChengLu
-138,H0: Identical Graphs,0.0,450,Stubmatching,jaccard_adjacency,False,Perturb,jaccard_adjacency + Stubmatching
-139,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Perturb,jaccard_adjacency + Stubmatching
-140,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Perturb,jaccard_adjacency + Stubmatching
-141,H0: Identical Graphs,0.0,450,Stubmatching,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + Stubmatching
-142,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + Stubmatching
-143,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + Stubmatching
+18,H0: Identical Graphs,0.0,450,MaximumEntropy,averagepath,False,Perturb,averagepath + MaximumEntropy
+19,H5: 25% of Edges Perturbed,81.11111111111111,450,MaximumEntropy,averagepath,True,Perturb,averagepath + MaximumEntropy
+20,H10: 50% of Edges Perturbed,87.33333333333333,450,MaximumEntropy,averagepath,True,Perturb,averagepath + MaximumEntropy
+21,H0: Identical Graphs,0.0,450,MaximumEntropy,averagepath,False,Add-Drop,averagepath + MaximumEntropy
+22,H5: 25% of Edges Perturbed,1.7777777777777777,450,MaximumEntropy,averagepath,True,Add-Drop,averagepath + MaximumEntropy
+23,H10: 50% of Edges Perturbed,0.4444444444444444,450,MaximumEntropy,averagepath,True,Add-Drop,averagepath + MaximumEntropy
+24,H0: Identical Graphs,0.0,450,ChengLu,averagepath,False,Perturb,averagepath + ChengLu
+25,H5: 25% of Edges Perturbed,81.11111111111111,450,ChengLu,averagepath,True,Perturb,averagepath + ChengLu
+26,H10: 50% of Edges Perturbed,87.33333333333333,450,ChengLu,averagepath,True,Perturb,averagepath + ChengLu
+27,H0: Identical Graphs,0.0,450,ChengLu,averagepath,False,Add-Drop,averagepath + ChengLu
+28,H5: 25% of Edges Perturbed,1.7777777777777777,450,ChengLu,averagepath,True,Add-Drop,averagepath + ChengLu
+29,H10: 50% of Edges Perturbed,0.4444444444444444,450,ChengLu,averagepath,True,Add-Drop,averagepath + ChengLu
+30,H0: Identical Graphs,0.0,450,Stubmatching,averagepath,False,Perturb,averagepath + Stubmatching
+31,H5: 25% of Edges Perturbed,81.11111111111111,450,Stubmatching,averagepath,True,Perturb,averagepath + Stubmatching
+32,H10: 50% of Edges Perturbed,87.33333333333333,450,Stubmatching,averagepath,True,Perturb,averagepath + Stubmatching
+33,H0: Identical Graphs,0.0,450,Stubmatching,averagepath,False,Add-Drop,averagepath + Stubmatching
+34,H5: 25% of Edges Perturbed,1.7777777777777777,450,Stubmatching,averagepath,True,Add-Drop,averagepath + Stubmatching
+35,H10: 50% of Edges Perturbed,0.4444444444444444,450,Stubmatching,averagepath,True,Add-Drop,averagepath + Stubmatching
+36,H0: Identical Graphs,0.0,450,MaximumEntropy,clustering,False,Perturb,clustering + MaximumEntropy
+37,H5: 25% of Edges Perturbed,36.888888888888886,450,MaximumEntropy,clustering,True,Perturb,clustering + MaximumEntropy
+38,H10: 50% of Edges Perturbed,37.77777777777778,450,MaximumEntropy,clustering,True,Perturb,clustering + MaximumEntropy
+39,H0: Identical Graphs,0.0,450,MaximumEntropy,clustering,False,Add-Drop,clustering + MaximumEntropy
+40,H5: 25% of Edges Perturbed,26.444444444444443,450,MaximumEntropy,clustering,True,Add-Drop,clustering + MaximumEntropy
+41,H10: 50% of Edges Perturbed,26.22222222222222,450,MaximumEntropy,clustering,True,Add-Drop,clustering + MaximumEntropy
+42,H0: Identical Graphs,0.0,450,ChengLu,clustering,False,Perturb,clustering + ChengLu
+43,H5: 25% of Edges Perturbed,36.888888888888886,450,ChengLu,clustering,True,Perturb,clustering + ChengLu
+44,H10: 50% of Edges Perturbed,37.77777777777778,450,ChengLu,clustering,True,Perturb,clustering + ChengLu
+45,H0: Identical Graphs,0.0,450,ChengLu,clustering,False,Add-Drop,clustering + ChengLu
+46,H5: 25% of Edges Perturbed,26.444444444444443,450,ChengLu,clustering,True,Add-Drop,clustering + ChengLu
+47,H10: 50% of Edges Perturbed,26.22222222222222,450,ChengLu,clustering,True,Add-Drop,clustering + ChengLu
+48,H0: Identical Graphs,0.0,450,Stubmatching,clustering,False,Perturb,clustering + Stubmatching
+49,H5: 25% of Edges Perturbed,36.888888888888886,450,Stubmatching,clustering,True,Perturb,clustering + Stubmatching
+50,H10: 50% of Edges Perturbed,37.77777777777778,450,Stubmatching,clustering,True,Perturb,clustering + Stubmatching
+51,H0: Identical Graphs,0.0,450,Stubmatching,clustering,False,Add-Drop,clustering + Stubmatching
+52,H5: 25% of Edges Perturbed,26.444444444444443,450,Stubmatching,clustering,True,Add-Drop,clustering + Stubmatching
+53,H10: 50% of Edges Perturbed,26.22222222222222,450,Stubmatching,clustering,True,Add-Drop,clustering + Stubmatching
+54,H0: Identical Graphs,0.0,450,MaximumEntropy,diameter,False,Perturb,diameter + MaximumEntropy
+55,H5: 25% of Edges Perturbed,28.444444444444443,450,MaximumEntropy,diameter,True,Perturb,diameter + MaximumEntropy
+56,H10: 50% of Edges Perturbed,30.444444444444443,450,MaximumEntropy,diameter,True,Perturb,diameter + MaximumEntropy
+57,H0: Identical Graphs,0.0,450,MaximumEntropy,diameter,False,Add-Drop,diameter + MaximumEntropy
+58,H5: 25% of Edges Perturbed,4.888888888888889,450,MaximumEntropy,diameter,True,Add-Drop,diameter + MaximumEntropy
+59,H10: 50% of Edges Perturbed,5.111111111111111,450,MaximumEntropy,diameter,True,Add-Drop,diameter + MaximumEntropy
+60,H0: Identical Graphs,0.0,450,ChengLu,diameter,False,Perturb,diameter + ChengLu
+61,H5: 25% of Edges Perturbed,28.444444444444443,450,ChengLu,diameter,True,Perturb,diameter + ChengLu
+62,H10: 50% of Edges Perturbed,30.444444444444443,450,ChengLu,diameter,True,Perturb,diameter + ChengLu
+63,H0: Identical Graphs,0.0,450,ChengLu,diameter,False,Add-Drop,diameter + ChengLu
+64,H5: 25% of Edges Perturbed,4.888888888888889,450,ChengLu,diameter,True,Add-Drop,diameter + ChengLu
+65,H10: 50% of Edges Perturbed,5.111111111111111,450,ChengLu,diameter,True,Add-Drop,diameter + ChengLu
+66,H0: Identical Graphs,0.0,450,Stubmatching,diameter,False,Perturb,diameter + Stubmatching
+67,H5: 25% of Edges Perturbed,28.444444444444443,450,Stubmatching,diameter,True,Perturb,diameter + Stubmatching
+68,H10: 50% of Edges Perturbed,30.444444444444443,450,Stubmatching,diameter,True,Perturb,diameter + Stubmatching
+69,H0: Identical Graphs,0.0,450,Stubmatching,diameter,False,Add-Drop,diameter + Stubmatching
+70,H5: 25% of Edges Perturbed,4.888888888888889,450,Stubmatching,diameter,True,Add-Drop,diameter + Stubmatching
+71,H10: 50% of Edges Perturbed,5.111111111111111,450,Stubmatching,diameter,True,Add-Drop,diameter + Stubmatching
+72,H0: Identical Graphs,0.0,450,MaximumEntropy,deltacon,False,Perturb,deltacon + MaximumEntropy
+73,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Perturb,deltacon + MaximumEntropy
+74,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Perturb,deltacon + MaximumEntropy
+75,H0: Identical Graphs,0.0,450,MaximumEntropy,deltacon,False,Add-Drop,deltacon + MaximumEntropy
+76,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Add-Drop,deltacon + MaximumEntropy
+77,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,deltacon,True,Add-Drop,deltacon + MaximumEntropy
+78,H0: Identical Graphs,0.0,450,ChengLu,deltacon,False,Perturb,deltacon + ChengLu
+79,H5: 25% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Perturb,deltacon + ChengLu
+80,H10: 50% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Perturb,deltacon + ChengLu
+81,H0: Identical Graphs,0.0,450,ChengLu,deltacon,False,Add-Drop,deltacon + ChengLu
+82,H5: 25% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Add-Drop,deltacon + ChengLu
+83,H10: 50% of Edges Perturbed,0.0,450,ChengLu,deltacon,True,Add-Drop,deltacon + ChengLu
+84,H0: Identical Graphs,0.0,450,Stubmatching,deltacon,False,Perturb,deltacon + Stubmatching
+85,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Perturb,deltacon + Stubmatching
+86,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Perturb,deltacon + Stubmatching
+87,H0: Identical Graphs,0.0,450,Stubmatching,deltacon,False,Add-Drop,deltacon + Stubmatching
+88,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Add-Drop,deltacon + Stubmatching
+89,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,deltacon,True,Add-Drop,deltacon + Stubmatching
+90,H0: Identical Graphs,0.0,450,MaximumEntropy,basic_spectral,False,Perturb,basic_spectral + MaximumEntropy
+91,H5: 25% of Edges Perturbed,88.44444444444444,450,MaximumEntropy,basic_spectral,True,Perturb,basic_spectral + MaximumEntropy
+92,H10: 50% of Edges Perturbed,98.66666666666667,450,MaximumEntropy,basic_spectral,True,Perturb,basic_spectral + MaximumEntropy
+93,H0: Identical Graphs,0.0,450,MaximumEntropy,basic_spectral,False,Add-Drop,basic_spectral + MaximumEntropy
+94,H5: 25% of Edges Perturbed,100.0,450,MaximumEntropy,basic_spectral,True,Add-Drop,basic_spectral + MaximumEntropy
+95,H10: 50% of Edges Perturbed,100.0,450,MaximumEntropy,basic_spectral,True,Add-Drop,basic_spectral + MaximumEntropy
+96,H0: Identical Graphs,0.0,450,ChengLu,basic_spectral,False,Perturb,basic_spectral + ChengLu
+97,H5: 25% of Edges Perturbed,88.44444444444444,450,ChengLu,basic_spectral,True,Perturb,basic_spectral + ChengLu
+98,H10: 50% of Edges Perturbed,98.66666666666667,450,ChengLu,basic_spectral,True,Perturb,basic_spectral + ChengLu
+99,H0: Identical Graphs,0.0,450,ChengLu,basic_spectral,False,Add-Drop,basic_spectral + ChengLu
+100,H5: 25% of Edges Perturbed,100.0,450,ChengLu,basic_spectral,True,Add-Drop,basic_spectral + ChengLu
+101,H10: 50% of Edges Perturbed,100.0,450,ChengLu,basic_spectral,True,Add-Drop,basic_spectral + ChengLu
+102,H0: Identical Graphs,0.0,450,Stubmatching,basic_spectral,False,Perturb,basic_spectral + Stubmatching
+103,H5: 25% of Edges Perturbed,88.44444444444444,450,Stubmatching,basic_spectral,True,Perturb,basic_spectral + Stubmatching
+104,H10: 50% of Edges Perturbed,98.66666666666667,450,Stubmatching,basic_spectral,True,Perturb,basic_spectral + Stubmatching
+105,H0: Identical Graphs,0.0,450,Stubmatching,basic_spectral,False,Add-Drop,basic_spectral + Stubmatching
+106,H5: 25% of Edges Perturbed,100.0,450,Stubmatching,basic_spectral,True,Add-Drop,basic_spectral + Stubmatching
+107,H10: 50% of Edges Perturbed,100.0,450,Stubmatching,basic_spectral,True,Add-Drop,basic_spectral + Stubmatching
+108,H0: Identical Graphs,0.0,450,MaximumEntropy,laplacian_spectral,False,Perturb,laplacian_spectral + MaximumEntropy
+109,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,laplacian_spectral,True,Perturb,laplacian_spectral + MaximumEntropy
+110,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,laplacian_spectral,True,Perturb,laplacian_spectral + MaximumEntropy
+111,H0: Identical Graphs,0.0,450,MaximumEntropy,laplacian_spectral,False,Add-Drop,laplacian_spectral + MaximumEntropy
+112,H5: 25% of Edges Perturbed,65.55555555555556,450,MaximumEntropy,laplacian_spectral,True,Add-Drop,laplacian_spectral + MaximumEntropy
+113,H10: 50% of Edges Perturbed,66.66666666666667,450,MaximumEntropy,laplacian_spectral,True,Add-Drop,laplacian_spectral + MaximumEntropy
+114,H0: Identical Graphs,0.0,450,ChengLu,laplacian_spectral,False,Perturb,laplacian_spectral + ChengLu
+115,H5: 25% of Edges Perturbed,0.0,450,ChengLu,laplacian_spectral,True,Perturb,laplacian_spectral + ChengLu
+116,H10: 50% of Edges Perturbed,0.0,450,ChengLu,laplacian_spectral,True,Perturb,laplacian_spectral + ChengLu
+117,H0: Identical Graphs,0.0,450,ChengLu,laplacian_spectral,False,Add-Drop,laplacian_spectral + ChengLu
+118,H5: 25% of Edges Perturbed,65.55555555555556,450,ChengLu,laplacian_spectral,True,Add-Drop,laplacian_spectral + ChengLu
+119,H10: 50% of Edges Perturbed,66.66666666666667,450,ChengLu,laplacian_spectral,True,Add-Drop,laplacian_spectral + ChengLu
+120,H0: Identical Graphs,0.0,450,Stubmatching,laplacian_spectral,False,Perturb,laplacian_spectral + Stubmatching
+121,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,laplacian_spectral,True,Perturb,laplacian_spectral + Stubmatching
+122,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,laplacian_spectral,True,Perturb,laplacian_spectral + Stubmatching
+123,H0: Identical Graphs,0.0,450,Stubmatching,laplacian_spectral,False,Add-Drop,laplacian_spectral + Stubmatching
+124,H5: 25% of Edges Perturbed,65.55555555555556,450,Stubmatching,laplacian_spectral,True,Add-Drop,laplacian_spectral + Stubmatching
+125,H10: 50% of Edges Perturbed,66.66666666666667,450,Stubmatching,laplacian_spectral,True,Add-Drop,laplacian_spectral + Stubmatching
+126,H0: Identical Graphs,0.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
+127,H5: 25% of Edges Perturbed,70.44444444444444,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
+128,H10: 50% of Edges Perturbed,81.11111111111111,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + MaximumEntropy
+129,H0: Identical Graphs,0.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
+130,H5: 25% of Edges Perturbed,100.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
+131,H10: 50% of Edges Perturbed,100.0,450,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + MaximumEntropy
+132,H0: Identical Graphs,0.0,450,ChengLu,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
+133,H5: 25% of Edges Perturbed,70.44444444444444,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
+134,H10: 50% of Edges Perturbed,81.11111111111111,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + ChengLu
+135,H0: Identical Graphs,0.0,450,ChengLu,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
+136,H5: 25% of Edges Perturbed,100.0,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
+137,H10: 50% of Edges Perturbed,100.0,450,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + ChengLu
+138,H0: Identical Graphs,0.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,False,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
+139,H5: 25% of Edges Perturbed,70.44444444444444,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
+140,H10: 50% of Edges Perturbed,81.11111111111111,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,symmetric_normalized_laplacian_spectral + Stubmatching
+141,H0: Identical Graphs,0.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,False,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
+142,H5: 25% of Edges Perturbed,100.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
+143,H10: 50% of Edges Perturbed,100.0,450,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,symmetric_normalized_laplacian_spectral + Stubmatching
+144,H0: Identical Graphs,0.0,450,MaximumEntropy,euclidean_adjacency,False,Perturb,euclidean_adjacency + MaximumEntropy
+145,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Perturb,euclidean_adjacency + MaximumEntropy
+146,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Perturb,euclidean_adjacency + MaximumEntropy
+147,H0: Identical Graphs,0.0,450,MaximumEntropy,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + MaximumEntropy
+148,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + MaximumEntropy
+149,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + MaximumEntropy
+150,H0: Identical Graphs,0.0,450,ChengLu,euclidean_adjacency,False,Perturb,euclidean_adjacency + ChengLu
+151,H5: 25% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Perturb,euclidean_adjacency + ChengLu
+152,H10: 50% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Perturb,euclidean_adjacency + ChengLu
+153,H0: Identical Graphs,0.0,450,ChengLu,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + ChengLu
+154,H5: 25% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + ChengLu
+155,H10: 50% of Edges Perturbed,0.0,450,ChengLu,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + ChengLu
+156,H0: Identical Graphs,0.0,450,Stubmatching,euclidean_adjacency,False,Perturb,euclidean_adjacency + Stubmatching
+157,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Perturb,euclidean_adjacency + Stubmatching
+158,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Perturb,euclidean_adjacency + Stubmatching
+159,H0: Identical Graphs,0.0,450,Stubmatching,euclidean_adjacency,False,Add-Drop,euclidean_adjacency + Stubmatching
+160,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + Stubmatching
+161,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,euclidean_adjacency,True,Add-Drop,euclidean_adjacency + Stubmatching
+162,H0: Identical Graphs,0.0,450,MaximumEntropy,manhattan_adjacency,False,Perturb,manhattan_adjacency + MaximumEntropy
+163,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,manhattan_adjacency,True,Perturb,manhattan_adjacency + MaximumEntropy
+164,H10: 50% of Edges Perturbed,0.4444444444444444,450,MaximumEntropy,manhattan_adjacency,True,Perturb,manhattan_adjacency + MaximumEntropy
+165,H0: Identical Graphs,0.0,450,MaximumEntropy,manhattan_adjacency,False,Add-Drop,manhattan_adjacency + MaximumEntropy
+166,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + MaximumEntropy
+167,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + MaximumEntropy
+168,H0: Identical Graphs,0.0,450,ChengLu,manhattan_adjacency,False,Perturb,manhattan_adjacency + ChengLu
+169,H5: 25% of Edges Perturbed,0.0,450,ChengLu,manhattan_adjacency,True,Perturb,manhattan_adjacency + ChengLu
+170,H10: 50% of Edges Perturbed,0.4444444444444444,450,ChengLu,manhattan_adjacency,True,Perturb,manhattan_adjacency + ChengLu
+171,H0: Identical Graphs,0.0,450,ChengLu,manhattan_adjacency,False,Add-Drop,manhattan_adjacency + ChengLu
+172,H5: 25% of Edges Perturbed,0.0,450,ChengLu,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + ChengLu
+173,H10: 50% of Edges Perturbed,0.0,450,ChengLu,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + ChengLu
+174,H0: Identical Graphs,0.0,450,Stubmatching,manhattan_adjacency,False,Perturb,manhattan_adjacency + Stubmatching
+175,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,manhattan_adjacency,True,Perturb,manhattan_adjacency + Stubmatching
+176,H10: 50% of Edges Perturbed,0.4444444444444444,450,Stubmatching,manhattan_adjacency,True,Perturb,manhattan_adjacency + Stubmatching
+177,H0: Identical Graphs,0.0,450,Stubmatching,manhattan_adjacency,False,Add-Drop,manhattan_adjacency + Stubmatching
+178,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + Stubmatching
+179,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,manhattan_adjacency,True,Add-Drop,manhattan_adjacency + Stubmatching
+180,H0: Identical Graphs,0.0,450,MaximumEntropy,canberra_adjacency,False,Perturb,canberra_adjacency + MaximumEntropy
+181,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Perturb,canberra_adjacency + MaximumEntropy
+182,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Perturb,canberra_adjacency + MaximumEntropy
+183,H0: Identical Graphs,0.0,450,MaximumEntropy,canberra_adjacency,False,Add-Drop,canberra_adjacency + MaximumEntropy
+184,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Add-Drop,canberra_adjacency + MaximumEntropy
+185,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,canberra_adjacency,True,Add-Drop,canberra_adjacency + MaximumEntropy
+186,H0: Identical Graphs,0.0,450,ChengLu,canberra_adjacency,False,Perturb,canberra_adjacency + ChengLu
+187,H5: 25% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Perturb,canberra_adjacency + ChengLu
+188,H10: 50% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Perturb,canberra_adjacency + ChengLu
+189,H0: Identical Graphs,0.0,450,ChengLu,canberra_adjacency,False,Add-Drop,canberra_adjacency + ChengLu
+190,H5: 25% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Add-Drop,canberra_adjacency + ChengLu
+191,H10: 50% of Edges Perturbed,0.0,450,ChengLu,canberra_adjacency,True,Add-Drop,canberra_adjacency + ChengLu
+192,H0: Identical Graphs,0.0,450,Stubmatching,canberra_adjacency,False,Perturb,canberra_adjacency + Stubmatching
+193,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Perturb,canberra_adjacency + Stubmatching
+194,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Perturb,canberra_adjacency + Stubmatching
+195,H0: Identical Graphs,0.0,450,Stubmatching,canberra_adjacency,False,Add-Drop,canberra_adjacency + Stubmatching
+196,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Add-Drop,canberra_adjacency + Stubmatching
+197,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,canberra_adjacency,True,Add-Drop,canberra_adjacency + Stubmatching
+198,H0: Identical Graphs,0.0,450,MaximumEntropy,jaccard_adjacency,False,Perturb,jaccard_adjacency + MaximumEntropy
+199,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Perturb,jaccard_adjacency + MaximumEntropy
+200,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Perturb,jaccard_adjacency + MaximumEntropy
+201,H0: Identical Graphs,0.0,450,MaximumEntropy,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + MaximumEntropy
+202,H5: 25% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + MaximumEntropy
+203,H10: 50% of Edges Perturbed,0.0,450,MaximumEntropy,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + MaximumEntropy
+204,H0: Identical Graphs,0.0,450,ChengLu,jaccard_adjacency,False,Perturb,jaccard_adjacency + ChengLu
+205,H5: 25% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Perturb,jaccard_adjacency + ChengLu
+206,H10: 50% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Perturb,jaccard_adjacency + ChengLu
+207,H0: Identical Graphs,0.0,450,ChengLu,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + ChengLu
+208,H5: 25% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + ChengLu
+209,H10: 50% of Edges Perturbed,0.0,450,ChengLu,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + ChengLu
+210,H0: Identical Graphs,0.0,450,Stubmatching,jaccard_adjacency,False,Perturb,jaccard_adjacency + Stubmatching
+211,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Perturb,jaccard_adjacency + Stubmatching
+212,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Perturb,jaccard_adjacency + Stubmatching
+213,H0: Identical Graphs,0.0,450,Stubmatching,jaccard_adjacency,False,Add-Drop,jaccard_adjacency + Stubmatching
+214,H5: 25% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + Stubmatching
+215,H10: 50% of Edges Perturbed,0.0,450,Stubmatching,jaccard_adjacency,True,Add-Drop,jaccard_adjacency + Stubmatching
