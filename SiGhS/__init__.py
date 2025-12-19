@@ -559,8 +559,7 @@ class SiGhs():
             for u,v in edges2:
                 self.edge_patterns.append([u, v, 2, True, self.met[i], (u, v) in u2, (u, v) in self.g2_set or (u, v) in self.g1_set, (u, v) in self.g1_set, (u, v) in self.g2_set])
             # denote them as randomly generated differences
-        df_ep = pd.DataFrame(self.edge_patterns, columns=['P1', 'P2', 'Graph Number', 'Randomized?', 'Graph Differences', 
-        'Unique?', 'In An Original Graph?', 'In OG Graph 1?', 'In OG Graph 2?'])
+        df_ep = pd.DataFrame(self.edge_patterns, columns=['P1', 'P2', 'Graph Number', 'Randomized?', 'Graph Differences', 'Unique?', 'In An Original Graph?', 'In OG Graph 1?', 'In OG Graph 2?'])
         df_ep.to_csv(f'{self.file_name}EdgeImportance.csv', index=False)
         subset = df_ep[df_ep['In An Original Graph?'] == True]
         s1 = subset[subset['In OG Graph 1?'] == True]
