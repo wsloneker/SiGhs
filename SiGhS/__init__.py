@@ -559,8 +559,64 @@ class SiGhs():
             for u,v in edges2:
                 self.edge_patterns.append([u, v, 2, True, self.met[i], (u, v) in u2, (u, v) in self.g2_set or (u, v) in self.g1_set, (u, v) in self.g1_set, (u, v) in self.g2_set])
             # denote them as randomly generated differences
-        df_ep = pd.DataFrame(self.edge_patterns, columns=['P1', 'P2', 'Graph Number', 'Randomized?', 'Graph Differences', 'Unique?', 'In An Original Graph?', 'In OG Graph 1?', 'In OG Graph 2?'])
+        df_ep = pd.DataFrame(self.edge_patterns, columns=['P1', 'P2', 'Graph Number', 'Randomized?', 'Graph Differences', 
+        'Unique?', 'In An Original Graph?', 'In OG Graph 1?', 'In OG Graph 2?'])
         df_ep.to_csv(f'{self.file_name}EdgeImportance.csv', index=False)
+        subset = df_ep[df_ep['In An Original Graph?'] == True]
+        s1 = subset[subset['In OG Graph 1?'] == True]
+        s2 = subset[subset['In OG Graph 2?'] == True]
+        u1 = set()
+        u2 = set()
+        u = set()
+        weights = []
+        weights1 = []
+        weights2 = []
+        p1s = list(subset['P1'])
+        p2s = list(subset['P2'])
+        for i in range(0, len(p1s)):
+            if (p1s[i], p2s[i]) not in u:
+                curr = subset[subset['P1'] == p1s[i]]
+                curr = curr[curr['P2'] == p2s[i]]
+                w1 = 0
+                for el in list(curr['Unique?']):
+                    if el:
+                        w1 += 1
+                w1 /= len(list(curr['Unique?']))
+                w2 = np.mean(list(curr['Graph Differences']))
+                weights.append([p1s[i], p2s[i], w1, w2])
+                u.add((p1s[i], p2s[i]))
+        p1s = list(s1['P1'])
+        p2s = list(s1['P2'])
+        for i in range(0, len(p1s)):
+            if (p1s[i], p2s[i]) not in u1:
+                curr = s1[s1['P1'] == p1s[i]]
+                curr = curr[curr['P2'] == p2s[i]]
+                w1 = 0
+                for el in list(curr['Unique?']):
+                    if el:
+                        w1 += 1
+                w1 /= len(list(curr['Unique?']))
+                w2 = np.mean(list(curr['Graph Differences']))
+                weights1.append([p1s[i], p2s[i], w1, w2])
+                u1.add((p1s[i], p2s[i]))
+        p1s = list(s2['P1'])
+        p2s = list(s2['P2'])
+        for i in range(0, len(p1s)):
+            if (p1s[i], p2s[i]) not in u2:
+                curr = s2[s2['P1'] == p1s[i]]
+                curr = curr[curr['P2'] == p2s[i]]
+                w1 = 0
+                for el in list(curr['Unique?']):
+                    if el:
+                        w1 += 1
+                w1 /= len(list(curr['Unique?']))
+                w2 = np.mean(list(curr['Graph Differences']))
+                weights2.append([p1s[i], p2s[i], w1, w2])
+                u2.add((p1s[i], p2s[i]))
+        cols = ['P1', 'P2', 'Average Uniqueness', 'Average Graph Difference']
+        pd.DataFrame(weights, columns=cols).to_csv('AllTrueEdgesWeight.csv')
+        pd.DataFrame(weights1, columns=cols).to_csv('AllG1TrueEdgesWeight.csv')
+        pd.DataFrame(weights2, columns=cols).to_csv('AllG2TrueEdgesWeight.csv')
         results.append([self.og_difference, 'OG Difference']) # add original difference to dataframe
         if self.bootstrap: # if bootstrapping is true
             for sim in range(0, self.sim): # for the number of simulations, bootstrap a random difference from the perturbed difference
