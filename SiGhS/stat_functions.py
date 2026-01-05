@@ -192,10 +192,67 @@ class snlaplacian_spectral_difference():
             sm += (eig1[i] - eig2[i]) ** 2
         diff = sqrt(sm)
         return diff
-
+# https://www.dsaproblem.com/solution/graph-theory-problem/implement-an-algorithm-to-calculate-the-average-path-length-in-a-directed-graph
 class averagepath_difference():
     def __init__(self): 
         super(averagepath_difference, self).__init__()
+    def dir_avg_path(self, n, graph):
+        dist = [[float('inf')] * n for _ in range(n)]
+        for i in range(n):
+            for j in range(n):
+                if i == j:
+                    dist[i][j] = 0
+                elif graph[i][j] == 1:
+                    dist[i][j] = 1
+        for k in range(n):
+            for i in range(n):
+                for j in range(n):
+                    dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])
+        total_path_length = 0
+        count = 0
+        for i in range(n):
+            for j in range(n):
+                if i != j and dist[i][j] != float('inf'):
+                    total_path_length += dist[i][j]
+                    count += 1
+        if n <= 1 or count == 0:
+            return 0.00 
+        return round(total_path_length / (n * (n - 1)), 2)
+     def networkx2ei(self, g):
+        ei = [e for e in g.edges]
+        l1 = []
+        l2 = []
+        w = []
+        mx = 0
+        for i in range(0, len(ei)):
+            p1 = ei[i][0]
+            p2 = ei[i][1]
+            if 'weight' in g[p1][p2].keys():
+                we = g[p1][p2]["weight"]
+            else:
+                we = 1.0
+            w.append(we)
+            l1.append(p1)
+            l2.append(p2)
+        return np.array([l1, l2, w])
+    def networkx2adj(self, g):
+        arr = self.networkx2ei(g)
+        adj = np.zeros((self.num_nodes, self.num_nodes))
+        for i in range(0, arr.shape[1]):
+            p1 = arr[0, i]
+            p2 = arr[1, i]
+            w = g[p1][p2]["weight"]
+            adj[int(p1)][int(p2)] = w
+        return adj
+    def dir_avg_avg_path(self, G):
+        avg = 0
+        ne = G.number_of_edges()
+        A = list((G.subgraph(c) for c in nx.connected_components(G)))
+        for C in A:
+            curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
+            w = C.number_of_edges() / ne
+            avg += curr * w
+        return avg
     def avg_avg_path(self, G):
         avg = 0
         ne = G.number_of_edges()
@@ -207,8 +264,14 @@ class averagepath_difference():
         return avg
     def graph_difference(self, g1, g2):
         # diff = abs(nx.average_shortest_path_length(g1) - nx.average_shortest_path_length(g2))
-        a1 = self.avg_avg_path(g1)
-        a2 = self.avg_avg_path(g2)
+        if not nx.is_directed(g1):
+            a1 = self.avg_avg_path(g1)
+        else:
+            a1 = self.dir_avg_avg_path(g1)
+        if not nx.is_directed(g2):
+            a2 = self.avg_avg_path(g2)
+        else:
+            a2 = self.dir_avg_avg_path(g2)
         diff = abs(a1 - a2)
         return diff
 
