@@ -613,9 +613,9 @@ class SiGhs():
                 weights2.append([p1s[i], p2s[i], w1, w2])
                 u2.add((p1s[i], p2s[i]))
         cols = ['P1', 'P2', 'Average Uniqueness', 'Average Graph Difference']
-        pd.DataFrame(weights, columns=cols).to_csv('AllTrueEdgesWeight.csv')
-        pd.DataFrame(weights1, columns=cols).to_csv('AllG1TrueEdgesWeight.csv')
-        pd.DataFrame(weights2, columns=cols).to_csv('AllG2TrueEdgesWeight.csv')
+        pd.DataFrame(weights, columns=cols).to_csv(f'{self.file_name}AllTrueEdgesWeight.csv')
+        pd.DataFrame(weights1, columns=cols).to_csv(f'{self.file_name}AllG1TrueEdgesWeight.csv')
+        pd.DataFrame(weights2, columns=cols).to_csv(f'{self.file_name}AllG2TrueEdgesWeight.csv')
         results.append([self.og_difference, 'OG Difference']) # add original difference to dataframe
         if self.bootstrap: # if bootstrapping is true
             for sim in range(0, self.sim): # for the number of simulations, bootstrap a random difference from the perturbed difference
