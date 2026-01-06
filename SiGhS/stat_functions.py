@@ -237,21 +237,31 @@ class averagepath_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         arr = self.networkx2ei(g)
-        adj = np.zeros((self.num_nodes, self.num_nodes))
+        adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
             p1 = arr[0, i]
             p2 = arr[1, i]
             w = g[p1][p2]["weight"]
             adj[int(p1)][int(p2)] = w
         return adj
+    # def dir_avg_avg_path(self, G):
+    #     avg = 0
+    #     ne = G.number_of_edges()
+    #     A = list((G.subgraph(c) for c in nx.connected_components(G)))
+    #     for C in A:
+    #         curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
+    #         w = C.number_of_edges() / ne
+    #         avg += curr * w
+    #     return avg
     def dir_avg_avg_path(self, G):
-        avg = 0
-        ne = G.number_of_edges()
-        A = list((G.subgraph(c) for c in nx.connected_components(G)))
-        for C in A:
-            curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
-            w = C.number_of_edges() / ne
-            avg += curr * w
+        #avg = 0
+        # ne = G.number_of_edges()
+        # A = list((G.subgraph(c) for c in nx.connected_components(G)))
+        # for C in A:
+            # curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
+            # w = C.number_of_edges() / ne
+            # avg += curr * w
+        avg = self.dir_avg_path(G.number_of_nodes(), self.networkx2adj(G))
         return avg
     def avg_avg_path(self, G):
         avg = 0
@@ -294,10 +304,19 @@ class diameter_difference():
             w = C.number_of_edges() / ne
             avg += curr * w
         return avg
+    def dir_avg_diameter(self, G):
+        avg = nx.diameter(G)
+        return avg
     def graph_difference(self, g1, g2):
         # diff =  abs(nx.diameter(g1) - nx.diameter(g2))
-        a1 = self.avg_diameter(g1)
-        a2 = self.avg_diameter(g2)
+        if not nx.is_directed(g1):
+            a1 = self.avg_diameter(g1)
+        else:
+            a1 = self.dir_avg_diameter(g1)
+        if not nx.is_directed(g2):
+            a2 = self.avg_diameter(g2)
+        else:
+            a2 = self.dir_avg_diameter(g2)
         diff = abs(a1 - a2)
         return diff
         
