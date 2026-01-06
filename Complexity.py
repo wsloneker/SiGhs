@@ -38,11 +38,11 @@ def get_graph(weighted, n_nodes, p_edge, err=1e-7):
     return og_graph
 
 lst = []
-n_nodes = [10, 20, 30]
+n_nodes = [100, 200, 300]
 p_edge = float(sys.argv[1])
 metric = sys.argv[2]
 weight = False
-aligned_nodes = [True, False]
+aligned_nodes = [True]
 methods = []
 runs = 10
 folder1 = 'Complexity/'
