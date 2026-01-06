@@ -218,7 +218,7 @@ class averagepath_difference():
         if n <= 1 or count == 0:
             return 0.00 
         return round(total_path_length / (n * (n - 1)), 2)
-     def networkx2ei(self, g):
+    def networkx2ei(self, g):
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
