@@ -46,7 +46,7 @@ aligned_nodes = [True]
 methods = []
 runs = 10
 folder1 = 'Complexity/'
-ty = 'bokeh'
+ty = 'sns'
 cpuCount = os.cpu_count()
 print(cpuCount)
 num_sims = [100]
