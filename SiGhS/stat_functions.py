@@ -268,7 +268,7 @@ class averagepath_difference():
         ne = G.number_of_edges()
         A = list((G.subgraph(c) for c in nx.connected_components(G)))
         for C in A:
-            curr = nx.average_shortest_path_length(C)
+            curr = nx.average_shortest_path_length(C, weight='weight')
             w = C.number_of_edges() / ne
             avg += curr * w
         return avg
@@ -300,7 +300,7 @@ class diameter_difference():
         ne = G.number_of_edges()
         A = list((G.subgraph(c) for c in nx.connected_components(G)))
         for C in A:
-            curr = nx.diameter(C)
+            curr = nx.diameter(C, weight='weight')
             w = C.number_of_edges() / ne
             avg += curr * w
         return avg
