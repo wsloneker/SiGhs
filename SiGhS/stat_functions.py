@@ -305,7 +305,13 @@ class diameter_difference():
             avg += curr * w
         return avg
     def dir_avg_diameter(self, G):
-        avg = nx.diameter(G)
+        A = list(nx.strongly_connected_components(G))
+        avg = 0
+        ne = G.number_of_edges()
+        for C in A:
+            curr = nx.diameter(C, weight='weight')
+            w = C.number_of_edges() / ne
+            avg += curr * w
         return avg
     def graph_difference(self, g1, g2):
         # diff =  abs(nx.diameter(g1) - nx.diameter(g2))
