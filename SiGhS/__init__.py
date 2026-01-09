@@ -309,12 +309,14 @@ class SiGhs():
         gr1 = self.ei2networkx(np.array([l1, l2, l3]), num_nodes=g1.number_of_nodes(), direc=g1.is_directed())
         return gr1
     def stubmatching(self, g):
-        sequence = [d for v, d in g.degree()]
         if not g.is_directed():
+            sequence = [d for v, d in g.degree()]
             G = nx.configuration_model(sequence)
             G = nx.Graph(G)
         else:
-            G = nx.directed_configuration_model(sequence)
+            din = list(d for n, d in D.in_degree())
+            dout = list(d for n, d in D.out_degree())
+            G = nx.directed_configuration_model(din, dout)
             G = nx.DiGraph(G)
         # G.remove_edges_from(nx.selfloop_edges(G))
         arr = self.networkx2ei(G)
