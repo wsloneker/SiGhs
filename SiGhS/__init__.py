@@ -314,8 +314,8 @@ class SiGhs():
             G = nx.configuration_model(sequence)
             G = nx.Graph(G)
         else:
-            din = list(d for n, d in D.in_degree())
-            dout = list(d for n, d in D.out_degree())
+            din = list(d for n, d in g.in_degree())
+            dout = list(d for n, d in g.out_degree())
             G = nx.directed_configuration_model(din, dout)
             G = nx.DiGraph(G)
         # G.remove_edges_from(nx.selfloop_edges(G))
