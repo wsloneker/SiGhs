@@ -23,11 +23,13 @@ warnings.simplefilter('ignore')
 
 
 class SiGhs():
-    def __init__(self, g1, g2, sim=10**3, undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         self.ty = ty
-        self.graph1 = self.process_graph(g1)
-        self.graph2 = self.process_graph(g2)
+        d1 = not undirected1
+        d2 = not undirected2
+        self.graph1 = self.process_graph(g1, nn=nn1, direc=d1)
+        self.graph2 = self.process_graph(g2, nn=nn2, direc=d2)
         self.undirected1 = undirected1
         self.undirected2 = undirected2
         if self.undirected1:
@@ -126,9 +128,9 @@ class SiGhs():
     #     mean_diff = self.adj_diff(mn1, mn2)
     #     sig_diff = self.adj_diff(s1, s2)
     #     return mean_diff, sig_diff
-    def process_graph(self, graph1, nn='unknown'):
+    def process_graph(self, graph1, nn='unknown', direc=False):
         if isinstance(graph1, str): # see if the graph is a file
-            graph1 = self.eifile2networkx(graph1, num_nodes=nn) # convert to networkx file if relevent
+            graph1 = self.eifile2networkx(graph1, num_nodes=nn, direc=direc) # convert to networkx file if relevent
         elif isinstance(graph1, np.ndarray) or torch.is_tensor(graph1) or isinstance(graph1, list):
             if torch.is_tensor(graph1):
                 graph1 = graph1.numpy()
@@ -136,11 +138,11 @@ class SiGhs():
                 graph1 = np.array(graph1)
             else:
                 graph1 = graph1
-            graph1 = self.ei2networkx(graph1, num_nodes=nn)
+            graph1 = self.ei2networkx(graph1, num_nodes=nn, direc=direc)
         else:
             graph1 = graph1
         return graph1
-    def eifile2networkx(self, g, num_nodes='unknown'):
+    def eifile2networkx(self, g, num_nodes='unknown', direc=False):
         '''
             Convert an edge index file to a networkx graph
         '''
@@ -163,7 +165,7 @@ class SiGhs():
             p2 = list(df['P2'])
         else:
             arr = np.load(g)
-            gr = self.ei2networkx(arr, num_nodes=num_nodes)
+            gr = self.ei2networkx(arr, num_nodes=num_nodes, direc=direc)
         if ty in ['csv', 'tsv', 'txt', 'lsx']:
             if 'Weight' in list(df.columns):
                 weights = np.array(list(df['Weight']))
@@ -186,7 +188,7 @@ class SiGhs():
                 p2 = int(ei[i][1])
                 gr[p1][p2]["weight"] = w
         return gr
-    def ei2networkx(self, arr, num_nodes='unknown'):
+    def ei2networkx(self, arr, num_nodes='unknown', direc=False):
         '''
             Convert array to a networkx graph
         '''
@@ -201,7 +203,10 @@ class SiGhs():
             n2 = max(p2) + 1
             num_nodes = max(n1, n2)
         num_nodes = int(num_nodes)
-        gr = nx.Graph()
+        if direc:
+            gr = nx.DiGraph()
+        else:
+            gr = nx.Graph()
         gr.add_nodes_from([i for i in range(0, num_nodes)])
         lst = []
         for i in range(0, len(p1)):
@@ -301,12 +306,16 @@ class SiGhs():
             l1.append(p1)
             l2.append(p2)
             l3.append(1.0)
-        gr1 = self.ei2networkx(np.array([l1, l2, l3]), num_nodes=g1.number_of_nodes())
+        gr1 = self.ei2networkx(np.array([l1, l2, l3]), num_nodes=g1.number_of_nodes(), direc=g1.is_directed())
         return gr1
     def stubmatching(self, g):
         sequence = [d for v, d in g.degree()]
-        G = nx.configuration_model(sequence)
-        G = nx.Graph(G)
+        if not g.is_directed():
+            G = nx.configuration_model(sequence)
+            G = nx.Graph(G)
+        else:
+            G = nx.directed_configuration_model(sequence)
+            G = nx.DiGraph(G)
         # G.remove_edges_from(nx.selfloop_edges(G))
         arr = self.networkx2ei(G)
         for i in range(0, arr.shape[1]):
