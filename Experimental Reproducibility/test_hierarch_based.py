@@ -99,7 +99,7 @@ def graph_perturb(g, nums, ty):
         ne = graph.number_of_edges()
     return graph
 def get_hierarchical(n, c):
-    g = Graph.Tree(n=n, children=c)
+    g = ig.Graph.Tree(n=n, children=c)
     G = g.to_networkx()
     return G
 def get_results(compart_model, metric_calc, runs, pty, metric, n, child, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
