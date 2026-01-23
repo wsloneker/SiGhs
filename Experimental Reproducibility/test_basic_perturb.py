@@ -113,17 +113,14 @@ def graph_perturb(g, nums, ty):
 def get_results(compart_model, metric_calc, runs, num_node, density, pty, metric, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
     set_seed(np.random.randint(0, 1000001))
     df = []
-    # mu = 0
-    # sigma = 1
-    # nu = 4
-    ct = og_graph.number_of_edges()
-    # ct1 = int(ct * .05)
-    ct1 = int(ct * 0.25)
-    print(ct1)
-    weighted = False
-    num_edges = og_graph.number_of_edges()
     for run in range(1, runs + 1):
         og_graph = get_og_graph(num_node, density)
+        ct = og_graph.number_of_edges()
+        # ct1 = int(ct * .05)
+        ct1 = int(ct * 0.25)
+        print(ct1)
+        weighted = False
+        num_edges = og_graph.number_of_edges()
         g1 = og_graph
         new5 = graph_perturb(og_graph.copy(), ct1, pty)
         new10 = graph_perturb(new5.copy(), ct1, pty)
@@ -234,7 +231,7 @@ else:
 def get_og_graph(n, p, err=1e-7):
     gr = nx.erdos_renyi_graph(n, p)
     while nx.density(gr) > p + err or nx.density(gr) < p - err:
-        gr = nx.erdos_renyi_grapn(n, p)
+        gr = nx.erdos_renyi_graph(n, p)
     return gr
 compart_models = ['MaximumEntropy', 'ChengLu', 'Stubmatching', 'LRA', 'Curveball']
 runs = 50
@@ -243,7 +240,7 @@ num_nodes = [100, 200, 300]
 densitys = [0.1, 0.2, 0.3]
 tys = ['Perturb', 'Add-Drop', 'Drop']
 for num_node in num_nodes:
-    for density in densities:
+    for density in densitys:
         for pty in tys:
             for compart_model in compart_models:
                 print(compart_model, metric_calc)
