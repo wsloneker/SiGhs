@@ -135,7 +135,7 @@ def get_results(compart_model, metric_calc, runs, pty, metric, n, child, num_sim
         
         if run == 1 and sys.argv[1] == 'NPD' and compart_model == 'ChengLu':
             nx.draw(og_graph, node_size=2.5)
-            plt.savefig(f'OG_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}_{man_type}_{metric}.png') 
+            plt.savefig(f'OG_Graph_BioPerturb_Hierarchical{n}_{child}_{pty}_{metric}.png') 
             plt.clf()
             # nx.draw(new1, node_size=2.5)
             # plt.savefig(f'Drop0.05_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}{metric}.png') 
@@ -150,7 +150,7 @@ def get_results(compart_model, metric_calc, runs, pty, metric, n, child, num_sim
             # plt.savefig(f'Drop0.2_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}{metric}.png') 
             # plt.clf()
             nx.draw(new5, node_size=2.5)
-            plt.savefig(f'Drop0.25_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}_{man_type}_{metric}.png') 
+            plt.savefig(f'Drop0.25_Graph_BioPerturb_Hierarchical{n}_{child}_{pty}_{metric}.png') 
             plt.clf()
             # nx.draw(new6, node_size=2.5)
             # plt.savefig(f'Drop0.3_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}{metric}.png') 
@@ -165,7 +165,7 @@ def get_results(compart_model, metric_calc, runs, pty, metric, n, child, num_sim
             # plt.savefig(f'Drop0.45_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}{metric}.png') 
             # plt.clf()
             nx.draw(new10, node_size=2.5)
-            plt.savefig(f'Drop0.5_Graph_BioPerturb_Hierarchical{n}_{m}_{k}_{pty}_{man_type}_{metric}.png') 
+            plt.savefig(f'Drop0.5_Graph_BioPerturb_Hierarchical{n}_{child}_{pty}_{metric}.png')  
             plt.clf()
         fn = f'DiffFeatIdenticalGraphRun{run}'
         g2 = og_graph
