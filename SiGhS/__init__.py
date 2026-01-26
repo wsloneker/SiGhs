@@ -23,11 +23,12 @@ warnings.simplefilter('ignore')
 
 
 class SiGhs():
-    def __init__(self, g1, g2, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, import_node=False, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         self.ty = ty
         d1 = not undirected1
         d2 = not undirected2
+        self.import_node = import_node
         self.graph1 = self.process_graph(g1, nn=nn1, direc=d1)
         self.graph2 = self.process_graph(g2, nn=nn2, direc=d2)
         self.undirected1 = undirected1
@@ -542,6 +543,25 @@ class SiGhs():
             Flatten an array
         '''
         return [x for xs in xss for x in xs]
+    def handle_important_nodes(self, g1, g2):
+        sift = SiFt(g1, g2, og_diff=self.og_difference, metric_calculation=self.metric_calculation)
+        dic = sift.effect_mask_on_diff(g1, g2)
+        return dic
+    def permute_node_diff(self, l1, l2, og_effect):
+        dic = dict()
+        for i in range(0, len(l1)):
+            d = self.handle_important_nodes(l1[i], l2[i])
+            for key in list(d.keys()):
+                if key not in list(d.keys):
+                    dic[key] = []
+                dic[key].append(d[key])
+        imp_nodes = dict()
+        for key in list(dic.keys()):
+            curr_lst = dic[key]
+            stat = sum(i >= og_effect[key] for i in curr_lst)
+            p_val = stat / len(curr_lst)
+            imp_nodes[key] = p_val
+        return imp_nodes
     def significance_results(self):
         '''
             Calcuate whether the difference between graphs is significant.
@@ -555,7 +575,16 @@ class SiGhs():
             l1.append(g1)
             l2.append(g2)
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        
+        if self.import_node:
+            self.og_effect = self.handle_important_nodes(self.graph1, self.graph2)
+            imp_nodes = self.permute_node_diff(l1, l2, self.og_effect)
+            node_effect = []
+            for key in list(imp_nodes.keys()):
+                node_p = imp_nodes[key]
+                imp = node_p <= self.sig_level
+                node_effect.append([key, self.og_effect[key], node_p, imp])
+            df_node = pd.DataFrame(node_effect, columns=['Node', 'Effect On Graph', 'P-Value', 'Important?'])
+            df_node.to_csv(f'{self.file_name}NodeImportance.csv', index=False)
         results = [] # create dataframe
         for i in range(0, len(self.met)):
             results.append([self.met[i], 'Perturbed Difference']) # add differences to dataframe as record
