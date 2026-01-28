@@ -161,57 +161,111 @@ H2: 50% of Edges Perturbed,22.0,50,Stubmatching,clustering,True,Add-Drop,10,400,
 H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,Add-Drop,10,1200,clustering + Stubmatching
 H1: 25% of Edges Perturbed,18.0,50,Stubmatching,clustering,True,Add-Drop,10,1200,clustering + Stubmatching
 H2: 50% of Edges Perturbed,20.0,50,Stubmatching,clustering,True,Add-Drop,10,1200,clustering + Stubmatching
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,3,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,3,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,3,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,3,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,3,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,3,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,5,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,5,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,5,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,5,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,5,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,5,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,10,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,10,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,10,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,10,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,10,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,10,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,3,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,14.0,50,MaximumEntropy,nlsd,True,Add-Drop,3,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,58.0,50,MaximumEntropy,nlsd,True,Add-Drop,3,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,3,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,3,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,3,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,5,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,46.0,50,MaximumEntropy,nlsd,True,Add-Drop,5,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,90.0,50,MaximumEntropy,nlsd,True,Add-Drop,5,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,5,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,5,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,5,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,10,100,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,72.0,50,MaximumEntropy,nlsd,True,Add-Drop,10,100,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,98.0,50,MaximumEntropy,nlsd,True,Add-Drop,10,100,nlsd + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,10,400,nlsd + MaximumEntropy
 H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,10,400,nlsd + MaximumEntropy
 H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,nlsd,True,Add-Drop,10,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,3,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,3,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,3,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,3,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,3,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,3,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,5,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,5,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,5,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,5,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,5,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,5,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,10,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,10,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,10,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,10,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,10,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,10,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,3,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,14.0,50,ChengLu,nlsd,True,Add-Drop,3,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,66.0,50,ChengLu,nlsd,True,Add-Drop,3,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,3,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,3,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,3,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,5,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,62.0,50,ChengLu,nlsd,True,Add-Drop,5,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,84.0,50,ChengLu,nlsd,True,Add-Drop,5,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,5,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,5,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,5,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,10,100,nlsd + ChengLu
+H1: 25% of Edges Perturbed,86.0,50,ChengLu,nlsd,True,Add-Drop,10,100,nlsd + ChengLu
+H2: 50% of Edges Perturbed,96.0,50,ChengLu,nlsd,True,Add-Drop,10,100,nlsd + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,10,400,nlsd + ChengLu
 H1: 25% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,10,400,nlsd + ChengLu
 H2: 50% of Edges Perturbed,100.0,50,ChengLu,nlsd,True,Add-Drop,10,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,3,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,3,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,3,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,3,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,3,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,3,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,5,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,5,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,5,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,5,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,5,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,5,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,10,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,10,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,10,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,10,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,10,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,10,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,3,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,3,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,3,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,3,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,3,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,3,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,5,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,5,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,5,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,5,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,5,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,5,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,10,100,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,10,100,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,10,100,nlsd + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,10,400,nlsd + Stubmatching
 H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,10,400,nlsd + Stubmatching
 H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,10,400,nlsd + Stubmatching
