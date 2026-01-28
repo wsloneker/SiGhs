@@ -377,6 +377,60 @@ H2: 50% of Edges Perturbed,100.0,50,Stubmatching,laplacian_spectral,True,Add-Dro
 H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,Add-Drop,1200,laplacian_spectral + Stubmatching
 H1: 25% of Edges Perturbed,100.0,50,Stubmatching,laplacian_spectral,True,Add-Drop,1200,laplacian_spectral + Stubmatching
 H2: 50% of Edges Perturbed,100.0,50,Stubmatching,laplacian_spectral,True,Add-Drop,1200,laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Perturb,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,10.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Perturb,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,94.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Perturb,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Add-Drop,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Add-Drop,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,False,Add-Drop,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + MaximumEntropy
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Perturb,100,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,20.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Perturb,400,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Perturb,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Add-Drop,100,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Add-Drop,400,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,False,Add-Drop,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + ChengLu
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Perturb,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,12.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,50.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Perturb,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Perturb,1200,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Perturb,1200,symmetric_normalized_laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Add-Drop,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,100,symmetric_normalized_laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Add-Drop,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,400,symmetric_normalized_laplacian_spectral + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,Add-Drop,1200,symmetric_normalized_laplacian_spectral + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,Add-Drop,1200,symmetric_normalized_laplacian_spectral + Stubmatching
 H0: Identical Graphs,0.0,50,MaximumEntropy,euclidean_adjacency,False,Perturb,100,euclidean_adjacency + MaximumEntropy
 H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,euclidean_adjacency,True,Perturb,100,euclidean_adjacency + MaximumEntropy
 H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,euclidean_adjacency,True,Perturb,100,euclidean_adjacency + MaximumEntropy
@@ -593,3 +647,21 @@ H2: 50% of Edges Perturbed,0.0,50,Stubmatching,jaccard_adjacency,True,Add-Drop,4
 H0: Identical Graphs,0.0,50,Stubmatching,jaccard_adjacency,False,Add-Drop,1200,jaccard_adjacency + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,jaccard_adjacency,True,Add-Drop,1200,jaccard_adjacency + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,jaccard_adjacency,True,Add-Drop,1200,jaccard_adjacency + Stubmatching
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Perturb,400,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,400,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Perturb,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,nlsd,False,Add-Drop,400,nlsd + MaximumEntropy
+H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Add-Drop,400,nlsd + MaximumEntropy
+H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,nlsd,True,Add-Drop,400,nlsd + MaximumEntropy
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Perturb,400,nlsd + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,400,nlsd + ChengLu
+H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Perturb,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,nlsd,False,Add-Drop,400,nlsd + ChengLu
+H1: 25% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Add-Drop,400,nlsd + ChengLu
+H2: 50% of Edges Perturbed,0.0,50,ChengLu,nlsd,True,Add-Drop,400,nlsd + ChengLu
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Perturb,400,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,400,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,nlsd,True,Perturb,400,nlsd + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,Add-Drop,400,nlsd + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,400,nlsd + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,nlsd,True,Add-Drop,400,nlsd + Stubmatching
