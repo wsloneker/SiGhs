@@ -233,7 +233,7 @@ def get_og_graph(n, p, err=1e-7):
     while nx.density(gr) > p + err or nx.density(gr) < p - err:
         gr = nx.erdos_renyi_graph(n, p)
     return gr
-compart_models = ['MaximumEntropy', 'ChengLu', 'Stubmatching', 'LRA', 'Curveball']
+compart_models = [sys.argv[2]]
 runs = 50
 df_lst = []
 num_nodes = [100, 200, 300]
