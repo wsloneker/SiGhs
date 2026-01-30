@@ -405,7 +405,7 @@ class SGAT(torch.nn.Module):
         mask2 = self.alpha2[0:self.ne2]
         g1 = self.get_graph(edge_index1, mask1, self.nn1, self.dir1)
         g2 = self.get_graph(edge_index2, mask2, self.nn2, self.dir2)
-        diff = self.metric_calc.graph_difference(g1, g2)
+        diff = torch.tensor([self.metric_calc.graph_difference(g1, g2)], dtype=torch.float32)
         return diff
 class model_best_params():
     def __init__(self, x1, x2, edge_index1, edge_index2, num_features1, num_features2, 
@@ -469,9 +469,9 @@ class model_best_params():
             model.train()
             out = model(self.x1, self.edge_index1, self.x2, self.edge_index2)
             if self.att_type == 'GATv2':
-                loss = criterion(out, self.og_diff)
+                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32))
             elif self.att_type == 'SGAT':
-                loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2)
+                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
             else:
                 if epoch == 1:
                     weights = np.ones((self.ne1,))
@@ -485,7 +485,7 @@ class model_best_params():
                 weights = model.alpha2[0:self.ne2]
                 new = eig_vals(self.edge_index2, weights, self.nn2)
                 t2 = compute_spectral_topo_loss(eigen_values, new)
-                loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
+                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
             running_loss += loss.item()
             loss.backward(retain_graph=True)    
             optimizer.step()
@@ -628,9 +628,9 @@ class SignEd():
                 model.train()
                 out = model(self.x1, self.edge_index1, self.x2, self.edge_index2)
                 if self.att_type == 'GATv2':
-                    loss = criterion(out, self.og_diff)
+                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32))
                 elif self.att_type == 'SGAT':
-                    loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2)
+                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
                 else:
                     if epoch == 1:
                         weights = np.ones((self.ne1,))
@@ -644,7 +644,7 @@ class SignEd():
                     weights = model.alpha2[0:self.ne2]
                     new = eig_vals(self.edge_index2, weights, self.nn2)
                     t2 = compute_spectral_topo_loss(eigen_values, new)
-                    loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
+                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
                 running_loss += loss.item()
                 loss.backward(retain_graph=True)    
                 optimizer.step()
