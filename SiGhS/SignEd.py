@@ -1,4 +1,4 @@
-from SiGhS import SiGhs
+from .SiGhS import SiGhs
 import networkx as nx
 import numpy as np
 import torch
@@ -493,8 +493,8 @@ class model_best_params():
             optimizer.step()
             optimizer.zero_grad()  # Clear gradients
         model.eval()
-        y_true = [self.og_diff]
-        y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
+        y_true = self.og_diff
+        y_pred = model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()
         mse = mean_squared_error(y_true, y_pred)
         return mse, running_loss
     def get_best_params(self, n_trials=1000):
@@ -597,7 +597,7 @@ class SignEd():
         m1 = torch.where(mask >= 0.5, True, False)
         edges = ei[:, m1]
         return edges
-    def important_edges(self):
+    def build_up_params(self):
         prior_params = dict()
         for att_type in self.att_types:
             get_model = model_best_params(self.x1, self.x2, self.edge_index1, self.edge_index2, 
@@ -652,22 +652,27 @@ class SignEd():
                 optimizer.step()
                 optimizer.zero_grad()  # Clear gradients
                 model.eval()
-                y_true = [self.og_diff]
-                y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
+                y_true = self.og_diff
+                y_pred = model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()
                 mse = mean_squared_error(y_true, y_pred)
                 print(f'Loss: {running_loss:.4f}, MSE: {mse:.4f}')
             self.all_perform[att_type] = mse
             mask1 = model.alpha1[0:self.ne1]
             mask2 = model.alpha2[0:self.ne2]
-            m1 = self.masked_ei(self.edge_index1, mask1).numpy()
-            m2 = self.masked_ei(self.edge_index2, mask2).numpy()
+            m1 = self.masked_ei(self.edge_index1, mask1)
+            m2 = self.masked_ei(self.edge_index2, mask2)
             self.all_masked1[att_type] = m1
             self.all_masked2[att_type] = m2
             if mse < self.best_perform:
                 self.import_edges1 = m1
                 self.import_edges2 = m2
                 self.best_model = att_type
-                best_full1 = mask1
-                best_full2 = mask2
                 self.best_perform = mse
-        return self.import_edges1, self.import_edges2, self.best_perform, self.best_model, best_full1, best_full2, self.edge_index1.numpy(), self.edge_index2.numpy()
+        return self.import_edges1, self.import_edges2, self.best_perform, self.best_model
+        self.import_edges1 = []
+        self.import_edges2 = []
+        self.all_perform = dict()
+        self.all_eis = dict()
+# loss == gatv2/sgatv2/ci-sgatv2 loss + MSE(OG_diff, output_diff) --> ie masked difference
+# what are the node features?
+# node centrality
