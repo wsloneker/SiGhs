@@ -381,9 +381,7 @@ class SGAT(torch.nn.Module):
             p2 = int(ei[i][1])
             gr[p1][p2]["weight"] = float(w)
         return gr
-    def forward(self, x1, edge_index1, x2, edge_index2, batch=None):
-        if batch == None:
-            batch = torch.zeros(x.size(0), dtype=torch.long)
+    def forward(self, x1, edge_index1, x2, edge_index2):
         for lay in range(0, self.num_layers):
             res = self.gat_layers1[lay](x1, edge_index1, return_attention_weights=True)
             if lay == 0:
@@ -571,8 +569,8 @@ def data_setup(g):
     d = pr_nodes(g)
     for i in range(0, nn):
         x[i][3] = d[i]
-    edge_index = torch.tensor(networkx2ei(g), dtype=torch.float64)
-    x = torch.tensor(x, dtype=torch.float64)
+    edge_index = torch.tensor(networkx2ei(g), dtype=torch.int64)
+    x = torch.tensor(x, dtype=torch.float32)
     num_features = x.shape[1]
     direc = nx.is_directed(g)
     return x, edge_index, num_features, nn, ne, direc
