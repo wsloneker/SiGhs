@@ -493,8 +493,8 @@ class model_best_params():
             optimizer.step()
             optimizer.zero_grad()  # Clear gradients
         model.eval()
-        y_true = self.og_diff
-        y_pred = model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()
+        y_true = [self.og_diff]
+        y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
         mse = mean_squared_error(y_true, y_pred)
         return mse, running_loss
     def get_best_params(self, n_trials=1000):
@@ -652,8 +652,8 @@ class SignEd():
                 optimizer.step()
                 optimizer.zero_grad()  # Clear gradients
                 model.eval()
-                y_true = self.og_diff
-                y_pred = model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()
+                y_true = [self.og_diff]
+                y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
                 mse = mean_squared_error(y_true, y_pred)
                 print(f'Loss: {running_loss:.4f}, MSE: {mse:.4f}')
             self.all_perform[att_type] = mse
