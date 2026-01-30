@@ -362,7 +362,7 @@ class SGAT(torch.nn.Module):
         edges = ei[:, m1]
         return edges
     def get_graph(self, ei, mask, nn, direc):
-        edges = self.masked_ei(ei, mask)
+        edges = self.masked_ei(torch.tensor(ei, dtype=torch.int64), torch.tensor(mask, dtype=torch.float32)).numpy()
         if direc:
             gr = nx.DiGraph()
         else:
@@ -657,8 +657,8 @@ class SignEd():
             self.all_perform[att_type] = mse
             mask1 = model.alpha1[0:self.ne1]
             mask2 = model.alpha2[0:self.ne2]
-            m1 = self.masked_ei(self.edge_index1, torch.tensor(mask1))
-            m2 = self.masked_ei(self.edge_index2, torch.tensor(mask2))
+            m1 = self.masked_ei(self.edge_index1, torch.tensor(mask1, dtype=torch.float32))
+            m2 = self.masked_ei(self.edge_index2, torch.tensor(mask2, dtype=torch.float32))
             self.all_masked1[att_type] = m1
             self.all_masked2[att_type] = m2
             if mse < self.best_perform:
