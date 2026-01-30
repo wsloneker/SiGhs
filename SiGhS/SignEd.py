@@ -657,15 +657,15 @@ class SignEd():
             self.all_perform[att_type] = mse
             mask1 = model.alpha1[0:self.ne1]
             mask2 = model.alpha2[0:self.ne2]
-            m1 = self.masked_ei(self.edge_index1, mask1)
-            m2 = self.masked_ei(self.edge_index2, mask2)
+            m1 = self.masked_ei(self.edge_index1, torch.tensor(mask1))
+            m2 = self.masked_ei(self.edge_index2, torch.tensor(mask2))
             self.all_masked1[att_type] = m1
             self.all_masked2[att_type] = m2
             if mse < self.best_perform:
                 self.import_edges1 = m1.numpy()
                 self.import_edges2 = m2.numpy()
-                best_full1 = mask1.numpy()
-                best_full2 = mask2.numpy()
+                best_full1 = mask1
+                best_full2 = mask2
                 self.best_model = att_type
                 self.best_perform = mse
         return self.import_edges1, self.import_edges2, self.best_perform, self.best_model, best_full1, best_full2, self.edge_index1.numpy(), self.edge_index2.numpy()
