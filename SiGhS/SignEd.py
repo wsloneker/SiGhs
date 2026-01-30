@@ -432,6 +432,7 @@ class model_best_params():
         sampler = optuna.samplers.NSGAIISampler()
         self.study = optuna.create_study(directions=['minimize', 'minimize'], sampler=sampler)
         self.att_type = att_type
+        self.prior_params = prior_params
     def objective(self, trial):
         keys = list(self.prior_params.keys())
         l0 = 0
