@@ -1,4 +1,3 @@
-from .SiGhS import SiGhs
 import networkx as nx
 import numpy as np
 import torch
