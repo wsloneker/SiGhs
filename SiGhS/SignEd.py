@@ -405,7 +405,7 @@ class SGAT(torch.nn.Module):
         mask2 = self.alpha2[0:self.ne2]
         g1 = self.get_graph(edge_index1, mask1, self.nn1, self.dir1)
         g2 = self.get_graph(edge_index2, mask2, self.nn2, self.dir2)
-        diff = torch.tensor([self.metric_calc.graph_difference(g1, g2)], dtype=torch.float32)
+        diff = torch.tensor([self.metric_calc.graph_difference(g1, g2)], dtype=torch.float32).requires_grad_()
         return diff
 class model_best_params():
     def __init__(self, x1, x2, edge_index1, edge_index2, num_features1, num_features2, 
