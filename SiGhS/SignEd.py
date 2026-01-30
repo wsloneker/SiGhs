@@ -410,7 +410,7 @@ class SGAT(torch.nn.Module):
         diff = self.metric_calc.graph_difference(g1, g2)
         return diff
 class model_best_params():
-    def __init__(self, x1, x2, edge_index1, edge_index2, num_feature1, num_features2, 
+    def __init__(self, x1, x2, edge_index1, edge_index2, num_features1, num_features2, 
                  metric_calc, nn1, nn2, ne1, ne2, dir1, dir2, og_diff,
                  att_type='CISGAT', prior_params=dict()
                 ): 
@@ -596,7 +596,7 @@ class SignEd():
         m1 = torch.where(mask >= 0.5, True, False)
         edges = ei[:, m1]
         return edges
-    def build_up_params(self):
+    def important_edges(self):
         prior_params = dict()
         for att_type in self.att_types:
             get_model = model_best_params(self.x1, self.x2, self.edge_index1, self.edge_index2, 
@@ -663,15 +663,13 @@ class SignEd():
             self.all_masked1[att_type] = m1
             self.all_masked2[att_type] = m2
             if mse < self.best_perform:
-                self.import_edges1 = m1
-                self.import_edges2 = m2
+                self.import_edges1 = m1.numpy()
+                self.import_edges2 = m2.numpy()
+                best_full1 = mask1.numpy()
+                best_full2 = mask2.numpy()
                 self.best_model = att_type
                 self.best_perform = mse
-        return self.import_edges1, self.import_edges2, self.best_perform, self.best_model
-        self.import_edges1 = []
-        self.import_edges2 = []
-        self.all_perform = dict()
-        self.all_eis = dict()
+        return self.import_edges1, self.import_edges2, self.best_perform, self.best_model, best_full1, best_full2, self.edge_index1.numpy(), self.edge_index2.numpy()
 # loss == gatv2/sgatv2/ci-sgatv2 loss + MSE(OG_diff, output_diff) --> ie masked difference
 # what are the node features?
 # node centrality
