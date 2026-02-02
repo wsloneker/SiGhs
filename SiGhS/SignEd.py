@@ -375,7 +375,7 @@ def get_all_met_diff(g1, g2, out_ty='torch'):
     return lst
 class SGAT(torch.nn.Module):
     def __init__(self, num_features1, heads1, hidden_channels1,
-                 num_features2, heads2, hidden_channels2, metric_calc,
+                 num_features2, heads2, hidden_channels2,
                  nn1, nn2, ne1, ne2, dir1, dir2, model_ty='CISGAT', l0=0
                 ):
         super(SGAT, self).__init__()
@@ -396,7 +396,6 @@ class SGAT(torch.nn.Module):
             self.gat_layers2.append(conv)
         self.num_layers = num_layers
         self.model_ty = model_ty
-        self.metric_calc = metric_calc
         self.nn1 = nn1
         self.nn2 = nn2
         self.ne1 = ne1
@@ -455,7 +454,7 @@ class SGAT(torch.nn.Module):
         return diff
 class model_best_params():
     def __init__(self, x1, x2, edge_index1, edge_index2, num_features1, num_features2, 
-                 metric_calc, nn1, nn2, ne1, ne2, dir1, dir2, og_diff,
+                 nn1, nn2, ne1, ne2, dir1, dir2, og_diff,
                  att_type='CISGAT', prior_params=dict()
                 ): 
         super(model_best_params, self).__init__()
@@ -465,7 +464,6 @@ class model_best_params():
         self.num_features2 = num_features2
         self.edge_index1 = edge_index1
         self.edge_index2 = edge_index2
-        self.metric_calc = metric_calc
         self.nn1 = nn1
         self.nn2 = nn2
         self.ne1 = ne1
@@ -505,8 +503,8 @@ class model_best_params():
         num_epochs = 5 # Increase the number of epochs for better training
         model = SGAT(self.num_features1, head1, hidden_channel1, 
                      self.num_features2, head2, hidden_channel2,
-                     self.metric_calc, self.nn1, self.nn2, self.ne1,
-                     self.ne2, self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
+                     self.nn1, self.nn2, self.ne1, self.ne2, 
+                     self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
         optimizer = optim.Adam(model.parameters(), lr=lr, weight_decay=wd)
         criterion = torch.nn.MSELoss()
         og_out = get_all_met_diff(g1, g2, out_ty='torch')
@@ -645,7 +643,7 @@ class SignEd():
         prior_params = dict()
         for att_type in self.att_types:
             get_model = model_best_params(self.x1, self.x2, self.edge_index1, self.edge_index2, 
-                              self.num_features1, self.num_features2, self.metric_calc, 
+                              self.num_features1, self.num_features2,
                               self.nn1, self.nn2, self.ne1, self.ne2, self.dir1, self.dir2, 
                               self.og_diff, att_type=att_type, prior_params=prior_params
                              )
@@ -664,8 +662,8 @@ class SignEd():
             num_epochs = 50
             model = SGAT(self.num_features1, head1, hidden_channel1, 
                      self.num_features2, head2, hidden_channel2,
-                     self.metric_calc, self.nn1, self.nn2, self.ne1,
-                     self.ne2, self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
+                     self.nn1, self.nn2, self.ne1, self.ne2, 
+                     self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
             optimizer = optim.Adam(model.parameters(), lr=lr, weight_decay=wd)
             criterion = torch.nn.MSELoss()
             for epoch in range(1, num_epochs + 1):  # loop over the dataset multiple times
