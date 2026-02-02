@@ -4,6 +4,7 @@ import torch
 import torch_geometric
 from torch_geometric.nn import Linear, global_mean_pool, global_max_pool, global_add_pool
 from sklearn.metrics import mean_squared_error
+from .stat_functions import draw_bootstrap_sample, snlaplacian_spectral_difference, laplacian_spectral_difference, basic_spectral_difference, canberra_adjacency_difference, jaccard_adjacency_difference, manhattan_adjacency_difference, averagepath_difference, clustering_difference, deltacon_difference, nlsd_difference, network_portrait_divergence, diameter_difference, euclidean_adjacency_difference
 from torch.nn import functional as F
 import optuna
 import torch.optim as optim
@@ -327,6 +328,51 @@ def compute_spectral_topo_loss(before_eig_vals, after_eig_vals):
     for i in range(0, k): # for each graph
         spectral_topo_loss -= torch.pow(after_eig_vals[i]-before_eig_vals[i], 2).sum()
     return spectral_topo_loss
+def get_met_calc(metric):
+    if metric == 'NPD':
+        metric_calc = network_portrait_divergence(weighted=True)
+    elif metric == 'averagepath':
+        metric_calc = averagepath_difference()
+    elif metric == 'clustering':
+        metric_calc = clustering_difference()
+    elif metric == 'diameter':
+        metric_calc = diameter_difference()
+    elif metric == 'euclidean_adjacency':
+        metric_calc = euclidean_adjacency_difference()
+    elif metric == 'manhattan_adjacency':
+        metric_calc = manhattan_adjacency_difference()
+    elif metric == 'jaccard_adjacency':
+        metric_calc = jaccard_adjacency_difference()
+    elif metric == 'canberra_adjacency':
+        metric_calc = canberra_adjacency_difference()
+    elif metric == 'laplacian_spectral':
+        metric_calc = laplacian_spectral_difference()
+    elif metric == 'symmetric_normalized_laplacian_spectral':
+        metric_calc = snlaplacian_spectral_difference()
+    elif metric == 'basic_spectral':
+        metric_calc = basic_spectral_difference()
+    elif metric == 'deltacon':
+        metric_calc = deltacon_difference()
+    elif metric == 'nlsd':
+        metric_calc = nlsd_difference()
+    else:
+        metric_calc = 'NotImplemented'
+    return metric_calc
+def get_all_met_diff(g1, g2, out_ty='torch'):
+    metrics = ['NPD', 'averagepath', 'clustering', 'diameter', 
+                'euclidean_adjacency', 'manhattan_adjacency', 
+                'jaccard_adjacency', 'canberra_adjacency', 
+                'laplacian_spectral', 'symmetric_normalized_laplacian_spectral', 
+                'basic_spectral']
+    lst = []
+    for metric in metrics:
+        met_calc = get_met_calc(metric)
+        curr = [met_calc.graph_difference(g1, g2)]
+        lst.append(curr)
+    lst = np.array(lst)
+    if out_ty == 'torch':
+        lst = torch.tensor(lst, dtype=torch.float32)
+    return lst
 class SGAT(torch.nn.Module):
     def __init__(self, num_features1, heads1, hidden_channels1,
                  num_features2, heads2, hidden_channels2, metric_calc,
@@ -405,7 +451,7 @@ class SGAT(torch.nn.Module):
         mask2 = self.alpha2[0:self.ne2]
         g1 = self.get_graph(edge_index1, mask1, self.nn1, self.dir1)
         g2 = self.get_graph(edge_index2, mask2, self.nn2, self.dir2)
-        diff = torch.tensor([self.metric_calc.graph_difference(g1, g2)], dtype=torch.float32).requires_grad_()
+        diff = get_all_met_diff(g1, g2).requires_grad_()
         return diff
 class model_best_params():
     def __init__(self, x1, x2, edge_index1, edge_index2, num_features1, num_features2, 
@@ -463,15 +509,16 @@ class model_best_params():
                      self.ne2, self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
         optimizer = optim.Adam(model.parameters(), lr=lr, weight_decay=wd)
         criterion = torch.nn.MSELoss()
+        og_out = get_all_met_diff(g1, g2, out_ty='torch')
         for epoch in range(1, num_epochs + 1):  # loop over the dataset multiple times
             running_loss = 0.0
             epoch_steps = 0
             model.train()
             out = model(self.x1, self.edge_index1, self.x2, self.edge_index2)
             if self.att_type == 'GATv2':
-                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32))
+                loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32))
             elif self.att_type == 'SGAT':
-                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
+                loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
             else:
                 if epoch == 1:
                     weights = np.ones((self.ne1,))
@@ -491,7 +538,7 @@ class model_best_params():
             optimizer.step()
             optimizer.zero_grad()  # Clear gradients
         model.eval()
-        y_true = [self.og_diff]
+        y_true = self.og_diff
         y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
         mse = mean_squared_error(y_true, y_pred)
         return mse, running_loss
@@ -575,14 +622,13 @@ def data_setup(g):
     direc = nx.is_directed(g)
     return x, edge_index, num_features, nn, ne, direc
 class SignEd():
-    def __init__(self, g1, g2, metric_calc, og_diff, n_tr=1000):
+    def __init__(self, g1, g2, n_tr=1000):
         self.g1 = g1
         self.g2 = g2
         self.x1, self.edge_index1, self.num_features1, self.nn1, self.ne1, self.dir1 = data_setup(g1)
         self.x2, self.edge_index2, self.num_features2, self.nn2, self.ne2, self.dir2 = data_setup(g2)
         self.att_types = ['GATv2', 'SGAT', 'CISGAT']
-        self.metric_calc = metric_calc
-        self.og_diff = og_diff
+        self.og_diff = get_all_met_diff(g1, g2, out_ty='array')
         self.n_tr = n_tr
         self.best_perform = np.inf
         self.import_edges1 = []
@@ -628,9 +674,9 @@ class SignEd():
                 model.train()
                 out = model(self.x1, self.edge_index1, self.x2, self.edge_index2)
                 if self.att_type == 'GATv2':
-                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32))
+                    loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32))
                 elif self.att_type == 'SGAT':
-                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
+                    loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
                 else:
                     if epoch == 1:
                         weights = np.ones((self.ne1,))
@@ -644,13 +690,13 @@ class SignEd():
                     weights = model.alpha2[0:self.ne2]
                     new = eig_vals(self.edge_index2, weights, self.nn2)
                     t2 = compute_spectral_topo_loss(eigen_values, new)
-                    loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
+                    loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32)) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
                 running_loss += loss.item()
                 loss.backward(retain_graph=True)    
                 optimizer.step()
                 optimizer.zero_grad()  # Clear gradients
                 model.eval()
-                y_true = [self.og_diff]
+                y_true = self.og_diff
                 y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
                 mse = mean_squared_error(y_true, y_pred)
                 print(f'Loss: {running_loss:.4f}, MSE: {mse:.4f}')
