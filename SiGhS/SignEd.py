@@ -367,7 +367,7 @@ def get_all_met_diff(g1, g2, out_ty='torch'):
     lst = []
     for metric in metrics:
         met_calc = get_met_calc(metric)
-        curr = [met_calc.graph_difference(g1, g2)]
+        curr = met_calc.graph_difference(g1, g2)
         lst.append(curr)
     lst = np.array(lst)
     if out_ty == 'torch':
