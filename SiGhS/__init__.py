@@ -595,7 +595,7 @@ class SiGhs():
             df_node = pd.DataFrame(node_effect, columns=cols)
             df_node.to_csv(f'{self.file_name}NodeImportance.csv', index=False)
         if self.import_edge:
-            signed = SignEd(g1, g2, self.metric_calculation, self.og_difference, n_tr=1000)
+            signed = SignEd(g1, g2, n_tr=1000)
             import1, import2, best_perform, best_model, best_full1, best_full2, ei1, ei2 = signed.important_edges()
             edges = []
             for i in range(0, import1.shape[1]):
