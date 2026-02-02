@@ -507,16 +507,15 @@ class model_best_params():
                      self.dir1, self.dir2, model_ty=self.att_type, l0=l0)
         optimizer = optim.Adam(model.parameters(), lr=lr, weight_decay=wd)
         criterion = torch.nn.MSELoss()
-        og_out = get_all_met_diff(g1, g2, out_ty='torch')
         for epoch in range(1, num_epochs + 1):  # loop over the dataset multiple times
             running_loss = 0.0
             epoch_steps = 0
             model.train()
             out = model(self.x1, self.edge_index1, self.x2, self.edge_index2)
             if self.att_type == 'GATv2':
-                loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32))
+                loss = criterion(out, self.og_diff)
             elif self.att_type == 'SGAT':
-                loss = criterion(out, torch.tensor(self.og_diff, dtype=torch.float32)) + l0 * (model.loss1 + model.loss2)
+                loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2)
             else:
                 if epoch == 1:
                     weights = np.ones((self.ne1,))
@@ -530,7 +529,7 @@ class model_best_params():
                 weights = model.alpha2[0:self.ne2]
                 new = eig_vals(self.edge_index2, weights, self.nn2)
                 t2 = compute_spectral_topo_loss(eigen_values, new)
-                loss = criterion(out, torch.tensor([self.og_diff], dtype=torch.float32)) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
+                loss = criterion(out, self.og_diff) + l0 * (model.loss1 + model.loss2) + l1 * (t1 + t2)
             running_loss += loss.item()
             loss.backward(retain_graph=True)    
             optimizer.step()
