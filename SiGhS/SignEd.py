@@ -535,7 +535,7 @@ class model_best_params():
             optimizer.step()
             optimizer.zero_grad()  # Clear gradients
         model.eval()
-        y_true = self.og_diff
+        y_true = self.og_diff.numpy()
         y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
         mse = mean_squared_error(y_true, y_pred)
         return mse, running_loss
@@ -625,7 +625,7 @@ class SignEd():
         self.x1, self.edge_index1, self.num_features1, self.nn1, self.ne1, self.dir1 = data_setup(g1)
         self.x2, self.edge_index2, self.num_features2, self.nn2, self.ne2, self.dir2 = data_setup(g2)
         self.att_types = ['GATv2', 'SGAT', 'CISGAT']
-        self.og_diff = get_all_met_diff(g1, g2, out_ty='array')
+        self.og_diff = get_all_met_diff(g1, g2)
         self.n_tr = n_tr
         self.best_perform = np.inf
         self.import_edges1 = []
@@ -693,8 +693,8 @@ class SignEd():
                 optimizer.step()
                 optimizer.zero_grad()  # Clear gradients
                 model.eval()
-                y_true = self.og_diff
-                y_pred = [model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()]
+                y_true = self.og_diff.numpy()
+                y_pred = model(self.x1, self.edge_index1, self.x2, self.edge_index2).item()
                 mse = mean_squared_error(y_true, y_pred)
                 print(f'Loss: {running_loss:.4f}, MSE: {mse:.4f}')
             self.all_perform[att_type] = mse
