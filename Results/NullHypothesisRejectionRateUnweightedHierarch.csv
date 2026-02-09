@@ -164,57 +164,165 @@ H2: 50% of Edges Perturbed,100.0,50,Stubmatching,NPD,True,Add-Drop,10,1200,NPD +
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,3,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,32.0,50,MaximumEntropy,averagepath,True,Perturb,3,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,50.0,50,MaximumEntropy,averagepath,True,Perturb,3,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,3,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,98.0,50,MaximumEntropy,averagepath,True,Perturb,3,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,averagepath,True,Perturb,3,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,3,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,80.0,50,MaximumEntropy,averagepath,True,Perturb,3,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,80.0,50,MaximumEntropy,averagepath,True,Perturb,3,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,5,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,18.0,50,MaximumEntropy,averagepath,True,Perturb,5,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,40.0,50,MaximumEntropy,averagepath,True,Perturb,5,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,5,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,98.0,50,MaximumEntropy,averagepath,True,Perturb,5,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,averagepath,True,Perturb,5,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,5,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,80.0,50,MaximumEntropy,averagepath,True,Perturb,5,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,88.0,50,MaximumEntropy,averagepath,True,Perturb,5,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,10,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,28.0,50,MaximumEntropy,averagepath,True,Perturb,10,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,48.0,50,MaximumEntropy,averagepath,True,Perturb,10,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,10,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,100.0,50,MaximumEntropy,averagepath,True,Perturb,10,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,averagepath,True,Perturb,10,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Perturb,10,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,78.0,50,MaximumEntropy,averagepath,True,Perturb,10,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,90.0,50,MaximumEntropy,averagepath,True,Perturb,10,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,3,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,12.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,20.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,3,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,72.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,92.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,3,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,22.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,34.0,50,MaximumEntropy,averagepath,True,Add-Drop,3,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,5,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,12.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,20.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,5,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,44.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,28.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,5,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,30.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,42.0,50,MaximumEntropy,averagepath,True,Add-Drop,5,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,10,100,averagepath + MaximumEntropy
 H1: 25% of Edges Perturbed,38.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,100,averagepath + MaximumEntropy
 H2: 50% of Edges Perturbed,36.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,100,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,10,1200,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,96.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,1200,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,100.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,1200,averagepath + MaximumEntropy
+H0: Identical Graphs,0.0,50,MaximumEntropy,averagepath,False,Add-Drop,10,400,averagepath + MaximumEntropy
+H1: 25% of Edges Perturbed,44.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,400,averagepath + MaximumEntropy
+H2: 50% of Edges Perturbed,68.0,50,MaximumEntropy,averagepath,True,Add-Drop,10,400,averagepath + MaximumEntropy
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,3,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,40.0,50,ChengLu,averagepath,True,Perturb,3,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,36.0,50,ChengLu,averagepath,True,Perturb,3,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,3,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,3,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,3,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,3,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,78.0,50,ChengLu,averagepath,True,Perturb,3,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,80.0,50,ChengLu,averagepath,True,Perturb,3,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,5,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,34.0,50,ChengLu,averagepath,True,Perturb,5,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,26.0,50,ChengLu,averagepath,True,Perturb,5,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,5,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,5,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,5,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,5,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,88.0,50,ChengLu,averagepath,True,Perturb,5,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,94.0,50,ChengLu,averagepath,True,Perturb,5,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,10,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,24.0,50,ChengLu,averagepath,True,Perturb,10,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,34.0,50,ChengLu,averagepath,True,Perturb,10,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,10,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,10,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Perturb,10,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Perturb,10,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,66.0,50,ChengLu,averagepath,True,Perturb,10,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,80.0,50,ChengLu,averagepath,True,Perturb,10,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,3,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,4.0,50,ChengLu,averagepath,True,Add-Drop,3,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,6.0,50,ChengLu,averagepath,True,Add-Drop,3,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,3,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,66.0,50,ChengLu,averagepath,True,Add-Drop,3,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,98.0,50,ChengLu,averagepath,True,Add-Drop,3,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,3,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,22.0,50,ChengLu,averagepath,True,Add-Drop,3,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,44.0,50,ChengLu,averagepath,True,Add-Drop,3,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,5,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,10.0,50,ChengLu,averagepath,True,Add-Drop,5,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,10.0,50,ChengLu,averagepath,True,Add-Drop,5,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,5,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,48.0,50,ChengLu,averagepath,True,Add-Drop,5,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,42.0,50,ChengLu,averagepath,True,Add-Drop,5,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,5,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,32.0,50,ChengLu,averagepath,True,Add-Drop,5,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,26.0,50,ChengLu,averagepath,True,Add-Drop,5,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,10,100,averagepath + ChengLu
 H1: 25% of Edges Perturbed,30.0,50,ChengLu,averagepath,True,Add-Drop,10,100,averagepath + ChengLu
 H2: 50% of Edges Perturbed,24.0,50,ChengLu,averagepath,True,Add-Drop,10,100,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,10,1200,averagepath + ChengLu
+H1: 25% of Edges Perturbed,94.0,50,ChengLu,averagepath,True,Add-Drop,10,1200,averagepath + ChengLu
+H2: 50% of Edges Perturbed,100.0,50,ChengLu,averagepath,True,Add-Drop,10,1200,averagepath + ChengLu
+H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,Add-Drop,10,400,averagepath + ChengLu
+H1: 25% of Edges Perturbed,56.0,50,ChengLu,averagepath,True,Add-Drop,10,400,averagepath + ChengLu
+H2: 50% of Edges Perturbed,68.0,50,ChengLu,averagepath,True,Add-Drop,10,400,averagepath + ChengLu
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,3,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,24.0,50,Stubmatching,averagepath,True,Perturb,3,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,26.0,50,Stubmatching,averagepath,True,Perturb,3,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,3,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,averagepath,True,Perturb,3,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,averagepath,True,Perturb,3,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,3,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,74.0,50,Stubmatching,averagepath,True,Perturb,3,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,80.0,50,Stubmatching,averagepath,True,Perturb,3,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,5,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,38.0,50,Stubmatching,averagepath,True,Perturb,5,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,44.0,50,Stubmatching,averagepath,True,Perturb,5,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,5,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,averagepath,True,Perturb,5,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,100.0,50,Stubmatching,averagepath,True,Perturb,5,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,5,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,78.0,50,Stubmatching,averagepath,True,Perturb,5,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,88.0,50,Stubmatching,averagepath,True,Perturb,5,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,10,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,42.0,50,Stubmatching,averagepath,True,Perturb,10,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,38.0,50,Stubmatching,averagepath,True,Perturb,10,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,10,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,100.0,50,Stubmatching,averagepath,True,Perturb,10,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,98.0,50,Stubmatching,averagepath,True,Perturb,10,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Perturb,10,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,72.0,50,Stubmatching,averagepath,True,Perturb,10,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,94.0,50,Stubmatching,averagepath,True,Perturb,10,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,3,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,3,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,2.0,50,Stubmatching,averagepath,True,Add-Drop,3,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,3,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,2.0,50,Stubmatching,averagepath,True,Add-Drop,3,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,12.0,50,Stubmatching,averagepath,True,Add-Drop,3,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,3,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,2.0,50,Stubmatching,averagepath,True,Add-Drop,3,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,8.0,50,Stubmatching,averagepath,True,Add-Drop,3,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,5,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,5,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,5,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,5,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,10,100,averagepath + Stubmatching
 H1: 25% of Edges Perturbed,2.0,50,Stubmatching,averagepath,True,Add-Drop,10,100,averagepath + Stubmatching
 H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,10,100,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,10,1200,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,10,1200,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,10,1200,averagepath + Stubmatching
+H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,Add-Drop,10,400,averagepath + Stubmatching
+H1: 25% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,10,400,averagepath + Stubmatching
+H2: 50% of Edges Perturbed,0.0,50,Stubmatching,averagepath,True,Add-Drop,10,400,averagepath + Stubmatching
 H0: Identical Graphs,0.0,50,MaximumEntropy,clustering,False,Perturb,3,100,clustering + MaximumEntropy
 H1: 25% of Edges Perturbed,0.0,50,MaximumEntropy,clustering,True,Perturb,3,100,clustering + MaximumEntropy
 H2: 50% of Edges Perturbed,0.0,50,MaximumEntropy,clustering,True,Perturb,3,100,clustering + MaximumEntropy
