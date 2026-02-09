@@ -1,6 +1,5 @@
 from .Pipeline import Pipeline
 from .SiFt import SiFt
-from .SignEd import SignEd
 from .stat_functions import draw_bootstrap_sample, network_portrait_divergence
 
 import bokeh.io
@@ -24,13 +23,12 @@ warnings.simplefilter('ignore')
 
 
 class SiGhs():
-    def __init__(self, g1, g2, import_node=False, import_edge=False, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, import_node=False, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         self.ty = ty
         d1 = not undirected1
         d2 = not undirected2
         self.import_node = import_node
-        self.import_edge = import_edge
         self.graph1 = self.process_graph(g1, nn=nn1, direc=d1)
         self.graph2 = self.process_graph(g2, nn=nn2, direc=d2)
         self.undirected1 = undirected1
@@ -594,49 +592,6 @@ class SiGhs():
                 cols = ['Node', 'Effect On Graph', 'P-Value', 'Important?']
             df_node = pd.DataFrame(node_effect, columns=cols)
             df_node.to_csv(f'{self.file_name}NodeImportance.csv', index=False)
-        if self.import_edge:
-            signed = SignEd(g1, g2, n_tr=1000)
-            import1, import2, best_perform, best_model, best_full1, best_full2, ei1, ei2 = signed.important_edges()
-            edges = []
-            for i in range(0, import1.shape[1]):
-                if self.convert != dict():
-                    lst = [import1[0, i], import1[1, i], self.convert[import1[0, i]], self.convert[import1[1, i]], 'Graph 1']
-                else:
-                    lst = [import1[0, i], import1[1, i], 'Graph 1']
-                edges.append(lst)
-            for i in range(0, import2.shape[1]):
-                if self.convert != dict():
-                    lst = [import2[0, i], import2[1, i], self.convert[import2[0, i]], self.convert[import2[1, i]], 'Graph 2']
-                else:
-                    lst = [import2[0, i], import2[1, i], 'Graph 2']
-                edges.append(lst)
-            if self.convert != dict():
-                lst = ['P1', 'P2', 'Name P1', 'Name P2', 'OG Graph']
-            else:
-                lst = ['P1', 'P2', 'OG Graph']
-            df_edge = pd.DataFrame(lst, columns=cols)
-            df_edge.to_csv(f'{self.file_name}ImportantEdges.csv', index=False)
-            edges = []
-            for i in range(0, ei1.shape[1]):
-                w = best_full1[i]
-                if self.convert != dict():
-                    lst = [ei1[0, i], ei1[1, i], self.convert[ei1[0, i]], self.convert[ei1[1, i]], w, 'Graph 1']
-                else:
-                    lst = [ei1[0, i], ei1[1, i], w, 'Graph 1']
-                edges.append(lst)
-            for i in range(0, ei2.shape[1]):
-                w = best_full2[i]
-                if self.convert != dict():
-                    lst = [ei2[0, i], ei2[1, i], self.convert[ei2[0, i]], self.convert[ei2[1, i]], w, 'Graph 2']
-                else:
-                    lst = [ei2[0, i], ei2[1, i], w, 'Graph 2']
-                edges.append(lst)
-            if self.convert != dict():
-                lst = ['P1', 'P2', 'Name P1', 'Name P2', 'Weight', 'OG Graph']
-            else:
-                lst = ['P1', 'P2', 'Weight', 'OG Graph']
-            df_edge = pd.DataFrame(lst, columns=cols)
-            df_edge.to_csv(f'{self.file_name}AllEdgesWeighted.csv', index=False)
         results = [] # create dataframe
         for i in range(0, len(self.met)):
             results.append([self.met[i], 'Perturbed Difference']) # add differences to dataframe as record
