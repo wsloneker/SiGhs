@@ -11,9 +11,14 @@ g2 = nx.erdos_renyi_graph(n_nodes, p_edge, seed=5)
 
 # MaximumEntropy, ChengLu, LRA, Stubmatching, Curveball
 cm = 'MaximumEntropy'
-mc = averagepath_difference()
+mc = network_portrait_divergence()
+rg = True
 
-s = SiGhs(g1, g1, weight1 = False, weight2 = False, sim = 100, compart_model = cm, return_graphs = False, metric_calculation = mc)
+s = SiGhs(g1, g1, weight1 = False, weight2 = False, sim = 100, 
+          compart_model = cm, return_graphs = rg, metric_calculation = mc,
+          file_name = 'test/')
 res = s.results()
-s = SiGhs(g1, g2, weight1 = False, weight2 = False, sim = 100, compart_model = cm, return_graphs = False)
+s = SiGhs(g1, g2, weight1 = False, weight2 = False, sim = 100, 
+          compart_model = cm, return_graphs = rg, metric_calculation = mc,
+          file_name = 'test/')
 res = s.results()
