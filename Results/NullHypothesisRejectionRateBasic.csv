@@ -1,34 +1,34 @@
 ,Number of Nodes,Generation Density,True Hypothesis,H0 Rejection Percent,Num Simulations Complete,Method,Metric,Significant?,Metric + Method,Density
 0,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.1 Density
-1,100,0.1,H1: Density Lowered by 25%,18.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
-2,100,0.1,H2: Density Lowered by 50%,30.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
+1,100,0.1,H1: Density Lowered by 25%,24.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
+2,100,0.1,H2: Density Lowered by 50%,36.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
 3,100,0.1,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,100 Nodes & 0.1 Density
-4,100,0.1,H1: Density Lowered by 25%,16.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.1 Density
-5,100,0.1,H2: Density Lowered by 50%,44.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.1 Density
+4,100,0.1,H1: Density Lowered by 25%,26.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.1 Density
+5,100,0.1,H2: Density Lowered by 50%,50.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.1 Density
 6,100,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.1 Density
 7,100,0.1,H1: Density Lowered by 25%,8.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.1 Density
-8,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.1 Density
+8,100,0.1,H2: Density Lowered by 50%,6.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.1 Density
 9,100,0.1,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,100 Nodes & 0.1 Density
-10,100,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.1 Density
+10,100,0.1,H1: Density Lowered by 25%,6.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.1 Density
 11,100,0.1,H2: Density Lowered by 50%,8.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.1 Density
 12,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,100 Nodes & 0.1 Density
 13,100,0.1,H1: Density Lowered by 25%,12.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.1 Density
-14,100,0.1,H2: Density Lowered by 50%,68.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.1 Density
+14,100,0.1,H2: Density Lowered by 50%,70.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.1 Density
 15,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.1 Density
-16,200,0.1,H1: Density Lowered by 25%,92.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.1 Density
+16,200,0.1,H1: Density Lowered by 25%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.1 Density
 17,200,0.1,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.1 Density
 18,200,0.1,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,200 Nodes & 0.1 Density
-19,200,0.1,H1: Density Lowered by 25%,96.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.1 Density
+19,200,0.1,H1: Density Lowered by 25%,98.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.1 Density
 20,200,0.1,H2: Density Lowered by 50%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.1 Density
 21,200,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.1 Density
 22,200,0.1,H1: Density Lowered by 25%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.1 Density
 23,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.1 Density
 24,200,0.1,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,200 Nodes & 0.1 Density
 25,200,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.1 Density
-26,200,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.1 Density
+26,200,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.1 Density
 27,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,200 Nodes & 0.1 Density
 28,200,0.1,H1: Density Lowered by 25%,14.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.1 Density
-29,200,0.1,H2: Density Lowered by 50%,2.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.1 Density
+29,200,0.1,H2: Density Lowered by 50%,6.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.1 Density
 30,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.1 Density
 31,300,0.1,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.1 Density
 32,300,0.1,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.1 Density
@@ -37,25 +37,25 @@
 35,300,0.1,H2: Density Lowered by 50%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.1 Density
 36,300,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.1 Density
 37,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.1 Density
-38,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.1 Density
+38,300,0.1,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.1 Density
 39,300,0.1,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,300 Nodes & 0.1 Density
-40,300,0.1,H1: Density Lowered by 25%,4.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.1 Density
+40,300,0.1,H1: Density Lowered by 25%,6.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.1 Density
 41,300,0.1,H2: Density Lowered by 50%,8.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.1 Density
 42,300,0.1,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,300 Nodes & 0.1 Density
-43,300,0.1,H1: Density Lowered by 25%,32.0,50,Stubmatching,NPD,True,NPD + Stubmatching,300 Nodes & 0.1 Density
+43,300,0.1,H1: Density Lowered by 25%,36.0,50,Stubmatching,NPD,True,NPD + Stubmatching,300 Nodes & 0.1 Density
 44,300,0.1,H2: Density Lowered by 50%,8.0,50,Stubmatching,NPD,True,NPD + Stubmatching,300 Nodes & 0.1 Density
 45,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.2 Density
 46,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.2 Density
-47,100,0.2,H2: Density Lowered by 50%,92.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.2 Density
+47,100,0.2,H2: Density Lowered by 50%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.2 Density
 48,100,0.2,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,100 Nodes & 0.2 Density
 49,100,0.2,H1: Density Lowered by 25%,0.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.2 Density
-50,100,0.2,H2: Density Lowered by 50%,88.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.2 Density
+50,100,0.2,H2: Density Lowered by 50%,92.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.2 Density
 51,100,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.2 Density
 52,100,0.2,H1: Density Lowered by 25%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.2 Density
 53,100,0.2,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.2 Density
 54,100,0.2,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,100 Nodes & 0.2 Density
 55,100,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.2 Density
-56,100,0.2,H2: Density Lowered by 50%,2.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.2 Density
+56,100,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.2 Density
 57,100,0.2,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,100 Nodes & 0.2 Density
 58,100,0.2,H1: Density Lowered by 25%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.2 Density
 59,100,0.2,H2: Density Lowered by 50%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.2 Density
@@ -66,11 +66,11 @@
 64,200,0.2,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.2 Density
 65,200,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.2 Density
 66,200,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.2 Density
-67,200,0.2,H1: Density Lowered by 25%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.2 Density
+67,200,0.2,H1: Density Lowered by 25%,6.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.2 Density
 68,200,0.2,H2: Density Lowered by 50%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.2 Density
 69,200,0.2,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,200 Nodes & 0.2 Density
 70,200,0.2,H1: Density Lowered by 25%,6.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.2 Density
-71,200,0.2,H2: Density Lowered by 50%,2.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.2 Density
+71,200,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.2 Density
 72,200,0.2,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,200 Nodes & 0.2 Density
 73,200,0.2,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.2 Density
 74,200,0.2,H2: Density Lowered by 50%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.2 Density
@@ -82,7 +82,7 @@
 80,300,0.2,H2: Density Lowered by 50%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.2 Density
 81,300,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.2 Density
 82,300,0.2,H1: Density Lowered by 25%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.2 Density
-83,300,0.2,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.2 Density
+83,300,0.2,H2: Density Lowered by 50%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.2 Density
 84,300,0.2,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,300 Nodes & 0.2 Density
 85,300,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.2 Density
 86,300,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.2 Density
@@ -94,15 +94,15 @@
 92,100,0.3,H2: Density Lowered by 50%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.3 Density
 93,100,0.3,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,100 Nodes & 0.3 Density
 94,100,0.3,H1: Density Lowered by 25%,96.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.3 Density
-95,100,0.3,H2: Density Lowered by 50%,92.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.3 Density
+95,100,0.3,H2: Density Lowered by 50%,96.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.3 Density
 96,100,0.3,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.3 Density
-97,100,0.3,H1: Density Lowered by 25%,8.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.3 Density
+97,100,0.3,H1: Density Lowered by 25%,10.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.3 Density
 98,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.3 Density
 99,100,0.3,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,100 Nodes & 0.3 Density
-100,100,0.3,H1: Density Lowered by 25%,6.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.3 Density
+100,100,0.3,H1: Density Lowered by 25%,8.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.3 Density
 101,100,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.3 Density
 102,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,100 Nodes & 0.3 Density
-103,100,0.3,H1: Density Lowered by 25%,94.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.3 Density
+103,100,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.3 Density
 104,100,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.3 Density
 105,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.3 Density
 106,200,0.3,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.3 Density
@@ -117,8 +117,8 @@
 115,200,0.3,H1: Density Lowered by 25%,4.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.3 Density
 116,200,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.3 Density
 117,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,200 Nodes & 0.3 Density
-118,200,0.3,H1: Density Lowered by 25%,96.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.3 Density
-119,200,0.3,H2: Density Lowered by 50%,54.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.3 Density
+118,200,0.3,H1: Density Lowered by 25%,98.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.3 Density
+119,200,0.3,H2: Density Lowered by 50%,58.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.3 Density
 120,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.3 Density
 121,300,0.3,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.3 Density
 122,300,0.3,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.3 Density
@@ -127,7 +127,7 @@
 125,300,0.3,H2: Density Lowered by 50%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.3 Density
 126,300,0.3,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.3 Density
 127,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.3 Density
-128,300,0.3,H2: Density Lowered by 50%,6.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.3 Density
+128,300,0.3,H2: Density Lowered by 50%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.3 Density
 129,300,0.3,H0: Identical Graphs,0.0,50,Curveball,NPD,False,NPD + Curveball,300 Nodes & 0.3 Density
 130,300,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.3 Density
 131,300,0.3,H2: Density Lowered by 50%,0.0,50,Curveball,NPD,True,NPD + Curveball,300 Nodes & 0.3 Density
@@ -138,7 +138,7 @@
 136,100,0.4,H1: Density Lowered by 25%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.4 Density
 137,100,0.4,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.4 Density
 138,100,0.4,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,100 Nodes & 0.4 Density
-139,100,0.4,H1: Density Lowered by 25%,98.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.4 Density
+139,100,0.4,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.4 Density
 140,100,0.4,H2: Density Lowered by 50%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.4 Density
 141,100,0.4,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.4 Density
 142,100,0.4,H1: Density Lowered by 25%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.4 Density
@@ -151,7 +151,7 @@
 149,100,0.4,H2: Density Lowered by 50%,96.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.4 Density
 150,200,0.4,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.4 Density
 151,200,0.4,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.4 Density
-152,200,0.4,H2: Density Lowered by 50%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.4 Density
+152,200,0.4,H2: Density Lowered by 50%,98.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.4 Density
 153,200,0.4,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,200 Nodes & 0.4 Density
 154,200,0.4,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.4 Density
 155,200,0.4,H2: Density Lowered by 50%,98.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.4 Density
@@ -169,7 +169,7 @@
 167,300,0.4,H2: Density Lowered by 50%,4.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.4 Density
 168,300,0.4,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,300 Nodes & 0.4 Density
 169,300,0.4,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.4 Density
-170,300,0.4,H2: Density Lowered by 50%,4.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.4 Density
+170,300,0.4,H2: Density Lowered by 50%,6.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.4 Density
 171,300,0.4,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.4 Density
 172,300,0.4,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.4 Density
 173,300,0.4,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.4 Density
@@ -193,13 +193,13 @@
 191,100,0.5,H2: Density Lowered by 50%,0.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.5 Density
 192,100,0.5,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,100 Nodes & 0.5 Density
 193,100,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.5 Density
-194,100,0.5,H2: Density Lowered by 50%,24.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.5 Density
+194,100,0.5,H2: Density Lowered by 50%,30.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.5 Density
 195,200,0.5,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.5 Density
 196,200,0.5,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.5 Density
-197,200,0.5,H2: Density Lowered by 50%,10.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.5 Density
+197,200,0.5,H2: Density Lowered by 50%,14.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.5 Density
 198,200,0.5,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,200 Nodes & 0.5 Density
 199,200,0.5,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.5 Density
-200,200,0.5,H2: Density Lowered by 50%,6.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.5 Density
+200,200,0.5,H2: Density Lowered by 50%,8.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.5 Density
 201,200,0.5,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.5 Density
 202,200,0.5,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.5 Density
 203,200,0.5,H2: Density Lowered by 50%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.5 Density
@@ -226,10 +226,10 @@
 224,300,0.5,H2: Density Lowered by 50%,2.0,50,Stubmatching,NPD,True,NPD + Stubmatching,300 Nodes & 0.5 Density
 225,100,0.6,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.6 Density
 226,100,0.6,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.6 Density
-227,100,0.6,H2: Density Lowered by 50%,26.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.6 Density
+227,100,0.6,H2: Density Lowered by 50%,30.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.6 Density
 228,100,0.6,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,100 Nodes & 0.6 Density
 229,100,0.6,H1: Density Lowered by 25%,100.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.6 Density
-230,100,0.6,H2: Density Lowered by 50%,12.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.6 Density
+230,100,0.6,H2: Density Lowered by 50%,14.0,50,ChengLu,NPD,True,NPD + ChengLu,100 Nodes & 0.6 Density
 231,100,0.6,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.6 Density
 232,100,0.6,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.6 Density
 233,100,0.6,H2: Density Lowered by 50%,0.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.6 Density
@@ -238,7 +238,7 @@
 236,100,0.6,H2: Density Lowered by 50%,0.0,50,Curveball,NPD,True,NPD + Curveball,100 Nodes & 0.6 Density
 237,100,0.6,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,100 Nodes & 0.6 Density
 238,100,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.6 Density
-239,100,0.6,H2: Density Lowered by 50%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.6 Density
+239,100,0.6,H2: Density Lowered by 50%,2.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.6 Density
 240,200,0.6,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.6 Density
 241,200,0.6,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.6 Density
 242,200,0.6,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.6 Density
@@ -298,7 +298,7 @@
 296,200,0.7,H2: Density Lowered by 50%,0.0,50,Curveball,NPD,True,NPD + Curveball,200 Nodes & 0.7 Density
 297,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,NPD,False,NPD + Stubmatching,200 Nodes & 0.7 Density
 298,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.7 Density
-299,200,0.7,H2: Density Lowered by 50%,2.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.7 Density
+299,200,0.7,H2: Density Lowered by 50%,6.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.7 Density
 300,300,0.7,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.7 Density
 301,300,0.7,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.7 Density
 302,300,0.7,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.7 Density
@@ -330,10 +330,10 @@
 328,100,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.8 Density
 329,100,0.8,H2: Density Lowered by 50%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,100 Nodes & 0.8 Density
 330,200,0.8,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.8 Density
-331,200,0.8,H1: Density Lowered by 25%,92.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.8 Density
+331,200,0.8,H1: Density Lowered by 25%,94.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.8 Density
 332,200,0.8,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.8 Density
 333,200,0.8,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,200 Nodes & 0.8 Density
-334,200,0.8,H1: Density Lowered by 25%,82.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.8 Density
+334,200,0.8,H1: Density Lowered by 25%,88.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.8 Density
 335,200,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,NPD,True,NPD + ChengLu,200 Nodes & 0.8 Density
 336,200,0.8,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.8 Density
 337,200,0.8,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.8 Density
@@ -345,10 +345,10 @@
 343,200,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.8 Density
 344,200,0.8,H2: Density Lowered by 50%,0.0,50,Stubmatching,NPD,True,NPD + Stubmatching,200 Nodes & 0.8 Density
 345,300,0.8,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.8 Density
-346,300,0.8,H1: Density Lowered by 25%,6.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.8 Density
+346,300,0.8,H1: Density Lowered by 25%,12.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.8 Density
 347,300,0.8,H2: Density Lowered by 50%,6.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.8 Density
 348,300,0.8,H0: Identical Graphs,0.0,50,ChengLu,NPD,False,NPD + ChengLu,300 Nodes & 0.8 Density
-349,300,0.8,H1: Density Lowered by 25%,2.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.8 Density
+349,300,0.8,H1: Density Lowered by 25%,4.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.8 Density
 350,300,0.8,H2: Density Lowered by 50%,4.0,50,ChengLu,NPD,True,NPD + ChengLu,300 Nodes & 0.8 Density
 351,300,0.8,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.8 Density
 352,300,0.8,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.8 Density
@@ -364,12 +364,12 @@
 362,100,0.1,H2: Density Lowered by 50%,4.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.1 Density
 363,100,0.1,H0: Identical Graphs,0.0,50,ChengLu,averagepath,False,averagepath + ChengLu,100 Nodes & 0.1 Density
 364,100,0.1,H1: Density Lowered by 25%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.1 Density
-365,100,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.1 Density
+365,100,0.1,H2: Density Lowered by 50%,2.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.1 Density
 366,100,0.1,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.1 Density
 367,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.1 Density
 368,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.1 Density
 369,100,0.1,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,100 Nodes & 0.1 Density
-370,100,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.1 Density
+370,100,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.1 Density
 371,100,0.1,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.1 Density
 372,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,100 Nodes & 0.1 Density
 373,100,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.1 Density
@@ -381,14 +381,14 @@
 379,200,0.1,H1: Density Lowered by 25%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,200 Nodes & 0.1 Density
 380,200,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,200 Nodes & 0.1 Density
 381,200,0.1,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.1 Density
-382,200,0.1,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
-383,200,0.1,H2: Density Lowered by 50%,8.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
+382,200,0.1,H1: Density Lowered by 25%,6.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
+383,200,0.1,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
 384,200,0.1,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,200 Nodes & 0.1 Density
 385,200,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.1 Density
-386,200,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.1 Density
+386,200,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.1 Density
 387,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,200 Nodes & 0.1 Density
 388,200,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,200 Nodes & 0.1 Density
-389,200,0.1,H2: Density Lowered by 50%,8.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,200 Nodes & 0.1 Density
+389,200,0.1,H2: Density Lowered by 50%,10.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,200 Nodes & 0.1 Density
 390,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
 391,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
 392,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
@@ -403,7 +403,7 @@
 401,300,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,300 Nodes & 0.1 Density
 402,300,0.1,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,300 Nodes & 0.1 Density
 403,300,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,300 Nodes & 0.1 Density
-404,300,0.1,H2: Density Lowered by 50%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,300 Nodes & 0.1 Density
+404,300,0.1,H2: Density Lowered by 50%,2.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,300 Nodes & 0.1 Density
 405,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
 406,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
 407,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
@@ -414,7 +414,7 @@
 412,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.2 Density
 413,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.2 Density
 414,100,0.2,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,100 Nodes & 0.2 Density
-415,100,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.2 Density
+415,100,0.2,H1: Density Lowered by 25%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.2 Density
 416,100,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.2 Density
 417,100,0.2,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,100 Nodes & 0.2 Density
 418,100,0.2,H1: Density Lowered by 25%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.2 Density
@@ -427,7 +427,7 @@
 425,200,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,200 Nodes & 0.2 Density
 426,200,0.2,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.2 Density
 427,200,0.2,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.2 Density
-428,200,0.2,H2: Density Lowered by 50%,8.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.2 Density
+428,200,0.2,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.2 Density
 429,200,0.2,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,200 Nodes & 0.2 Density
 430,200,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.2 Density
 431,200,0.2,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.2 Density
@@ -441,7 +441,7 @@
 439,300,0.2,H1: Density Lowered by 25%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,300 Nodes & 0.2 Density
 440,300,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,300 Nodes & 0.2 Density
 441,300,0.2,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,300 Nodes & 0.2 Density
-442,300,0.2,H1: Density Lowered by 25%,2.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.2 Density
+442,300,0.2,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.2 Density
 443,300,0.2,H2: Density Lowered by 50%,12.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.2 Density
 444,300,0.2,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,300 Nodes & 0.2 Density
 445,300,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,300 Nodes & 0.2 Density
@@ -460,7 +460,7 @@
 458,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.3 Density
 459,100,0.3,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,100 Nodes & 0.3 Density
 460,100,0.3,H1: Density Lowered by 25%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.3 Density
-461,100,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.3 Density
+461,100,0.3,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.3 Density
 462,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,100 Nodes & 0.3 Density
 463,100,0.3,H1: Density Lowered by 25%,98.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.3 Density
 464,100,0.3,H2: Density Lowered by 50%,0.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.3 Density
@@ -475,7 +475,7 @@
 473,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.3 Density
 474,200,0.3,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,200 Nodes & 0.3 Density
 475,200,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.3 Density
-476,200,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.3 Density
+476,200,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.3 Density
 477,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,200 Nodes & 0.3 Density
 478,200,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,200 Nodes & 0.3 Density
 479,200,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,200 Nodes & 0.3 Density
@@ -490,7 +490,7 @@
 488,300,0.3,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.3 Density
 489,300,0.3,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,300 Nodes & 0.3 Density
 490,300,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,300 Nodes & 0.3 Density
-491,300,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,300 Nodes & 0.3 Density
+491,300,0.3,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,300 Nodes & 0.3 Density
 492,300,0.3,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,300 Nodes & 0.3 Density
 493,300,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,300 Nodes & 0.3 Density
 494,300,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,300 Nodes & 0.3 Density
@@ -501,11 +501,11 @@
 499,100,0.4,H1: Density Lowered by 25%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.4 Density
 500,100,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.4 Density
 501,100,0.4,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.4 Density
-502,100,0.4,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.4 Density
+502,100,0.4,H1: Density Lowered by 25%,2.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.4 Density
 503,100,0.4,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.4 Density
 504,100,0.4,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,100 Nodes & 0.4 Density
 505,100,0.4,H1: Density Lowered by 25%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.4 Density
-506,100,0.4,H2: Density Lowered by 50%,4.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.4 Density
+506,100,0.4,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.4 Density
 507,100,0.4,H0: Identical Graphs,0.0,50,Stubmatching,averagepath,False,averagepath + Stubmatching,100 Nodes & 0.4 Density
 508,100,0.4,H1: Density Lowered by 25%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.4 Density
 509,100,0.4,H2: Density Lowered by 50%,100.0,50,Stubmatching,averagepath,True,averagepath + Stubmatching,100 Nodes & 0.4 Density
@@ -517,7 +517,7 @@
 515,200,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,200 Nodes & 0.4 Density
 516,200,0.4,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.4 Density
 517,200,0.4,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.4 Density
-518,200,0.4,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.4 Density
+518,200,0.4,H2: Density Lowered by 50%,4.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.4 Density
 519,200,0.4,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,200 Nodes & 0.4 Density
 520,200,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.4 Density
 521,200,0.4,H2: Density Lowered by 50%,6.0,50,Curveball,averagepath,True,averagepath + Curveball,200 Nodes & 0.4 Density
@@ -547,7 +547,7 @@
 545,100,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,averagepath,True,averagepath + ChengLu,100 Nodes & 0.5 Density
 546,100,0.5,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.5 Density
 547,100,0.5,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.5 Density
-548,100,0.5,H2: Density Lowered by 50%,4.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.5 Density
+548,100,0.5,H2: Density Lowered by 50%,6.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.5 Density
 549,100,0.5,H0: Identical Graphs,0.0,50,Curveball,averagepath,False,averagepath + Curveball,100 Nodes & 0.5 Density
 550,100,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.5 Density
 551,100,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,averagepath,True,averagepath + Curveball,100 Nodes & 0.5 Density
@@ -727,10 +727,10 @@
 725,100,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.1 Density
 726,100,0.1,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.1 Density
 727,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.1 Density
-728,100,0.1,H2: Density Lowered by 50%,8.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.1 Density
+728,100,0.1,H2: Density Lowered by 50%,12.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.1 Density
 729,100,0.1,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,100 Nodes & 0.1 Density
 730,100,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.1 Density
-731,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.1 Density
+731,100,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.1 Density
 732,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,100 Nodes & 0.1 Density
 733,100,0.1,H1: Density Lowered by 25%,4.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.1 Density
 734,100,0.1,H2: Density Lowered by 50%,2.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.1 Density
@@ -747,8 +747,8 @@
 745,200,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.1 Density
 746,200,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.1 Density
 747,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,200 Nodes & 0.1 Density
-748,200,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.1 Density
-749,200,0.1,H2: Density Lowered by 50%,20.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.1 Density
+748,200,0.1,H1: Density Lowered by 25%,2.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.1 Density
+749,200,0.1,H2: Density Lowered by 50%,24.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.1 Density
 750,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,300 Nodes & 0.1 Density
 751,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.1 Density
 752,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.1 Density
@@ -757,13 +757,13 @@
 755,300,0.1,H2: Density Lowered by 50%,2.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.1 Density
 756,300,0.1,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.1 Density
 757,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.1 Density
-758,300,0.1,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.1 Density
+758,300,0.1,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.1 Density
 759,300,0.1,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.1 Density
 760,300,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.1 Density
 761,300,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.1 Density
 762,300,0.1,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.1 Density
-763,300,0.1,H1: Density Lowered by 25%,16.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.1 Density
-764,300,0.1,H2: Density Lowered by 50%,40.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.1 Density
+763,300,0.1,H1: Density Lowered by 25%,22.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.1 Density
+764,300,0.1,H2: Density Lowered by 50%,44.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.1 Density
 765,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,100 Nodes & 0.2 Density
 766,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.2 Density
 767,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.2 Density
@@ -777,8 +777,8 @@
 775,100,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.2 Density
 776,100,0.2,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.2 Density
 777,100,0.2,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,100 Nodes & 0.2 Density
-778,100,0.2,H1: Density Lowered by 25%,14.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.2 Density
-779,100,0.2,H2: Density Lowered by 50%,42.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.2 Density
+778,100,0.2,H1: Density Lowered by 25%,18.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.2 Density
+779,100,0.2,H2: Density Lowered by 50%,50.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.2 Density
 780,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,200 Nodes & 0.2 Density
 781,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.2 Density
 782,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.2 Density
@@ -802,7 +802,7 @@
 800,300,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.2 Density
 801,300,0.2,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.2 Density
 802,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.2 Density
-803,300,0.2,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.2 Density
+803,300,0.2,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.2 Density
 804,300,0.2,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.2 Density
 805,300,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.2 Density
 806,300,0.2,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.2 Density
@@ -811,7 +811,7 @@
 809,300,0.2,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.2 Density
 810,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,100 Nodes & 0.3 Density
 811,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.3 Density
-812,100,0.3,H2: Density Lowered by 50%,2.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.3 Density
+812,100,0.3,H2: Density Lowered by 50%,4.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.3 Density
 813,100,0.3,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,100 Nodes & 0.3 Density
 814,100,0.3,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.3 Density
 815,100,0.3,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.3 Density
@@ -822,7 +822,7 @@
 820,100,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.3 Density
 821,100,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.3 Density
 822,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,100 Nodes & 0.3 Density
-823,100,0.3,H1: Density Lowered by 25%,98.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.3 Density
+823,100,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.3 Density
 824,100,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.3 Density
 825,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,200 Nodes & 0.3 Density
 826,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.3 Density
@@ -835,7 +835,7 @@
 833,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.3 Density
 834,200,0.3,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,200 Nodes & 0.3 Density
 835,200,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.3 Density
-836,200,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.3 Density
+836,200,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.3 Density
 837,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,200 Nodes & 0.3 Density
 838,200,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.3 Density
 839,200,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.3 Density
@@ -847,7 +847,7 @@
 845,300,0.3,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.3 Density
 846,300,0.3,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.3 Density
 847,300,0.3,H1: Density Lowered by 25%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.3 Density
-848,300,0.3,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.3 Density
+848,300,0.3,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.3 Density
 849,300,0.3,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.3 Density
 850,300,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.3 Density
 851,300,0.3,H2: Density Lowered by 50%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.3 Density
@@ -876,7 +876,7 @@
 874,200,0.4,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.4 Density
 875,200,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.4 Density
 876,200,0.4,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.4 Density
-877,200,0.4,H1: Density Lowered by 25%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.4 Density
+877,200,0.4,H1: Density Lowered by 25%,4.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.4 Density
 878,200,0.4,H2: Density Lowered by 50%,8.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.4 Density
 879,200,0.4,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,200 Nodes & 0.4 Density
 880,200,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.4 Density
@@ -892,10 +892,10 @@
 890,300,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.4 Density
 891,300,0.4,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.4 Density
 892,300,0.4,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.4 Density
-893,300,0.4,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.4 Density
+893,300,0.4,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.4 Density
 894,300,0.4,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.4 Density
 895,300,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.4 Density
-896,300,0.4,H2: Density Lowered by 50%,6.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.4 Density
+896,300,0.4,H2: Density Lowered by 50%,8.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.4 Density
 897,300,0.4,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.4 Density
 898,300,0.4,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.4 Density
 899,300,0.4,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.4 Density
@@ -906,7 +906,7 @@
 904,100,0.5,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.5 Density
 905,100,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.5 Density
 906,100,0.5,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.5 Density
-907,100,0.5,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.5 Density
+907,100,0.5,H1: Density Lowered by 25%,2.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.5 Density
 908,100,0.5,H2: Density Lowered by 50%,10.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.5 Density
 909,100,0.5,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,100 Nodes & 0.5 Density
 910,100,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.5 Density
@@ -922,10 +922,10 @@
 920,200,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.5 Density
 921,200,0.5,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.5 Density
 922,200,0.5,H1: Density Lowered by 25%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.5 Density
-923,200,0.5,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.5 Density
+923,200,0.5,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.5 Density
 924,200,0.5,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,200 Nodes & 0.5 Density
-925,200,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.5 Density
-926,200,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.5 Density
+925,200,0.5,H1: Density Lowered by 25%,4.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.5 Density
+926,200,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.5 Density
 927,200,0.5,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,200 Nodes & 0.5 Density
 928,200,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.5 Density
 929,200,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.5 Density
@@ -939,8 +939,8 @@
 937,300,0.5,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.5 Density
 938,300,0.5,H2: Density Lowered by 50%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.5 Density
 939,300,0.5,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.5 Density
-940,300,0.5,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.5 Density
-941,300,0.5,H2: Density Lowered by 50%,8.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.5 Density
+940,300,0.5,H1: Density Lowered by 25%,4.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.5 Density
+941,300,0.5,H2: Density Lowered by 50%,10.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.5 Density
 942,300,0.5,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.5 Density
 943,300,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.5 Density
 944,300,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.5 Density
@@ -952,7 +952,7 @@
 950,100,0.6,H2: Density Lowered by 50%,2.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.6 Density
 951,100,0.6,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.6 Density
 952,100,0.6,H1: Density Lowered by 25%,4.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.6 Density
-953,100,0.6,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.6 Density
+953,100,0.6,H2: Density Lowered by 50%,8.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.6 Density
 954,100,0.6,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,100 Nodes & 0.6 Density
 955,100,0.6,H1: Density Lowered by 25%,4.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.6 Density
 956,100,0.6,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.6 Density
@@ -985,7 +985,7 @@
 983,300,0.6,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.6 Density
 984,300,0.6,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.6 Density
 985,300,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.6 Density
-986,300,0.6,H2: Density Lowered by 50%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.6 Density
+986,300,0.6,H2: Density Lowered by 50%,2.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.6 Density
 987,300,0.6,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.6 Density
 988,300,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.6 Density
 989,300,0.6,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.6 Density
@@ -994,7 +994,7 @@
 992,100,0.7,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.7 Density
 993,100,0.7,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,100 Nodes & 0.7 Density
 994,100,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.7 Density
-995,100,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.7 Density
+995,100,0.7,H2: Density Lowered by 50%,4.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.7 Density
 996,100,0.7,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.7 Density
 997,100,0.7,H1: Density Lowered by 25%,6.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.7 Density
 998,100,0.7,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.7 Density
@@ -1009,12 +1009,12 @@
 1007,200,0.7,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.7 Density
 1008,200,0.7,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,200 Nodes & 0.7 Density
 1009,200,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.7 Density
-1010,200,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.7 Density
+1010,200,0.7,H2: Density Lowered by 50%,2.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.7 Density
 1011,200,0.7,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.7 Density
-1012,200,0.7,H1: Density Lowered by 25%,8.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.7 Density
+1012,200,0.7,H1: Density Lowered by 25%,10.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.7 Density
 1013,200,0.7,H2: Density Lowered by 50%,8.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.7 Density
 1014,200,0.7,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,200 Nodes & 0.7 Density
-1015,200,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.7 Density
+1015,200,0.7,H1: Density Lowered by 25%,6.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.7 Density
 1016,200,0.7,H2: Density Lowered by 50%,0.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.7 Density
 1017,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,200 Nodes & 0.7 Density
 1018,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,200 Nodes & 0.7 Density
@@ -1027,9 +1027,9 @@
 1025,300,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.7 Density
 1026,300,0.7,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.7 Density
 1027,300,0.7,H1: Density Lowered by 25%,8.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.7 Density
-1028,300,0.7,H2: Density Lowered by 50%,8.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.7 Density
+1028,300,0.7,H2: Density Lowered by 50%,12.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.7 Density
 1029,300,0.7,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.7 Density
-1030,300,0.7,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.7 Density
+1030,300,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.7 Density
 1031,300,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.7 Density
 1032,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.7 Density
 1033,300,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.7 Density
@@ -1039,12 +1039,12 @@
 1037,100,0.8,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.8 Density
 1038,100,0.8,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,100 Nodes & 0.8 Density
 1039,100,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.8 Density
-1040,100,0.8,H2: Density Lowered by 50%,4.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.8 Density
+1040,100,0.8,H2: Density Lowered by 50%,10.0,50,ChengLu,clustering,True,clustering + ChengLu,100 Nodes & 0.8 Density
 1041,100,0.8,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.8 Density
 1042,100,0.8,H1: Density Lowered by 25%,2.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.8 Density
 1043,100,0.8,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.8 Density
 1044,100,0.8,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,100 Nodes & 0.8 Density
-1045,100,0.8,H1: Density Lowered by 25%,14.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.8 Density
+1045,100,0.8,H1: Density Lowered by 25%,16.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.8 Density
 1046,100,0.8,H2: Density Lowered by 50%,0.0,50,Curveball,clustering,True,clustering + Curveball,100 Nodes & 0.8 Density
 1047,100,0.8,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,100 Nodes & 0.8 Density
 1048,100,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,100 Nodes & 0.8 Density
@@ -1054,9 +1054,9 @@
 1052,200,0.8,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.8 Density
 1053,200,0.8,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,200 Nodes & 0.8 Density
 1054,200,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.8 Density
-1055,200,0.8,H2: Density Lowered by 50%,8.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.8 Density
+1055,200,0.8,H2: Density Lowered by 50%,12.0,50,ChengLu,clustering,True,clustering + ChengLu,200 Nodes & 0.8 Density
 1056,200,0.8,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.8 Density
-1057,200,0.8,H1: Density Lowered by 25%,10.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.8 Density
+1057,200,0.8,H1: Density Lowered by 25%,12.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.8 Density
 1058,200,0.8,H2: Density Lowered by 50%,12.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.8 Density
 1059,200,0.8,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,200 Nodes & 0.8 Density
 1060,200,0.8,H1: Density Lowered by 25%,0.0,50,Curveball,clustering,True,clustering + Curveball,200 Nodes & 0.8 Density
@@ -1069,13 +1069,13 @@
 1067,300,0.8,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.8 Density
 1068,300,0.8,H0: Identical Graphs,0.0,50,ChengLu,clustering,False,clustering + ChengLu,300 Nodes & 0.8 Density
 1069,300,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.8 Density
-1070,300,0.8,H2: Density Lowered by 50%,6.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.8 Density
+1070,300,0.8,H2: Density Lowered by 50%,14.0,50,ChengLu,clustering,True,clustering + ChengLu,300 Nodes & 0.8 Density
 1071,300,0.8,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.8 Density
 1072,300,0.8,H1: Density Lowered by 25%,8.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.8 Density
-1073,300,0.8,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.8 Density
+1073,300,0.8,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.8 Density
 1074,300,0.8,H0: Identical Graphs,0.0,50,Curveball,clustering,False,clustering + Curveball,300 Nodes & 0.8 Density
-1075,300,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.8 Density
-1076,300,0.8,H2: Density Lowered by 50%,4.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.8 Density
+1075,300,0.8,H1: Density Lowered by 25%,4.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.8 Density
+1076,300,0.8,H2: Density Lowered by 50%,8.0,50,Curveball,clustering,True,clustering + Curveball,300 Nodes & 0.8 Density
 1077,300,0.8,H0: Identical Graphs,0.0,50,Stubmatching,clustering,False,clustering + Stubmatching,300 Nodes & 0.8 Density
 1078,300,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.8 Density
 1079,300,0.8,H2: Density Lowered by 50%,100.0,50,Stubmatching,clustering,True,clustering + Stubmatching,300 Nodes & 0.8 Density
@@ -1087,7 +1087,7 @@
 1085,100,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,diameter,True,diameter + ChengLu,100 Nodes & 0.1 Density
 1086,100,0.1,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,100 Nodes & 0.1 Density
 1087,100,0.1,H1: Density Lowered by 25%,2.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.1 Density
-1088,100,0.1,H2: Density Lowered by 50%,2.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.1 Density
+1088,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.1 Density
 1089,100,0.1,H0: Identical Graphs,0.0,50,Curveball,diameter,False,diameter + Curveball,100 Nodes & 0.1 Density
 1090,100,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,diameter,True,diameter + Curveball,100 Nodes & 0.1 Density
 1091,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,diameter,True,diameter + Curveball,100 Nodes & 0.1 Density
@@ -1182,8 +1182,8 @@
 1180,100,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,diameter,True,diameter + Curveball,100 Nodes & 0.3 Density
 1181,100,0.3,H2: Density Lowered by 50%,0.0,50,Curveball,diameter,True,diameter + Curveball,100 Nodes & 0.3 Density
 1182,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,diameter,False,diameter + Stubmatching,100 Nodes & 0.3 Density
-1183,100,0.3,H1: Density Lowered by 25%,18.0,50,Stubmatching,diameter,True,diameter + Stubmatching,100 Nodes & 0.3 Density
-1184,100,0.3,H2: Density Lowered by 50%,14.0,50,Stubmatching,diameter,True,diameter + Stubmatching,100 Nodes & 0.3 Density
+1183,100,0.3,H1: Density Lowered by 25%,20.0,50,Stubmatching,diameter,True,diameter + Stubmatching,100 Nodes & 0.3 Density
+1184,100,0.3,H2: Density Lowered by 50%,18.0,50,Stubmatching,diameter,True,diameter + Stubmatching,100 Nodes & 0.3 Density
 1185,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,200 Nodes & 0.3 Density
 1186,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.3 Density
 1187,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.3 Density
@@ -1285,7 +1285,7 @@
 1283,200,0.5,H2: Density Lowered by 50%,2.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.5 Density
 1284,200,0.5,H0: Identical Graphs,0.0,50,Curveball,diameter,False,diameter + Curveball,200 Nodes & 0.5 Density
 1285,200,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,diameter,True,diameter + Curveball,200 Nodes & 0.5 Density
-1286,200,0.5,H2: Density Lowered by 50%,0.0,50,Curveball,diameter,True,diameter + Curveball,200 Nodes & 0.5 Density
+1286,200,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,diameter,True,diameter + Curveball,200 Nodes & 0.5 Density
 1287,200,0.5,H0: Identical Graphs,0.0,50,Stubmatching,diameter,False,diameter + Stubmatching,200 Nodes & 0.5 Density
 1288,200,0.5,H1: Density Lowered by 25%,0.0,50,Stubmatching,diameter,True,diameter + Stubmatching,200 Nodes & 0.5 Density
 1289,200,0.5,H2: Density Lowered by 50%,0.0,50,Stubmatching,diameter,True,diameter + Stubmatching,200 Nodes & 0.5 Density
@@ -1450,10 +1450,10 @@
 1448,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.1 Density
 1449,100,0.1,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,100 Nodes & 0.1 Density
 1450,100,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.1 Density
-1451,100,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.1 Density
+1451,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.1 Density
 1452,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,100 Nodes & 0.1 Density
 1453,100,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.1 Density
-1454,100,0.1,H2: Density Lowered by 50%,96.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.1 Density
+1454,100,0.1,H2: Density Lowered by 50%,98.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.1 Density
 1455,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
 1456,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
 1457,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
@@ -1467,7 +1467,7 @@
 1465,200,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.1 Density
 1466,200,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.1 Density
 1467,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,200 Nodes & 0.1 Density
-1468,200,0.1,H1: Density Lowered by 25%,12.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,200 Nodes & 0.1 Density
+1468,200,0.1,H1: Density Lowered by 25%,18.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,200 Nodes & 0.1 Density
 1469,200,0.1,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,200 Nodes & 0.1 Density
 1470,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,300 Nodes & 0.1 Density
 1471,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.1 Density
@@ -1480,7 +1480,7 @@
 1478,300,0.1,H2: Density Lowered by 50%,2.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.1 Density
 1479,300,0.1,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,300 Nodes & 0.1 Density
 1480,300,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.1 Density
-1481,300,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.1 Density
+1481,300,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.1 Density
 1482,300,0.1,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,300 Nodes & 0.1 Density
 1483,300,0.1,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,300 Nodes & 0.1 Density
 1484,300,0.1,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,300 Nodes & 0.1 Density
@@ -1540,7 +1540,7 @@
 1538,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.3 Density
 1539,100,0.3,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,100 Nodes & 0.3 Density
 1540,100,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.3 Density
-1541,100,0.3,H2: Density Lowered by 50%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.3 Density
+1541,100,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.3 Density
 1542,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,100 Nodes & 0.3 Density
 1543,100,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.3 Density
 1544,100,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.3 Density
@@ -1567,7 +1567,7 @@
 1565,300,0.3,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,300 Nodes & 0.3 Density
 1566,300,0.3,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.3 Density
 1567,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.3 Density
-1568,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.3 Density
+1568,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.3 Density
 1569,300,0.3,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,300 Nodes & 0.3 Density
 1570,300,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.3 Density
 1571,300,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.3 Density
@@ -1627,7 +1627,7 @@
 1625,100,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,100 Nodes & 0.5 Density
 1626,100,0.5,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,100 Nodes & 0.5 Density
 1627,100,0.5,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.5 Density
-1628,100,0.5,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.5 Density
+1628,100,0.5,H2: Density Lowered by 50%,2.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.5 Density
 1629,100,0.5,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,100 Nodes & 0.5 Density
 1630,100,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.5 Density
 1631,100,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.5 Density
@@ -1656,11 +1656,11 @@
 1654,300,0.5,H1: Density Lowered by 25%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,300 Nodes & 0.5 Density
 1655,300,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,300 Nodes & 0.5 Density
 1656,300,0.5,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.5 Density
-1657,300,0.5,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.5 Density
+1657,300,0.5,H1: Density Lowered by 25%,2.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.5 Density
 1658,300,0.5,H2: Density Lowered by 50%,2.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.5 Density
 1659,300,0.5,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,300 Nodes & 0.5 Density
 1660,300,0.5,H1: Density Lowered by 25%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.5 Density
-1661,300,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.5 Density
+1661,300,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.5 Density
 1662,300,0.5,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,300 Nodes & 0.5 Density
 1663,300,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,300 Nodes & 0.5 Density
 1664,300,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,300 Nodes & 0.5 Density
@@ -1675,7 +1675,7 @@
 1673,100,0.6,H2: Density Lowered by 50%,6.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.6 Density
 1674,100,0.6,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,100 Nodes & 0.6 Density
 1675,100,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.6 Density
-1676,100,0.6,H2: Density Lowered by 50%,4.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.6 Density
+1676,100,0.6,H2: Density Lowered by 50%,8.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.6 Density
 1677,100,0.6,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,100 Nodes & 0.6 Density
 1678,100,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.6 Density
 1679,100,0.6,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.6 Density
@@ -1702,7 +1702,7 @@
 1700,300,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,300 Nodes & 0.6 Density
 1701,300,0.6,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.6 Density
 1702,300,0.6,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.6 Density
-1703,300,0.6,H2: Density Lowered by 50%,6.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.6 Density
+1703,300,0.6,H2: Density Lowered by 50%,8.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.6 Density
 1704,300,0.6,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,300 Nodes & 0.6 Density
 1705,300,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.6 Density
 1706,300,0.6,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.6 Density
@@ -1732,10 +1732,10 @@
 1730,200,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,200 Nodes & 0.7 Density
 1731,200,0.7,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,200 Nodes & 0.7 Density
 1732,200,0.7,H1: Density Lowered by 25%,4.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.7 Density
-1733,200,0.7,H2: Density Lowered by 50%,6.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.7 Density
+1733,200,0.7,H2: Density Lowered by 50%,8.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.7 Density
 1734,200,0.7,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,200 Nodes & 0.7 Density
 1735,200,0.7,H1: Density Lowered by 25%,0.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.7 Density
-1736,200,0.7,H2: Density Lowered by 50%,4.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.7 Density
+1736,200,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.7 Density
 1737,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,200 Nodes & 0.7 Density
 1738,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,200 Nodes & 0.7 Density
 1739,200,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,200 Nodes & 0.7 Density
@@ -1747,9 +1747,9 @@
 1745,300,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,300 Nodes & 0.7 Density
 1746,300,0.7,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.7 Density
 1747,300,0.7,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.7 Density
-1748,300,0.7,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.7 Density
+1748,300,0.7,H2: Density Lowered by 50%,6.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.7 Density
 1749,300,0.7,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,300 Nodes & 0.7 Density
-1750,300,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.7 Density
+1750,300,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.7 Density
 1751,300,0.7,H2: Density Lowered by 50%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,300 Nodes & 0.7 Density
 1752,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,300 Nodes & 0.7 Density
 1753,300,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,300 Nodes & 0.7 Density
@@ -1765,7 +1765,7 @@
 1763,100,0.8,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.8 Density
 1764,100,0.8,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,100 Nodes & 0.8 Density
 1765,100,0.8,H1: Density Lowered by 25%,4.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.8 Density
-1766,100,0.8,H2: Density Lowered by 50%,6.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.8 Density
+1766,100,0.8,H2: Density Lowered by 50%,10.0,50,Curveball,deltacon,True,deltacon + Curveball,100 Nodes & 0.8 Density
 1767,100,0.8,H0: Identical Graphs,0.0,50,Stubmatching,deltacon,False,deltacon + Stubmatching,100 Nodes & 0.8 Density
 1768,100,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.8 Density
 1769,100,0.8,H2: Density Lowered by 50%,100.0,50,Stubmatching,deltacon,True,deltacon + Stubmatching,100 Nodes & 0.8 Density
@@ -1777,7 +1777,7 @@
 1775,200,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,deltacon,True,deltacon + ChengLu,200 Nodes & 0.8 Density
 1776,200,0.8,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,200 Nodes & 0.8 Density
 1777,200,0.8,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.8 Density
-1778,200,0.8,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.8 Density
+1778,200,0.8,H2: Density Lowered by 50%,8.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.8 Density
 1779,200,0.8,H0: Identical Graphs,0.0,50,Curveball,deltacon,False,deltacon + Curveball,200 Nodes & 0.8 Density
 1780,200,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.8 Density
 1781,200,0.8,H2: Density Lowered by 50%,8.0,50,Curveball,deltacon,True,deltacon + Curveball,200 Nodes & 0.8 Density
@@ -1812,7 +1812,7 @@
 1810,100,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.1 Density
 1811,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.1 Density
 1812,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,100 Nodes & 0.1 Density
-1813,100,0.1,H1: Density Lowered by 25%,12.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.1 Density
+1813,100,0.1,H1: Density Lowered by 25%,20.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.1 Density
 1814,100,0.1,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.1 Density
 1815,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 1816,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.1 Density
@@ -1822,7 +1822,7 @@
 1820,200,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,200 Nodes & 0.1 Density
 1821,200,0.1,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.1 Density
 1822,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.1 Density
-1823,200,0.1,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.1 Density
+1823,200,0.1,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.1 Density
 1824,200,0.1,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.1 Density
 1825,200,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.1 Density
 1826,200,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.1 Density
@@ -1852,7 +1852,7 @@
 1850,100,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,100 Nodes & 0.2 Density
 1851,100,0.2,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,100 Nodes & 0.2 Density
 1852,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.2 Density
-1853,100,0.2,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.2 Density
+1853,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.2 Density
 1854,100,0.2,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,100 Nodes & 0.2 Density
 1855,100,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.2 Density
 1856,100,0.2,H2: Density Lowered by 50%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.2 Density
@@ -1885,7 +1885,7 @@
 1883,300,0.2,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.2 Density
 1884,300,0.2,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,300 Nodes & 0.2 Density
 1885,300,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.2 Density
-1886,300,0.2,H2: Density Lowered by 50%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.2 Density
+1886,300,0.2,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.2 Density
 1887,300,0.2,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,300 Nodes & 0.2 Density
 1888,300,0.2,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,300 Nodes & 0.2 Density
 1889,300,0.2,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,300 Nodes & 0.2 Density
@@ -1929,7 +1929,7 @@
 1927,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.3 Density
 1928,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.3 Density
 1929,300,0.3,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,300 Nodes & 0.3 Density
-1930,300,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.3 Density
+1930,300,0.3,H1: Density Lowered by 25%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.3 Density
 1931,300,0.3,H2: Density Lowered by 50%,6.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.3 Density
 1932,300,0.3,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,300 Nodes & 0.3 Density
 1933,300,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,300 Nodes & 0.3 Density
@@ -1957,7 +1957,7 @@
 1955,200,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,200 Nodes & 0.4 Density
 1956,200,0.4,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.4 Density
 1957,200,0.4,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.4 Density
-1958,200,0.4,H2: Density Lowered by 50%,8.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.4 Density
+1958,200,0.4,H2: Density Lowered by 50%,10.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.4 Density
 1959,200,0.4,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.4 Density
 1960,200,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.4 Density
 1961,200,0.4,H2: Density Lowered by 50%,8.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.4 Density
@@ -1989,8 +1989,8 @@
 1987,100,0.5,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.5 Density
 1988,100,0.5,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.5 Density
 1989,100,0.5,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,100 Nodes & 0.5 Density
-1990,100,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.5 Density
-1991,100,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.5 Density
+1990,100,0.5,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.5 Density
+1991,100,0.5,H2: Density Lowered by 50%,8.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.5 Density
 1992,100,0.5,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,100 Nodes & 0.5 Density
 1993,100,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.5 Density
 1994,100,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.5 Density
@@ -2005,7 +2005,7 @@
 2003,200,0.5,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.5 Density
 2004,200,0.5,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.5 Density
 2005,200,0.5,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.5 Density
-2006,200,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.5 Density
+2006,200,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.5 Density
 2007,200,0.5,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,200 Nodes & 0.5 Density
 2008,200,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,200 Nodes & 0.5 Density
 2009,200,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,200 Nodes & 0.5 Density
@@ -2046,7 +2046,7 @@
 2044,200,0.6,H1: Density Lowered by 25%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,200 Nodes & 0.6 Density
 2045,200,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,200 Nodes & 0.6 Density
 2046,200,0.6,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.6 Density
-2047,200,0.6,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.6 Density
+2047,200,0.6,H1: Density Lowered by 25%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.6 Density
 2048,200,0.6,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.6 Density
 2049,200,0.6,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.6 Density
 2050,200,0.6,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.6 Density
@@ -2062,7 +2062,7 @@
 2060,300,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,300 Nodes & 0.6 Density
 2061,300,0.6,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,300 Nodes & 0.6 Density
 2062,300,0.6,H1: Density Lowered by 25%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.6 Density
-2063,300,0.6,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.6 Density
+2063,300,0.6,H2: Density Lowered by 50%,8.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.6 Density
 2064,300,0.6,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,300 Nodes & 0.6 Density
 2065,300,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.6 Density
 2066,300,0.6,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.6 Density
@@ -2079,7 +2079,7 @@
 2077,100,0.7,H1: Density Lowered by 25%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.7 Density
 2078,100,0.7,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.7 Density
 2079,100,0.7,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,100 Nodes & 0.7 Density
-2080,100,0.7,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.7 Density
+2080,100,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.7 Density
 2081,100,0.7,H2: Density Lowered by 50%,8.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.7 Density
 2082,100,0.7,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,100 Nodes & 0.7 Density
 2083,100,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,100 Nodes & 0.7 Density
@@ -2094,8 +2094,8 @@
 2092,200,0.7,H1: Density Lowered by 25%,6.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.7 Density
 2093,200,0.7,H2: Density Lowered by 50%,8.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.7 Density
 2094,200,0.7,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.7 Density
-2095,200,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.7 Density
-2096,200,0.7,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.7 Density
+2095,200,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.7 Density
+2096,200,0.7,H2: Density Lowered by 50%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.7 Density
 2097,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,200 Nodes & 0.7 Density
 2098,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,200 Nodes & 0.7 Density
 2099,200,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,200 Nodes & 0.7 Density
@@ -2109,8 +2109,8 @@
 2107,300,0.7,H1: Density Lowered by 25%,6.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.7 Density
 2108,300,0.7,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.7 Density
 2109,300,0.7,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,300 Nodes & 0.7 Density
-2110,300,0.7,H1: Density Lowered by 25%,0.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.7 Density
-2111,300,0.7,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.7 Density
+2110,300,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.7 Density
+2111,300,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.7 Density
 2112,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,300 Nodes & 0.7 Density
 2113,300,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,300 Nodes & 0.7 Density
 2114,300,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,300 Nodes & 0.7 Density
@@ -2122,7 +2122,7 @@
 2120,100,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,100 Nodes & 0.8 Density
 2121,100,0.8,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,100 Nodes & 0.8 Density
 2122,100,0.8,H1: Density Lowered by 25%,6.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.8 Density
-2123,100,0.8,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.8 Density
+2123,100,0.8,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.8 Density
 2124,100,0.8,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,100 Nodes & 0.8 Density
 2125,100,0.8,H1: Density Lowered by 25%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.8 Density
 2126,100,0.8,H2: Density Lowered by 50%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,100 Nodes & 0.8 Density
@@ -2139,7 +2139,7 @@
 2137,200,0.8,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.8 Density
 2138,200,0.8,H2: Density Lowered by 50%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.8 Density
 2139,200,0.8,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,200 Nodes & 0.8 Density
-2140,200,0.8,H1: Density Lowered by 25%,6.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.8 Density
+2140,200,0.8,H1: Density Lowered by 25%,8.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.8 Density
 2141,200,0.8,H2: Density Lowered by 50%,4.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,200 Nodes & 0.8 Density
 2142,200,0.8,H0: Identical Graphs,0.0,50,Stubmatching,basic_spectral,False,basic_spectral + Stubmatching,200 Nodes & 0.8 Density
 2143,200,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,basic_spectral,True,basic_spectral + Stubmatching,200 Nodes & 0.8 Density
@@ -2152,7 +2152,7 @@
 2150,300,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,basic_spectral,True,basic_spectral + ChengLu,300 Nodes & 0.8 Density
 2151,300,0.8,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,300 Nodes & 0.8 Density
 2152,300,0.8,H1: Density Lowered by 25%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.8 Density
-2153,300,0.8,H2: Density Lowered by 50%,8.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.8 Density
+2153,300,0.8,H2: Density Lowered by 50%,10.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.8 Density
 2154,300,0.8,H0: Identical Graphs,0.0,50,Curveball,basic_spectral,False,basic_spectral + Curveball,300 Nodes & 0.8 Density
 2155,300,0.8,H1: Density Lowered by 25%,6.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.8 Density
 2156,300,0.8,H2: Density Lowered by 50%,2.0,50,Curveball,basic_spectral,True,basic_spectral + Curveball,300 Nodes & 0.8 Density
@@ -2170,9 +2170,9 @@
 2168,100,0.1,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.1 Density
 2169,100,0.1,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.1 Density
 2170,100,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.1 Density
-2171,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.1 Density
+2171,100,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.1 Density
 2172,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
-2173,100,0.1,H1: Density Lowered by 25%,56.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
+2173,100,0.1,H1: Density Lowered by 25%,78.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
 2174,100,0.1,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
 2175,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 2176,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
@@ -2182,9 +2182,9 @@
 2180,200,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.1 Density
 2181,200,0.1,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.1 Density
 2182,200,0.1,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.1 Density
-2183,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.1 Density
+2183,200,0.1,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.1 Density
 2184,200,0.1,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.1 Density
-2185,200,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.1 Density
+2185,200,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.1 Density
 2186,200,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.1 Density
 2187,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.1 Density
 2188,200,0.1,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.1 Density
@@ -2197,7 +2197,7 @@
 2195,300,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.1 Density
 2196,300,0.1,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.1 Density
 2197,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.1 Density
-2198,300,0.1,H2: Density Lowered by 50%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.1 Density
+2198,300,0.1,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.1 Density
 2199,300,0.1,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.1 Density
 2200,300,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.1 Density
 2201,300,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.1 Density
@@ -2226,8 +2226,8 @@
 2224,200,0.2,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.2 Density
 2225,200,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.2 Density
 2226,200,0.2,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.2 Density
-2227,200,0.2,H1: Density Lowered by 25%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
-2228,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
+2227,200,0.2,H1: Density Lowered by 25%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
+2228,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
 2229,200,0.2,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.2 Density
 2230,200,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.2 Density
 2231,200,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.2 Density
@@ -2274,7 +2274,7 @@
 2272,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.3 Density
 2273,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.3 Density
 2274,200,0.3,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.3 Density
-2275,200,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.3 Density
+2275,200,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.3 Density
 2276,200,0.3,H2: Density Lowered by 50%,10.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.3 Density
 2277,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.3 Density
 2278,200,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.3 Density
@@ -2289,8 +2289,8 @@
 2287,300,0.3,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.3 Density
 2288,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.3 Density
 2289,300,0.3,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.3 Density
-2290,300,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.3 Density
-2291,300,0.3,H2: Density Lowered by 50%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.3 Density
+2290,300,0.3,H1: Density Lowered by 25%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.3 Density
+2291,300,0.3,H2: Density Lowered by 50%,10.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.3 Density
 2292,300,0.3,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
 2293,300,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
 2294,300,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
@@ -2304,7 +2304,7 @@
 2302,100,0.4,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.4 Density
 2303,100,0.4,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.4 Density
 2304,100,0.4,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.4 Density
-2305,100,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.4 Density
+2305,100,0.4,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.4 Density
 2306,100,0.4,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.4 Density
 2307,100,0.4,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.4 Density
 2308,100,0.4,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.4 Density
@@ -2332,9 +2332,9 @@
 2330,300,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.4 Density
 2331,300,0.4,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.4 Density
 2332,300,0.4,H1: Density Lowered by 25%,10.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.4 Density
-2333,300,0.4,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.4 Density
+2333,300,0.4,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.4 Density
 2334,300,0.4,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.4 Density
-2335,300,0.4,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.4 Density
+2335,300,0.4,H1: Density Lowered by 25%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.4 Density
 2336,300,0.4,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.4 Density
 2337,300,0.4,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,300 Nodes & 0.4 Density
 2338,300,0.4,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.4 Density
@@ -2346,11 +2346,11 @@
 2344,100,0.5,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,100 Nodes & 0.5 Density
 2345,100,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,100 Nodes & 0.5 Density
 2346,100,0.5,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,100 Nodes & 0.5 Density
-2347,100,0.5,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.5 Density
-2348,100,0.5,H2: Density Lowered by 50%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.5 Density
+2347,100,0.5,H1: Density Lowered by 25%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.5 Density
+2348,100,0.5,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.5 Density
 2349,100,0.5,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.5 Density
-2350,100,0.5,H1: Density Lowered by 25%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.5 Density
-2351,100,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.5 Density
+2350,100,0.5,H1: Density Lowered by 25%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.5 Density
+2351,100,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.5 Density
 2352,100,0.5,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.5 Density
 2353,100,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.5 Density
 2354,100,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.5 Density
@@ -2362,10 +2362,10 @@
 2360,200,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.5 Density
 2361,200,0.5,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.5 Density
 2362,200,0.5,H1: Density Lowered by 25%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.5 Density
-2363,200,0.5,H2: Density Lowered by 50%,10.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.5 Density
+2363,200,0.5,H2: Density Lowered by 50%,12.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.5 Density
 2364,200,0.5,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.5 Density
 2365,200,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.5 Density
-2366,200,0.5,H2: Density Lowered by 50%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.5 Density
+2366,200,0.5,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.5 Density
 2367,200,0.5,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.5 Density
 2368,200,0.5,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.5 Density
 2369,200,0.5,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.5 Density
@@ -2376,8 +2376,8 @@
 2374,300,0.5,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.5 Density
 2375,300,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.5 Density
 2376,300,0.5,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.5 Density
-2377,300,0.5,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.5 Density
-2378,300,0.5,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.5 Density
+2377,300,0.5,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.5 Density
+2378,300,0.5,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.5 Density
 2379,300,0.5,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.5 Density
 2380,300,0.5,H1: Density Lowered by 25%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.5 Density
 2381,300,0.5,H2: Density Lowered by 50%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.5 Density
@@ -2394,7 +2394,7 @@
 2392,100,0.6,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.6 Density
 2393,100,0.6,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.6 Density
 2394,100,0.6,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.6 Density
-2395,100,0.6,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.6 Density
+2395,100,0.6,H1: Density Lowered by 25%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.6 Density
 2396,100,0.6,H2: Density Lowered by 50%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.6 Density
 2397,100,0.6,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.6 Density
 2398,100,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.6 Density
@@ -2409,7 +2409,7 @@
 2407,200,0.6,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.6 Density
 2408,200,0.6,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.6 Density
 2409,200,0.6,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.6 Density
-2410,200,0.6,H1: Density Lowered by 25%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.6 Density
+2410,200,0.6,H1: Density Lowered by 25%,10.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.6 Density
 2411,200,0.6,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.6 Density
 2412,200,0.6,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.6 Density
 2413,200,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.6 Density
@@ -2436,11 +2436,11 @@
 2434,100,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,100 Nodes & 0.7 Density
 2435,100,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,100 Nodes & 0.7 Density
 2436,100,0.7,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,100 Nodes & 0.7 Density
-2437,100,0.7,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.7 Density
+2437,100,0.7,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.7 Density
 2438,100,0.7,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.7 Density
 2439,100,0.7,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.7 Density
-2440,100,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.7 Density
-2441,100,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.7 Density
+2440,100,0.7,H1: Density Lowered by 25%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.7 Density
+2441,100,0.7,H2: Density Lowered by 50%,10.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.7 Density
 2442,100,0.7,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
 2443,100,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
 2444,100,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
@@ -2451,11 +2451,11 @@
 2449,200,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.7 Density
 2450,200,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.7 Density
 2451,200,0.7,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.7 Density
-2452,200,0.7,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.7 Density
+2452,200,0.7,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.7 Density
 2453,200,0.7,H2: Density Lowered by 50%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.7 Density
 2454,200,0.7,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.7 Density
 2455,200,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.7 Density
-2456,200,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.7 Density
+2456,200,0.7,H2: Density Lowered by 50%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.7 Density
 2457,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
 2458,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
 2459,200,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
@@ -2466,11 +2466,11 @@
 2464,300,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.7 Density
 2465,300,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.7 Density
 2466,300,0.7,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.7 Density
-2467,300,0.7,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.7 Density
+2467,300,0.7,H1: Density Lowered by 25%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.7 Density
 2468,300,0.7,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.7 Density
 2469,300,0.7,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.7 Density
 2470,300,0.7,H1: Density Lowered by 25%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.7 Density
-2471,300,0.7,H2: Density Lowered by 50%,8.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.7 Density
+2471,300,0.7,H2: Density Lowered by 50%,12.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.7 Density
 2472,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,300 Nodes & 0.7 Density
 2473,300,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.7 Density
 2474,300,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.7 Density
@@ -2485,7 +2485,7 @@
 2483,100,0.8,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.8 Density
 2484,100,0.8,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,100 Nodes & 0.8 Density
 2485,100,0.8,H1: Density Lowered by 25%,6.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.8 Density
-2486,100,0.8,H2: Density Lowered by 50%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.8 Density
+2486,100,0.8,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,100 Nodes & 0.8 Density
 2487,100,0.8,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
 2488,100,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
 2489,100,0.8,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
@@ -2496,10 +2496,10 @@
 2494,200,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.8 Density
 2495,200,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,200 Nodes & 0.8 Density
 2496,200,0.8,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.8 Density
-2497,200,0.8,H1: Density Lowered by 25%,14.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.8 Density
+2497,200,0.8,H1: Density Lowered by 25%,16.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.8 Density
 2498,200,0.8,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.8 Density
 2499,200,0.8,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,200 Nodes & 0.8 Density
-2500,200,0.8,H1: Density Lowered by 25%,0.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.8 Density
+2500,200,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.8 Density
 2501,200,0.8,H2: Density Lowered by 50%,10.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,200 Nodes & 0.8 Density
 2502,200,0.8,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,200 Nodes & 0.8 Density
 2503,200,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,200 Nodes & 0.8 Density
@@ -2511,11 +2511,11 @@
 2509,300,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.8 Density
 2510,300,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,laplacian_spectral,True,laplacian_spectral + ChengLu,300 Nodes & 0.8 Density
 2511,300,0.8,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.8 Density
-2512,300,0.8,H1: Density Lowered by 25%,6.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.8 Density
+2512,300,0.8,H1: Density Lowered by 25%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.8 Density
 2513,300,0.8,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.8 Density
 2514,300,0.8,H0: Identical Graphs,0.0,50,Curveball,laplacian_spectral,False,laplacian_spectral + Curveball,300 Nodes & 0.8 Density
 2515,300,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.8 Density
-2516,300,0.8,H2: Density Lowered by 50%,2.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.8 Density
+2516,300,0.8,H2: Density Lowered by 50%,4.0,50,Curveball,laplacian_spectral,True,laplacian_spectral + Curveball,300 Nodes & 0.8 Density
 2517,300,0.8,H0: Identical Graphs,0.0,50,Stubmatching,laplacian_spectral,False,laplacian_spectral + Stubmatching,300 Nodes & 0.8 Density
 2518,300,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.8 Density
 2519,300,0.8,H2: Density Lowered by 50%,100.0,50,Stubmatching,laplacian_spectral,True,laplacian_spectral + Stubmatching,300 Nodes & 0.8 Density
@@ -2530,7 +2530,7 @@
 2528,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.1 Density
 2529,100,0.1,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.1 Density
 2530,100,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.1 Density
-2531,100,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.1 Density
+2531,100,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.1 Density
 2532,100,0.1,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
 2533,100,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
 2534,100,0.1,H2: Density Lowered by 50%,2.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.1 Density
@@ -2541,11 +2541,11 @@
 2539,200,0.1,H1: Density Lowered by 25%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,200 Nodes & 0.1 Density
 2540,200,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,200 Nodes & 0.1 Density
 2541,200,0.1,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
-2542,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
+2542,200,0.1,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
 2543,200,0.1,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
 2544,200,0.1,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.1 Density
 2545,200,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.1 Density
-2546,200,0.1,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.1 Density
+2546,200,0.1,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.1 Density
 2547,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.1 Density
 2548,200,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.1 Density
 2549,200,0.1,H2: Density Lowered by 50%,10.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.1 Density
@@ -2562,8 +2562,8 @@
 2560,300,0.1,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.1 Density
 2561,300,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.1 Density
 2562,300,0.1,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.1 Density
-2563,300,0.1,H1: Density Lowered by 25%,4.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.1 Density
-2564,300,0.1,H2: Density Lowered by 50%,96.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.1 Density
+2563,300,0.1,H1: Density Lowered by 25%,6.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.1 Density
+2564,300,0.1,H2: Density Lowered by 50%,98.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.1 Density
 2565,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 2566,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 2567,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
@@ -2575,10 +2575,10 @@
 2573,100,0.2,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.2 Density
 2574,100,0.2,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.2 Density
 2575,100,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.2 Density
-2576,100,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.2 Density
+2576,100,0.2,H2: Density Lowered by 50%,8.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.2 Density
 2577,100,0.2,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.2 Density
 2578,100,0.2,H1: Density Lowered by 25%,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.2 Density
-2579,100,0.2,H2: Density Lowered by 50%,34.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.2 Density
+2579,100,0.2,H2: Density Lowered by 50%,44.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.2 Density
 2580,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 2581,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 2582,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
@@ -2587,12 +2587,12 @@
 2585,200,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,200 Nodes & 0.2 Density
 2586,200,0.2,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
 2587,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
-2588,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
+2588,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
 2589,200,0.2,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.2 Density
 2590,200,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.2 Density
 2591,200,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.2 Density
 2592,200,0.2,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.2 Density
-2593,200,0.2,H1: Density Lowered by 25%,88.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.2 Density
+2593,200,0.2,H1: Density Lowered by 25%,92.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.2 Density
 2594,200,0.2,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.2 Density
 2595,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 2596,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
@@ -2601,8 +2601,8 @@
 2599,300,0.2,H1: Density Lowered by 25%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,300 Nodes & 0.2 Density
 2600,300,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,300 Nodes & 0.2 Density
 2601,300,0.2,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
-2602,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
-2603,300,0.2,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
+2602,300,0.2,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
+2603,300,0.2,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
 2604,300,0.2,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.2 Density
 2605,300,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.2 Density
 2606,300,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.2 Density
@@ -2620,9 +2620,9 @@
 2618,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.3 Density
 2619,100,0.3,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.3 Density
 2620,100,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.3 Density
-2621,100,0.3,H2: Density Lowered by 50%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.3 Density
+2621,100,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.3 Density
 2622,100,0.3,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.3 Density
-2623,100,0.3,H1: Density Lowered by 25%,18.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.3 Density
+2623,100,0.3,H1: Density Lowered by 25%,40.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.3 Density
 2624,100,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.3 Density
 2625,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 2626,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
@@ -2632,10 +2632,10 @@
 2630,200,0.3,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,200 Nodes & 0.3 Density
 2631,200,0.3,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
 2632,200,0.3,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
-2633,200,0.3,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
+2633,200,0.3,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
 2634,200,0.3,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.3 Density
 2635,200,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.3 Density
-2636,200,0.3,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.3 Density
+2636,200,0.3,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.3 Density
 2637,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.3 Density
 2638,200,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.3 Density
 2639,200,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.3 Density
@@ -2649,8 +2649,8 @@
 2647,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.3 Density
 2648,300,0.3,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.3 Density
 2649,300,0.3,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.3 Density
-2650,300,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.3 Density
-2651,300,0.3,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.3 Density
+2650,300,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.3 Density
+2651,300,0.3,H2: Density Lowered by 50%,8.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.3 Density
 2652,300,0.3,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
 2653,300,0.3,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
 2654,300,0.3,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.3 Density
@@ -2677,7 +2677,7 @@
 2675,200,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,200 Nodes & 0.4 Density
 2676,200,0.4,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.4 Density
 2677,200,0.4,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.4 Density
-2678,200,0.4,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.4 Density
+2678,200,0.4,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.4 Density
 2679,200,0.4,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.4 Density
 2680,200,0.4,H1: Density Lowered by 25%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.4 Density
 2681,200,0.4,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.4 Density
@@ -2751,11 +2751,11 @@
 2749,100,0.6,H1: Density Lowered by 25%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.6 Density
 2750,100,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.6 Density
 2751,100,0.6,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.6 Density
-2752,100,0.6,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.6 Density
-2753,100,0.6,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.6 Density
+2752,100,0.6,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.6 Density
+2753,100,0.6,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.6 Density
 2754,100,0.6,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.6 Density
 2755,100,0.6,H1: Density Lowered by 25%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.6 Density
-2756,100,0.6,H2: Density Lowered by 50%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.6 Density
+2756,100,0.6,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.6 Density
 2757,100,0.6,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.6 Density
 2758,100,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.6 Density
 2759,100,0.6,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.6 Density
@@ -2784,8 +2784,8 @@
 2782,300,0.6,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.6 Density
 2783,300,0.6,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.6 Density
 2784,300,0.6,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.6 Density
-2785,300,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.6 Density
-2786,300,0.6,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.6 Density
+2785,300,0.6,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.6 Density
+2786,300,0.6,H2: Density Lowered by 50%,8.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.6 Density
 2787,300,0.6,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.6 Density
 2788,300,0.6,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.6 Density
 2789,300,0.6,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.6 Density
@@ -2796,11 +2796,11 @@
 2794,100,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.7 Density
 2795,100,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.7 Density
 2796,100,0.7,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.7 Density
-2797,100,0.7,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.7 Density
-2798,100,0.7,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.7 Density
+2797,100,0.7,H1: Density Lowered by 25%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.7 Density
+2798,100,0.7,H2: Density Lowered by 50%,8.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.7 Density
 2799,100,0.7,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.7 Density
 2800,100,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.7 Density
-2801,100,0.7,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.7 Density
+2801,100,0.7,H2: Density Lowered by 50%,8.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.7 Density
 2802,100,0.7,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
 2803,100,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
 2804,100,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.7 Density
@@ -2814,8 +2814,8 @@
 2812,200,0.7,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.7 Density
 2813,200,0.7,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.7 Density
 2814,200,0.7,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.7 Density
-2815,200,0.7,H1: Density Lowered by 25%,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.7 Density
-2816,200,0.7,H2: Density Lowered by 50%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.7 Density
+2815,200,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.7 Density
+2816,200,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,200 Nodes & 0.7 Density
 2817,200,0.7,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
 2818,200,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
 2819,200,0.7,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,200 Nodes & 0.7 Density
@@ -2827,9 +2827,9 @@
 2825,300,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,300 Nodes & 0.7 Density
 2826,300,0.7,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.7 Density
 2827,300,0.7,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.7 Density
-2828,300,0.7,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.7 Density
+2828,300,0.7,H2: Density Lowered by 50%,8.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.7 Density
 2829,300,0.7,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.7 Density
-2830,300,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.7 Density
+2830,300,0.7,H1: Density Lowered by 25%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.7 Density
 2831,300,0.7,H2: Density Lowered by 50%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.7 Density
 2832,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.7 Density
 2833,300,0.7,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.7 Density
@@ -2841,11 +2841,11 @@
 2839,100,0.8,H1: Density Lowered by 25%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.8 Density
 2840,100,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,100 Nodes & 0.8 Density
 2841,100,0.8,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.8 Density
-2842,100,0.8,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.8 Density
-2843,100,0.8,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.8 Density
+2842,100,0.8,H1: Density Lowered by 25%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.8 Density
+2843,100,0.8,H2: Density Lowered by 50%,8.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.8 Density
 2844,100,0.8,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.8 Density
 2845,100,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.8 Density
-2846,100,0.8,H2: Density Lowered by 50%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.8 Density
+2846,100,0.8,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,100 Nodes & 0.8 Density
 2847,100,0.8,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
 2848,100,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
 2849,100,0.8,H2: Density Lowered by 50%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,100 Nodes & 0.8 Density
@@ -2872,9 +2872,9 @@
 2870,300,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChengLu,300 Nodes & 0.8 Density
 2871,300,0.8,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.8 Density
 2872,300,0.8,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.8 Density
-2873,300,0.8,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.8 Density
+2873,300,0.8,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.8 Density
 2874,300,0.8,H0: Identical Graphs,0.0,50,Curveball,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.8 Density
-2875,300,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.8 Density
+2875,300,0.8,H1: Density Lowered by 25%,4.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.8 Density
 2876,300,0.8,H2: Density Lowered by 50%,6.0,50,Curveball,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Curveball,300 Nodes & 0.8 Density
 2877,300,0.8,H0: Identical Graphs,0.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.8 Density
 2878,300,0.8,H1: Density Lowered by 25%,100.0,50,Stubmatching,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Stubmatching,300 Nodes & 0.8 Density
@@ -4327,7 +4327,7 @@
 4325,100,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.1 Density
 4326,100,0.1,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.1 Density
 4327,100,0.1,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.1 Density
-4328,100,0.1,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.1 Density
+4328,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.1 Density
 4329,100,0.1,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.1 Density
 4330,100,0.1,H1: Density Lowered by 25%,4.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.1 Density
 4331,100,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.1 Density
@@ -4345,7 +4345,7 @@
 4343,200,0.1,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.1 Density
 4344,200,0.1,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,200 Nodes & 0.1 Density
 4345,200,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.1 Density
-4346,200,0.1,H2: Density Lowered by 50%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.1 Density
+4346,200,0.1,H2: Density Lowered by 50%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.1 Density
 4347,200,0.1,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,200 Nodes & 0.1 Density
 4348,200,0.1,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,200 Nodes & 0.1 Density
 4349,200,0.1,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,200 Nodes & 0.1 Density
@@ -4357,7 +4357,7 @@
 4355,300,0.1,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.1 Density
 4356,300,0.1,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.1 Density
 4357,300,0.1,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.1 Density
-4358,300,0.1,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.1 Density
+4358,300,0.1,H2: Density Lowered by 50%,10.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.1 Density
 4359,300,0.1,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.1 Density
 4360,300,0.1,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.1 Density
 4361,300,0.1,H2: Density Lowered by 50%,8.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.1 Density
@@ -4372,7 +4372,7 @@
 4370,100,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.2 Density
 4371,100,0.2,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.2 Density
 4372,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.2 Density
-4373,100,0.2,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.2 Density
+4373,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.2 Density
 4374,100,0.2,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.2 Density
 4375,100,0.2,H1: Density Lowered by 25%,4.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.2 Density
 4376,100,0.2,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.2 Density
@@ -4386,8 +4386,8 @@
 4384,200,0.2,H1: Density Lowered by 25%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,200 Nodes & 0.2 Density
 4385,200,0.2,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,200 Nodes & 0.2 Density
 4386,200,0.2,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,200 Nodes & 0.2 Density
-4387,200,0.2,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
-4388,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
+4387,200,0.2,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
+4388,200,0.2,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
 4389,200,0.2,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,200 Nodes & 0.2 Density
 4390,200,0.2,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.2 Density
 4391,200,0.2,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.2 Density
@@ -4405,7 +4405,7 @@
 4403,300,0.2,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.2 Density
 4404,300,0.2,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.2 Density
 4405,300,0.2,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.2 Density
-4406,300,0.2,H2: Density Lowered by 50%,4.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.2 Density
+4406,300,0.2,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.2 Density
 4407,300,0.2,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,300 Nodes & 0.2 Density
 4408,300,0.2,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.2 Density
 4409,300,0.2,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.2 Density
@@ -4434,7 +4434,7 @@
 4432,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.3 Density
 4433,200,0.3,H2: Density Lowered by 50%,10.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.3 Density
 4434,200,0.3,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,200 Nodes & 0.3 Density
-4435,200,0.3,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.3 Density
+4435,200,0.3,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.3 Density
 4436,200,0.3,H2: Density Lowered by 50%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.3 Density
 4437,200,0.3,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,200 Nodes & 0.3 Density
 4438,200,0.3,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,200 Nodes & 0.3 Density
@@ -4462,10 +4462,10 @@
 4460,100,0.4,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.4 Density
 4461,100,0.4,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.4 Density
 4462,100,0.4,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.4 Density
-4463,100,0.4,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.4 Density
+4463,100,0.4,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.4 Density
 4464,100,0.4,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.4 Density
 4465,100,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.4 Density
-4466,100,0.4,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.4 Density
+4466,100,0.4,H2: Density Lowered by 50%,8.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.4 Density
 4467,100,0.4,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,100 Nodes & 0.4 Density
 4468,100,0.4,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.4 Density
 4469,100,0.4,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.4 Density
@@ -4495,7 +4495,7 @@
 4493,300,0.4,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.4 Density
 4494,300,0.4,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.4 Density
 4495,300,0.4,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.4 Density
-4496,300,0.4,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.4 Density
+4496,300,0.4,H2: Density Lowered by 50%,10.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.4 Density
 4497,300,0.4,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,300 Nodes & 0.4 Density
 4498,300,0.4,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.4 Density
 4499,300,0.4,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.4 Density
@@ -4510,7 +4510,7 @@
 4508,100,0.5,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.5 Density
 4509,100,0.5,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.5 Density
 4510,100,0.5,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.5 Density
-4511,100,0.5,H2: Density Lowered by 50%,4.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.5 Density
+4511,100,0.5,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.5 Density
 4512,100,0.5,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,100 Nodes & 0.5 Density
 4513,100,0.5,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.5 Density
 4514,100,0.5,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.5 Density
@@ -4536,7 +4536,7 @@
 4534,300,0.5,H1: Density Lowered by 25%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.5 Density
 4535,300,0.5,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.5 Density
 4536,300,0.5,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.5 Density
-4537,300,0.5,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.5 Density
+4537,300,0.5,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.5 Density
 4538,300,0.5,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.5 Density
 4539,300,0.5,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.5 Density
 4540,300,0.5,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.5 Density
@@ -4552,10 +4552,10 @@
 4550,100,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.6 Density
 4551,100,0.6,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.6 Density
 4552,100,0.6,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.6 Density
-4553,100,0.6,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.6 Density
+4553,100,0.6,H2: Density Lowered by 50%,8.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.6 Density
 4554,100,0.6,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.6 Density
 4555,100,0.6,H1: Density Lowered by 25%,4.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.6 Density
-4556,100,0.6,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.6 Density
+4556,100,0.6,H2: Density Lowered by 50%,8.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.6 Density
 4557,100,0.6,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,100 Nodes & 0.6 Density
 4558,100,0.6,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.6 Density
 4559,100,0.6,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.6 Density
@@ -4566,7 +4566,7 @@
 4564,200,0.6,H1: Density Lowered by 25%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,200 Nodes & 0.6 Density
 4565,200,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,200 Nodes & 0.6 Density
 4566,200,0.6,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,200 Nodes & 0.6 Density
-4567,200,0.6,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.6 Density
+4567,200,0.6,H1: Density Lowered by 25%,6.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.6 Density
 4568,200,0.6,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.6 Density
 4569,200,0.6,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,200 Nodes & 0.6 Density
 4570,200,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,200 Nodes & 0.6 Density
@@ -4581,11 +4581,11 @@
 4579,300,0.6,H1: Density Lowered by 25%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.6 Density
 4580,300,0.6,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.6 Density
 4581,300,0.6,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.6 Density
-4582,300,0.6,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.6 Density
-4583,300,0.6,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.6 Density
+4582,300,0.6,H1: Density Lowered by 25%,8.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.6 Density
+4583,300,0.6,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.6 Density
 4584,300,0.6,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.6 Density
 4585,300,0.6,H1: Density Lowered by 25%,0.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.6 Density
-4586,300,0.6,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.6 Density
+4586,300,0.6,H2: Density Lowered by 50%,8.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.6 Density
 4587,300,0.6,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,300 Nodes & 0.6 Density
 4588,300,0.6,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.6 Density
 4589,300,0.6,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.6 Density
@@ -4596,7 +4596,7 @@
 4594,100,0.7,H1: Density Lowered by 25%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.7 Density
 4595,100,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,100 Nodes & 0.7 Density
 4596,100,0.7,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.7 Density
-4597,100,0.7,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.7 Density
+4597,100,0.7,H1: Density Lowered by 25%,6.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.7 Density
 4598,100,0.7,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.7 Density
 4599,100,0.7,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.7 Density
 4600,100,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.7 Density
@@ -4627,9 +4627,9 @@
 4625,300,0.7,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.7 Density
 4626,300,0.7,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.7 Density
 4627,300,0.7,H1: Density Lowered by 25%,6.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.7 Density
-4628,300,0.7,H2: Density Lowered by 50%,0.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.7 Density
+4628,300,0.7,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.7 Density
 4629,300,0.7,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.7 Density
-4630,300,0.7,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.7 Density
+4630,300,0.7,H1: Density Lowered by 25%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.7 Density
 4631,300,0.7,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.7 Density
 4632,300,0.7,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,300 Nodes & 0.7 Density
 4633,300,0.7,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.7 Density
@@ -4644,8 +4644,8 @@
 4642,100,0.8,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.8 Density
 4643,100,0.8,H2: Density Lowered by 50%,0.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.8 Density
 4644,100,0.8,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,100 Nodes & 0.8 Density
-4645,100,0.8,H1: Density Lowered by 25%,10.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.8 Density
-4646,100,0.8,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.8 Density
+4645,100,0.8,H1: Density Lowered by 25%,14.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.8 Density
+4646,100,0.8,H2: Density Lowered by 50%,8.0,50,Curveball,nlsd,True,nlsd + Curveball,100 Nodes & 0.8 Density
 4647,100,0.8,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,100 Nodes & 0.8 Density
 4648,100,0.8,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.8 Density
 4649,100,0.8,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,100 Nodes & 0.8 Density
@@ -4672,10 +4672,10 @@
 4670,300,0.8,H2: Density Lowered by 50%,0.0,50,ChengLu,nlsd,True,nlsd + ChengLu,300 Nodes & 0.8 Density
 4671,300,0.8,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.8 Density
 4672,300,0.8,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.8 Density
-4673,300,0.8,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.8 Density
+4673,300,0.8,H2: Density Lowered by 50%,8.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.8 Density
 4674,300,0.8,H0: Identical Graphs,0.0,50,Curveball,nlsd,False,nlsd + Curveball,300 Nodes & 0.8 Density
 4675,300,0.8,H1: Density Lowered by 25%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.8 Density
-4676,300,0.8,H2: Density Lowered by 50%,2.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.8 Density
+4676,300,0.8,H2: Density Lowered by 50%,6.0,50,Curveball,nlsd,True,nlsd + Curveball,300 Nodes & 0.8 Density
 4677,300,0.8,H0: Identical Graphs,0.0,50,Stubmatching,nlsd,False,nlsd + Stubmatching,300 Nodes & 0.8 Density
 4678,300,0.8,H1: Density Lowered by 25%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.8 Density
 4679,300,0.8,H2: Density Lowered by 50%,0.0,50,Stubmatching,nlsd,True,nlsd + Stubmatching,300 Nodes & 0.8 Density
