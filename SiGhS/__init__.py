@@ -393,45 +393,6 @@ class SiGhs():
         '''
         diff = self.metric_calculation.graph_difference(gr1, gr2) # calculate difference
         return diff
-    def is_shared(self, el1, el2, i, j):
-        if el1[i][j] == 1 and el2[i][j] == 1:
-            return i, j
-    def is_unique_first(self, el1, el2, i, j):
-        if el1[i][j] == 1 and el2[i][j] == 0:
-            return i, j
-    def is_unique_second(self, el1, el2, i, j):
-        if el2[i][j] == 1 and el1[i][j] == 0:
-            return i, j
-    def get_shared(self, el1, el2):
-        s1 = []
-        s2 = []
-        for j in range(0, el1.shape[1]):
-            endpoints = Parallel(n_jobs=-1)(delayed(self.is_shared)(el1, el2, i, j) for i in tqdm(range(0, el1.shape[0])))
-            for ed in endpoints:
-                if ed != None:
-                    s1.append(ed[0])
-                    s2.append(ed[1])
-        return s1, s2
-    def get_unique_first(self, el1, el2):
-        s1 = []
-        s2 = []
-        for j in range(0, el1.shape[1]):
-            endpoints = Parallel(n_jobs=-1)(delayed(self.is_unique_first)(el1, el2, i, j) for i in tqdm(range(0, el1.shape[0])))
-            for ed in endpoints:
-                if ed != None:
-                    s1.append(ed[0])
-                    s2.append(ed[1])
-        return s1, s2
-    def get_unique_second(self, el1, el2):
-        s1 = []
-        s2 = []
-        for j in range(0, el1.shape[1]):
-            endpoints = Parallel(n_jobs=-1)(delayed(self.is_unique_second)(el1, el2, i, j) for i in tqdm(range(0, el1.shape[0])))
-            for ed in endpoints:
-                if ed != None:
-                    s1.append(ed[0])
-                    s2.append(ed[1])
-        return s1, s2
     def qualitative_results(self):
         '''
             Graph the compared graphs, and return the edges that are shared between the graphs, and unique to the specific graphs.
@@ -439,38 +400,10 @@ class SiGhs():
         el1 = self.networkx2adjuw(self.graph1) # Convert the graph to an unweighted adjacency matrix for easy subtraction
         # Values only take value zero or one 
         el2 = self.networkx2adjuw(self.graph2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
-        # res = el2 - el1 # Subtract adjacency matrices
-        # u1_1 = []
-        # u1_2 = []
-        # u2_1 = []
-        # u2_2 = []
-        # s1 = []
-        # s2 = []
-        # shared = set()
-        # for i in range(0, el1.shape[0]):
-        #     for j in range(el1.shape[1]):
-        #         if res[i][j] == 0: # check if subtracted value is zero at position (i, j)
-        #             # if res[i][j] == 0, then el2[i][j] == el1[i][j]
-        #             # as these can only take a value of zero or one either both graphs lack this edge or both have it respectively
-        #             if el1[i][j] == 1: # if one matrix has one in position (i, j), graph 1 had edge (i, j) and thus both graphs have this edge
-        #                 s1.append(i)
-        #                 s2.append(j)
-        #                 shared.add((i, j))
-        #         elif res[i][j] == -1:
-        #             # this value occures if el2[i, j] - el1[i, j] = -1
-        #             # given the values obtained, this implies el2[i, j] = 0 and el1[i, j] = 1
-        #             # this implies ONLY graph 1 has this edge
-        #             u1_1.append(i)
-        #             u1_2.append(j)
-        #         else:
-        #             # the only other value res[i][j] can take is 1, implying el2[i, j] - el1[i, j] = 1
-        #             # this is the reverse of the case res[i][j] == -1, implying el2[i, j] = 1 and el1[i, j] = 0
-        #             # this implies ONLY graph 2 has this edge
-        #             u2_1.append(i)
-        #             u2_2.append(j)
-        s1, s2 = self.get_shared(el1, el2)
-        u1_1, u1_2 = self.get_unique_first(el1, el2)
-        u2_1, u2_2 = self.get_unique_second(el1, el2)
+        res = el2 - el1 # Subtract adjacency matrices
+        u2_1, u2_2 = np.nonzero(res == 1)
+        u1_1, u1_2 = np.nonzero(res == -1)
+        s1, s2 = np.nonzero(el1 == el2)
         shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
         uniq1_ei = np.array([u1_1, u1_2]) # edge index of edges in graph 1
         uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
