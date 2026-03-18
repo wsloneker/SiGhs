@@ -14,11 +14,17 @@ import warnings
 warnings.filterwarnings('ignore')
 warnings.simplefilter('ignore')
 
-
 class basic_spectral_difference():
     def __init__(self): 
         super(basic_spectral_difference, self).__init__()
+        '''
+            Get difference between spectrum of basic adjacency matrices.
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -35,6 +41,12 @@ class basic_spectral_difference():
             ws.append(w)
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
         for i in range(0, arr.shape[1]):
@@ -49,13 +61,17 @@ class basic_spectral_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph_difference(self, g1, g2):
+        '''
+            Calculate difference between graphs.
+        '''
         self.num_nodes = max(g1.number_of_nodes(), g2.number_of_nodes())
-        A1 = self.networkx2adj(g1)
-        A2 = self.networkx2adj(g2)
-        val1, vec = np.linalg.eig(A1)
-        val2, vec = np.linalg.eig(A2)
+        A1 = self.networkx2adj(g1) # get adjacency of 1st graph
+        A2 = self.networkx2adj(g2) # get adjacency of 2nd graph
+        val1, vec = np.linalg.eig(A1) # get 1st set of eigenvalues
+        val2, vec = np.linalg.eig(A2) # get 2nd set of eigenvalues
         eig1 = val1.real.tolist()
         eig2 = val2.real.tolist()
+        # Add zeros to smaller of two lists to complete difference calculation
         if len(eig1) < len(eig2):
             while len(eig1) < len(eig2):
                 eig1.append(0)
@@ -63,10 +79,12 @@ class basic_spectral_difference():
             if len(eig1) > len(eig2):
                 while len(eig1) > len(eig2):
                     eig2.append(0)
+        # order lists to compare i-th largest eigenvalues at each step
         eig1.sort()
         eig2.sort()
         sm = 0
         for i in range(0, len(eig1)):
+            # get squared difference between aligned eigenvalues
             sm += (eig1[i] - eig2[i]) ** 2
         diff = sqrt(sm)
         return diff
@@ -75,7 +93,14 @@ class laplacian_spectral_difference():
     def __init__(self): 
         super(laplacian_spectral_difference, self).__init__()
         # https://www.sciencedirect.com/science/article/pii/S0031320308000927?via%3Dihub --> use Laplacian
+        '''
+            Get difference between spectrum of laplacian based on adjacency matrices.
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -92,6 +117,12 @@ class laplacian_spectral_difference():
             ws.append(w)
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
         for i in range(0, arr.shape[1]):
@@ -106,17 +137,26 @@ class laplacian_spectral_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph2Laplacian(self, g):
-        a = self.networkx2adj(g)
-        L = scipy.sparse.csgraph.laplacian(a, normed=False, symmetrized=False)
+        '''
+            Convert the adjacency matrix of a graph to a Laplacian
+        '''
+        a = self.networkx2adj(g) # get the adjacency matrix from the graph
+        L = scipy.sparse.csgraph.laplacian(a, normed=False, symmetrized=False) # convert adjacency to Laplacian
         return L
     def graph_difference(self, g1, g2):
+        '''
+            Calculate the differences
+        '''
         self.num_nodes = max(g1.number_of_nodes(), g2.number_of_nodes())
+        # get graph laplacians
         L1 = self.graph2Laplacian(g1)
         L2 = self.graph2Laplacian(g2)
+        # get eigenvalues
         val1, vec = np.linalg.eig(L1)
         val2, vec = np.linalg.eig(L2)
         eig1 = val1.real.tolist()
         eig2 = val2.real.tolist()
+        # Add zeros to smaller of two lists to complete difference calculation
         if len(eig1) < len(eig2):
             while len(eig1) < len(eig2):
                 eig1.append(0)
@@ -124,9 +164,11 @@ class laplacian_spectral_difference():
             if len(eig1) > len(eig2):
                 while len(eig1) > len(eig2):
                     eig2.append(0)
+        # sort eigenvalues to compare i-th largest at each step
         eig1.sort()
         eig2.sort()
         sm = 0
+        # calculate squared difference of eigenvalues at the same position
         for i in range(0, len(eig1)):
             sm += (eig1[i] - eig2[i]) ** 2
         diff = sqrt(sm)
@@ -135,8 +177,15 @@ class laplacian_spectral_difference():
 class snlaplacian_spectral_difference():
     def __init__(self): 
         super(snlaplacian_spectral_difference, self).__init__()
+        '''
+            Get difference between spectrum of symmetric normalized laplacian based on adjacency matrices.
+        '''
         # https://www.sciencedirect.com/science/article/pii/S0031320308000927?via%3Dihub --> use Laplacian
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -153,6 +202,12 @@ class snlaplacian_spectral_difference():
             ws.append(w)
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
         for i in range(0, arr.shape[1]):
@@ -167,17 +222,26 @@ class snlaplacian_spectral_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph2Laplacian(self, g):
-        a = self.networkx2adj(g)
-        L = scipy.sparse.csgraph.laplacian(a, normed=True, symmetrized=True)
+        '''
+            Convert networkx graph to symmetric normalized Laplacian
+        '''
+        a = self.networkx2adj(g) # convert graph to adjacnecy
+        L = scipy.sparse.csgraph.laplacian(a, normed=True, symmetrized=True) # convert to appropriate Laplacian
         return L
     def graph_difference(self, g1, g2):
+        '''
+            Calculate the differences
+        '''
         self.num_nodes = max(g1.number_of_nodes(), g2.number_of_nodes())
+        # get Laplacians
         L1 = self.graph2Laplacian(g1)
         L2 = self.graph2Laplacian(g2)
+        # get eigenvalues of Laplacians
         val1, vec = np.linalg.eig(L1)
         val2, vec = np.linalg.eig(L2)
         eig1 = val1.real.tolist()
         eig2 = val2.real.tolist()
+        # add zeros to ensure eigenvalue lists are the same size
         if len(eig1) < len(eig2):
             while len(eig1) < len(eig2):
                 eig1.append(0)
@@ -185,9 +249,11 @@ class snlaplacian_spectral_difference():
             if len(eig1) > len(eig2):
                 while len(eig1) > len(eig2):
                     eig2.append(0)
+        # sort eigenvalues
         eig1.sort()
         eig2.sort()
         sm = 0
+        # compare squared differences of i-th largest eigenvalues at each step
         for i in range(0, len(eig1)):
             sm += (eig1[i] - eig2[i]) ** 2
         diff = sqrt(sm)
@@ -196,7 +262,13 @@ class snlaplacian_spectral_difference():
 class averagepath_difference():
     def __init__(self): 
         super(averagepath_difference, self).__init__()
+        '''
+            Calculate the difference between graph averagepaths.
+        '''
     def dir_avg_path(self, n, graph):
+        '''
+            get the directed averagepath of a graph
+        '''
         dist = [[float('inf')] * n for _ in range(n)]
         for i in range(n):
             for j in range(n):
@@ -219,6 +291,10 @@ class averagepath_difference():
             return 0.00 
         return round(total_path_length / (n * (n - 1)), 2)
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -236,6 +312,12 @@ class averagepath_difference():
             l2.append(p2)
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
@@ -244,23 +326,7 @@ class averagepath_difference():
             w = g[p1][p2]["weight"]
             adj[int(p1)][int(p2)] = w
         return adj
-    # def dir_avg_avg_path(self, G):
-    #     avg = 0
-    #     ne = G.number_of_edges()
-    #     A = list((G.subgraph(c) for c in nx.connected_components(G)))
-    #     for C in A:
-    #         curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
-    #         w = C.number_of_edges() / ne
-    #         avg += curr * w
-    #     return avg
     def dir_avg_avg_path(self, G):
-        #avg = 0
-        # ne = G.number_of_edges()
-        # A = list((G.subgraph(c) for c in nx.connected_components(G)))
-        # for C in A:
-            # curr = self.dir_avg_path(self.networkx2adj(C), C.number_of_nodes())
-            # w = C.number_of_edges() / ne
-            # avg += curr * w
         avg = self.dir_avg_path(G.number_of_nodes(), self.networkx2adj(G))
         return avg
     def avg_avg_path(self, G):
@@ -288,14 +354,26 @@ class averagepath_difference():
 class clustering_difference():
     def __init__(self): 
         super(clustering_difference, self).__init__()
+        '''
+            Get difference of average clustering of two graphs
+        '''
     def graph_difference(self, g1, g2):
+        '''
+            calculate graph differences
+        '''
         diff = abs(nx.average_clustering(g1) - nx.average_clustering(g2))
         return diff
         
 class diameter_difference():
     def __init__(self): 
         super(diameter_difference, self).__init__()
+        '''
+            get differences of diameters of graphs
+        '''
     def avg_diameter(self, G):
+        '''
+            get average diameters of connected clusters
+        '''
         avg = 0
         ne = G.number_of_edges()
         A = list((G.subgraph(c) for c in nx.connected_components(G)))
@@ -305,6 +383,9 @@ class diameter_difference():
             avg += curr * w
         return avg
     def dir_avg_diameter(self, G):
+        '''
+            get average diametes of connected clusters in directed graph
+        '''
         A = list((G.subgraph(c) for c in nx.connected_components(G)))
         avg = 0
         ne = G.number_of_edges()
@@ -315,6 +396,9 @@ class diameter_difference():
                 avg += curr * w
         return avg
     def graph_difference(self, g1, g2):
+        '''
+            calculate graph differences
+        '''
         # diff =  abs(nx.diameter(g1) - nx.diameter(g2))
         if not nx.is_directed(g1):
             a1 = self.avg_diameter(g1)
@@ -330,7 +414,14 @@ class diameter_difference():
 class manhattan_adjacency_difference():
     def __init__(self): 
         super(manhattan_adjacency_difference, self).__init__()
+        '''
+            Get manhattan adjacency differences
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -348,6 +439,12 @@ class manhattan_adjacency_difference():
             l2.append(p2)
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
@@ -358,14 +455,24 @@ class manhattan_adjacency_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph_difference(self, graph1, graph2):
-        d = self.networkx2adj(graph1) - self.networkx2adj(graph2)
-        diff = np.linalg.norm(d, 1)
+        '''
+            get differences between graphs
+        '''
+        d = self.networkx2adj(graph1) - self.networkx2adj(graph2) # get adjacency difference
+        diff = np.linalg.norm(d, 1) # normalize
         return diff
         
 class canberra_adjacency_difference():
     def __init__(self): 
         super(canberra_adjacency_difference, self).__init__()
+        '''
+            get canberra adjacency differences
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -383,6 +490,12 @@ class canberra_adjacency_difference():
             l2.append(p2)
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
@@ -393,15 +506,25 @@ class canberra_adjacency_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph_difference(self, graph1, graph2):
+        '''
+            get graph differences
+        '''
         array1 = self.networkx2adj(graph1).flatten()
         array2 = self.networkx2adj(graph2).flatten()
-        diff = scipy.spatial.distance.canberra(array1, array2)
+        diff = scipy.spatial.distance.canberra(array1, array2) # get canberra distance of arrays
         return diff
 
 class jaccard_adjacency_difference():
     def __init__(self): 
         super(jaccard_adjacency_difference, self).__init__()
+        '''
+            get jaccard adjacency differences
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -419,6 +542,12 @@ class jaccard_adjacency_difference():
             l2.append(p2)
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
@@ -429,15 +558,25 @@ class jaccard_adjacency_difference():
                 adj[int(p2)][int(p1)] = arr[2, i]
         return adj
     def graph_difference(self, graph1, graph2):
+        '''
+            calculate graph differences
+        '''
         array1 = self.networkx2adj(graph1).flatten()
         array2 = self.networkx2adj(graph2).flatten()
-        diff = scipy.spatial.distance.jaccard(array1, array2)
+        diff = scipy.spatial.distance.jaccard(array1, array2) # get jaccard difference of arrays
         return diff
     
 class euclidean_adjacency_difference():
     def __init__(self): 
         super(euclidean_adjacency_difference, self).__init__()
+        '''
+            This fxn calculates the euclidean adjacency graph difference
+        '''
     def networkx2ei(self, g):
+        '''
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
+            if they are in different rows but the same column.
+        '''
         ei = [e for e in g.edges]
         l1 = []
         l2 = []
@@ -455,6 +594,12 @@ class euclidean_adjacency_difference():
             l2.append(p2)
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
+        '''
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
+            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
+            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
+            network.
+        '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
         for i in range(0, arr.shape[1]):
@@ -465,8 +610,11 @@ class euclidean_adjacency_difference():
                 adj[int(p2)][int(p2)] = arr[2, i]
         return adj
     def graph_difference(self, graph1, graph2):
-        d = self.networkx2adj(graph1) - self.networkx2adj(graph2)
-        diff = np.linalg.norm(d)
+        '''
+            get graph differences
+        '''
+        d = self.networkx2adj(graph1) - self.networkx2adj(graph2) # calculate the difference of two adjacencies
+        diff = np.linalg.norm(d) # normalize the differences
         return diff
 
 class deltacon_difference():
@@ -532,7 +680,7 @@ class deltacon_difference():
         return S
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connecte
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
             if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
