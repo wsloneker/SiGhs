@@ -1,5 +1,4 @@
 from .Pipeline import Pipeline
-from .SiFt import SiFt
 from .stat_functions import draw_bootstrap_sample, network_portrait_divergence
 
 import bokeh.io
@@ -23,17 +22,44 @@ warnings.simplefilter('ignore')
 
 
 class SiGhs():
-    def __init__(self, g1, g2, p_calc='simple', import_node=False, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
+    def __init__(self, g1, g2, p_calc='simple', import_node=False, sim=10**3, 
+                    nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, 
+                    compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), 
+                    chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, 
+                    convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'
+                    ): 
         super(SiGhs, self).__init__()
+        '''
+            Initialize significance function. Requires only the two graphs (g1, g2). Other inputs may be adjusted.
+            P_calc = whether the "simple" calculation (# of times graph differences >= og difference) / number of experiments or transformed calculation
+            nn1 = denote number of nodes in graph 1 if known and non-networkx graph function used
+            nn2 = denote number of nodes in graph 2 if known and non-networkx graph function used
+            undirected1 = whether graph 1 is undirected -- DO NOT CHANGE, this method doesn't handle directed graphs
+            undirected2 = whether graph 2 is undirected -- DO NOT CHANGE, this method doesn't handle directed graphs
+            compart_model = randomization method (Stubmatching, LRA, ChungLu, Curveball, MaximumEntropy are all arguments)
+            metric_calculation = initialized metric calculation
+            chosen_metric = metric name for notating
+            weight1 = whether graph 1 is unweighted -- DO NOT CHANGE, this method doesn't handle weighted graphs
+            weight2 = whether graph 2 is unweighted -- DO NOT CHANGE, this method doesn't handle weighted graphs
+            aligned_nodes = whether each node number is equivalent in the two graphs (IE node 1 represents the same thing)
+            convert = a dictionary with keys of each number on the list of nodes converting them to node names
+            file_name = allows users to change folder or provide more information in saved file names
+            return_graphs = return graphs representing each graph and distribution of randomized differences
+            sig_level = level of significance used (I. E. 0.05)
+            ty = type of package used to visualize randomized difference graph (bokeh or seaborn)
+        '''
+        # Set up arguments
         self.ty = ty
         d1 = not undirected1
         d2 = not undirected2
         self.import_node = import_node
         self.p_calc = p_calc
+        # Process graphs if needed
         self.graph1 = self.process_graph(g1, nn=nn1, direc=d1)
         self.graph2 = self.process_graph(g2, nn=nn2, direc=d2)
         self.undirected1 = undirected1
         self.undirected2 = undirected2
+        # ensure undirected if undirected
         if self.undirected1:
             self.graph1 = self.graph1.to_undirected()
         if self.undirected2:
@@ -44,18 +70,21 @@ class SiGhs():
         self.sparse2 = False
         self.aligned_nodes = aligned_nodes
         self.compart_model = compart_model
+        # if graph 1 is unweighted ensure weights are automatically 1
         if not self.weight1:
             arr = self.networkx2ei(self.graph1)
             for i in range(0, arr.shape[1]):
                 p1 = arr[0, i]
                 p2 = arr[1, i]
                 self.graph1[p1][p2]["weight"] = 1.0
+        # if graph 2 is unweighted ensure weights are automatically 1
         if not self.weight2:
             arr = self.networkx2ei(self.graph2)
             for i in range(0, arr.shape[1]):
                 p1 = arr[0, i]
                 p2 = arr[1, i]
                 self.graph2[p1][p2]["weight"] = 1.0
+        # Make sure maximum number of nodes present to handle metric calculations
         nn1 = self.graph1.number_of_nodes()
         nn2 = self.graph2.number_of_nodes()
         self.num_nodes = max(nn1, nn2) # get max possible number of nodes given both graphs
@@ -65,26 +94,12 @@ class SiGhs():
         if nn2 < self.num_nodes:
             for node in range(nn2, self.num_nodes):
                 self.graph2.add_node(node)
-        self.names = [f'{i}' for i in range(0, self.num_nodes)]
-        self.pts = [i for i in range(0, self.num_nodes)]
-        unaligned = not self.aligned_nodes
         # Initialize metric calculation
         self.metric_calculation = metric_calculation
         self.chosen_metric = chosen_metric
         self.og_difference = self.metric_calculation.graph_difference(self.graph1, self.graph2)
         edges1 = g1.edges()
         edges2 = g2.edges()
-        u1, u2 = self.shared_edges(g1, g2)
-        self.edge_patterns = []
-        self.g1_set = set()
-        self.g2_set = set()
-        for u,v in edges1:
-            self.edge_patterns.append([u, v, 1, False, self.og_difference, (u, v) in u1, True, True, (u, v) not in u1])
-            self.g1_set.add((u, v))
-        for u,v in edges2:
-            self.edge_patterns.append([u, v, 2, False, self.og_difference, (u, v) in u2, True, (u, v) not in u2, True])
-            self.g2_set.add((u, v))
-        # denote them as randomly generated differences
         self.sim = sim
         self.convert = convert
         self.file_name = file_name
@@ -95,42 +110,10 @@ class SiGhs():
         self.ne2 = self.graph2.number_of_edges()
         self.return_graphs = return_graphs
         self.sig_level = sig_level
-    # def graph2feat(self, g, num_samples):
-    #     n_nodes = g.number_of_nodes()
-    #     mu = [1.0 for i in range(0, n_nodes)]
-    #     Sigma = self.networkx2adj(g)
-    #     for i in range(0, n_nodes):
-    #         Sigma[i][i] = 1
-    #     feat = np.random.multivariate_normal(mu, Sigma, size=num_samples)
-    #     return feat
-    # def feat_mean(self, feat1):
-    #     return np.mean(feat1, axis=0)
-    # def feat_means(self, feat1, feat2):
-    #     return self.feat_mean(feat1), self.feat_mean(feat2)
-    # def feat_corr(self, feat1):
-    #     s = set()
-    #     adj = np.zeros((feat1.shape[1], feat1.shape[1]))
-    #     for i in range(0, feat1.shape[1]):
-    #         for j in range(0, feat1.shape[1]):
-    #             if (i, j) not in s:
-    #                 res = abs(pearsonr(feat1[:, i], feat1[:, j])[0])
-    #                 adj[i][j] = res
-    #                 s.add((i, j))
-    #     return adj
-    # def feat_corrs(self, feat1, feat2):
-    #     return self.feat_corr(feat1), self.feat_corr(feat2)
-    # def adj_diff(self, adj1, adj2):
-    #     diff = adj1 - adj2
-    #     return diff
-    # def get_feature_differences(self, g1, g2):
-    #     feat1 = self.graph2feat(g1, self.num_samples)
-    #     feat2 = self.graph2feat(g2, self.num_samples)
-    #     mn1, mn2 = self.feat_means(feat1, feat2)
-    #     s1, s2 = self.feat_corrs(feat1, feat2)
-    #     mean_diff = self.adj_diff(mn1, mn2)
-    #     sig_diff = self.adj_diff(s1, s2)
-    #     return mean_diff, sig_diff
     def process_graph(self, graph1, nn='unknown', direc=False):
+        '''
+            Convert graph to networkx format if it isn't alredy based on a subset of file types.
+        '''
         if isinstance(graph1, str): # see if the graph is a file
             graph1 = self.eifile2networkx(graph1, num_nodes=nn, direc=direc) # convert to networkx file if relevent
         elif isinstance(graph1, np.ndarray) or torch.is_tensor(graph1) or isinstance(graph1, list):
@@ -243,6 +226,9 @@ class SiGhs():
             l2.append(p2)
         return np.array([l1, l2, w])
     def adj2networkx(self, adj):
+        '''
+            Convert networkx graph to adjacency matrix.
+        '''
         gr = nx.Graph()
         num_nodes = adj.shape[0]
         gr.add_nodes_from([i for i in range(0, num_nodes)])
@@ -291,6 +277,9 @@ class SiGhs():
             adj[p1][p2] = 1
         return adj
     def g2pipeline(self, g1):
+        '''
+            Get edge list for maximum entropy randomization pipeline.
+        '''
         list1 = self.networkx2ei(g1)
         elist1 = []
         for i in range(0, list1.shape[1]):
@@ -299,6 +288,9 @@ class SiGhs():
             elist1.append((p1, p2))
         return elist1, list1
     def pipeline2g(self, instance1, list1, g1):
+        '''
+            Get networkx graph based on maximum entropy randomization results.
+        '''
         l1 = []
         l2 = []
         l3 = []
@@ -311,16 +303,20 @@ class SiGhs():
         gr1 = self.ei2networkx(np.array([l1, l2, l3]), num_nodes=g1.number_of_nodes(), direc=g1.is_directed())
         return gr1
     def stubmatching(self, g):
+        '''
+            Randomize graph based on stubmatching method.
+        '''
         if not g.is_directed():
+            # randomize graph if undirected
             sequence = [d for v, d in g.degree()]
             G = nx.configuration_model(sequence)
             G = nx.Graph(G)
         else:
+            # directed graph randomization
             din = list(d for n, d in g.in_degree())
             dout = list(d for n, d in g.out_degree())
             G = nx.directed_configuration_model(din, dout)
             G = nx.DiGraph(G)
-        # G.remove_edges_from(nx.selfloop_edges(G))
         arr = self.networkx2ei(G)
         for i in range(0, arr.shape[1]):
             p1 = arr[0, i]
@@ -328,11 +324,13 @@ class SiGhs():
             G[p1][p2]["weight"] = 1.0
         return G
     def LRA(self, g, weighted):
+        '''
+            Randomize graph based on LRA method.
+        '''
         gr = networkit.nxadapter.nx2nk(g)
         if not g.is_directed():
             gr = networkit.graphtools.toUndirected(gr)
         sequence = [d for v, d in g.degree()]
-        # gen = networkit.generators.EdgeSwitchingMarkovChainGenerator(sequence, ignoreIfNotRealizable=True)
         gen = networkit.randomization.EdgeSwitching(gr)
         gen.run()
         gr = gen.getGraph()
@@ -344,6 +342,9 @@ class SiGhs():
             gr[p1][p2]["weight"] = 1.0
         return gr
     def ChengLu(self, g):
+        '''
+            Randomize graph based on ChengLu method.
+        '''
         z = [d for v, d in g.degree()]
         gr = nx.expected_degree_graph(z)
         arr = self.networkx2ei(gr)
@@ -353,6 +354,9 @@ class SiGhs():
             gr[p1][p2]["weight"] = 1.0
         return gr
     def curveball(self, g, weighted):
+        '''
+            Randomized graph based on curveball method.
+        '''
         gr = networkit.nxadapter.nx2nk(g)
         curve = networkit.randomization.GlobalCurveball(gr)
         curve.run()
@@ -360,6 +364,9 @@ class SiGhs():
         gr = networkit.nxadapter.nk2nx(gr)
         return gr
     def get_graphs(self, g1, g2):
+        '''
+            Get random graphs based on initial graphs and randomization method.
+        '''
         if self.compart_model == 'MaximumEntropy':
             elist1, list1 = self.g2pipeline(g1)
             elist2, list2 = self.g2pipeline(g2)
@@ -371,7 +378,7 @@ class SiGhs():
         elif self.compart_model == 'LRA':
             gr1 = self.LRA(g1, weighted=self.weight1)
             gr2 = self.LRA(g2, weighted=self.weight2)
-        elif self.compart_model == 'ChengLu':
+        elif self.compart_model == 'ChengLu' or self.compart_model == 'ChungLu':
             gr1 = self.ChengLu(g1)
             gr2 = self.ChengLu(g2)
         elif self.compart_model == 'Stubmatching':
@@ -391,22 +398,6 @@ class SiGhs():
         '''
         diff = self.metric_calculation.graph_difference(gr1, gr2) # calculate difference
         return diff
-    def shared_edges(self, g1, g2):
-        el1 = self.networkx2adjuw(g1) # Convert the graph to an unweighted adjacency matrix for easy subtraction
-        # Values only take value zero or one 
-        el2 = self.networkx2adjuw(g2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
-        res = el2 - el1 # Subtract adjacency matrices
-        u1 = set()
-        u2 = set()
-        shared = set()
-        for i in range(0, el1.shape[0]):
-            for j in range(el1.shape[1]):
-                if res[i][j] == 1:
-                    u2.add((i, j))
-                else:
-                    if res[i][j] == -1:
-                        u1.add((i, j))
-        return u1, u2
     def qualitative_results(self):
         '''
             Graph the compared graphs, and return the edges that are shared between the graphs, and unique to the specific graphs.
@@ -544,129 +535,24 @@ class SiGhs():
             Flatten an array
         '''
         return [x for xs in xss for x in xs]
-    def handle_important_nodes(self, g1, g2):
-        sift = SiFt(g1, g2, og_diff=self.og_difference, metric_calculation=self.metric_calculation)
-        dic = sift.effect_mask_on_diff(g1, g2)
-        return dic
-    def permute_node_diff(self, l1, l2, og_effect):
-        dic = dict()
-        for i in range(0, len(l1)):
-            d = self.handle_important_nodes(l1[i], l2[i])
-            for key in list(d.keys()):
-                if key not in list(d.keys):
-                    dic[key] = []
-                dic[key].append(d[key])
-        imp_nodes = dict()
-        for key in list(dic.keys()):
-            curr_lst = dic[key]
-            stat = sum(i >= og_effect[key] for i in curr_lst)
-            if self.p_calc == 'simple':
-                p_val = stat / len(self.met) # divide number of times perturbed differences are >= the original difference by number of perturbed differences
-            else:
-                p_val = (stat + 1) / (len(self.met) + 1)
-            imp_nodes[key] = p_val
-        return imp_nodes
     def significance_results(self):
         '''
             Calcuate whether the difference between graphs is significant.
         '''
         l1 = []
         l2 = []
+        # Parallalize randomization of graphs
         res = Parallel(n_jobs=-1)(delayed(self.get_graphs)(self.graph1, self.graph2) for sim in tqdm(range(self.sim)))
         for el in res:
             g1 = el[0]
             g2 = el[1]
             l1.append(g1)
             l2.append(g2)
+        # Parallalize calculation of randomized graphs at each set
         self.met = Parallel(n_jobs=-1)(delayed(self.graph_diff)(l1[sim], l2[sim]) for sim in tqdm(range(self.sim)))
-        if self.import_node:
-            self.og_effect = self.handle_important_nodes(self.graph1, self.graph2)
-            imp_nodes = self.permute_node_diff(l1, l2, self.og_effect)
-            node_effect = []
-            for key in list(imp_nodes.keys()):
-                node_p = imp_nodes[key]
-                imp = node_p <= self.sig_level
-                if self.convert != dict():
-                    node_effect.append([key, self.convert[key], self.og_effect[key], node_p, imp])
-                else:
-                    node_effect.append([key, self.og_effect[key], node_p, imp])
-            if self.convert != dict():
-                cols = ['Node', 'Node Name', 'Effect On Graph', 'P-Value', 'Important?']
-            else:
-                cols = ['Node', 'Effect On Graph', 'P-Value', 'Important?']
-            df_node = pd.DataFrame(node_effect, columns=cols)
-            df_node.to_csv(f'{self.file_name}NodeImportance.csv', index=False)
         results = [] # create dataframe
         for i in range(0, len(self.met)):
             results.append([self.met[i], 'Perturbed Difference']) # add differences to dataframe as record
-            
-            g1 = l1[i]
-            g2 = l2[i]
-            edges1 = g1.edges()
-            edges2 = g2.edges()
-            u1, u2 = self.shared_edges(g1, g2)
-            for u,v in edges1:
-                self.edge_patterns.append([u, v, 1, True, self.met[i], (u, v) in u1, (u, v) in self.g1_set or (u, v) in self.g2_set, (u, v) in self.g1_set, (u, v) in self.g2_set])
-            for u,v in edges2:
-                self.edge_patterns.append([u, v, 2, True, self.met[i], (u, v) in u2, (u, v) in self.g2_set or (u, v) in self.g1_set, (u, v) in self.g1_set, (u, v) in self.g2_set])
-            # denote them as randomly generated differences
-        df_ep = pd.DataFrame(self.edge_patterns, columns=['P1', 'P2', 'Graph Number', 'Randomized?', 'Graph Differences', 'Unique?', 'In An Original Graph?', 'In OG Graph 1?', 'In OG Graph 2?'])
-        df_ep.to_csv(f'{self.file_name}EdgeImportance.csv', index=False)
-        subset = df_ep[df_ep['In An Original Graph?'] == True]
-        s1 = subset[subset['In OG Graph 1?'] == True]
-        s2 = subset[subset['In OG Graph 2?'] == True]
-        u1 = set()
-        u2 = set()
-        u = set()
-        weights = []
-        weights1 = []
-        weights2 = []
-        p1s = list(subset['P1'])
-        p2s = list(subset['P2'])
-        for i in range(0, len(p1s)):
-            if (p1s[i], p2s[i]) not in u:
-                curr = subset[subset['P1'] == p1s[i]]
-                curr = curr[curr['P2'] == p2s[i]]
-                w1 = 0
-                for el in list(curr['Unique?']):
-                    if el:
-                        w1 += 1
-                w1 /= len(list(curr['Unique?']))
-                w2 = np.mean(list(curr['Graph Differences']))
-                weights.append([p1s[i], p2s[i], w1, w2])
-                u.add((p1s[i], p2s[i]))
-        p1s = list(s1['P1'])
-        p2s = list(s1['P2'])
-        for i in range(0, len(p1s)):
-            if (p1s[i], p2s[i]) not in u1:
-                curr = s1[s1['P1'] == p1s[i]]
-                curr = curr[curr['P2'] == p2s[i]]
-                w1 = 0
-                for el in list(curr['Unique?']):
-                    if el:
-                        w1 += 1
-                w1 /= len(list(curr['Unique?']))
-                w2 = np.mean(list(curr['Graph Differences']))
-                weights1.append([p1s[i], p2s[i], w1, w2])
-                u1.add((p1s[i], p2s[i]))
-        p1s = list(s2['P1'])
-        p2s = list(s2['P2'])
-        for i in range(0, len(p1s)):
-            if (p1s[i], p2s[i]) not in u2:
-                curr = s2[s2['P1'] == p1s[i]]
-                curr = curr[curr['P2'] == p2s[i]]
-                w1 = 0
-                for el in list(curr['Unique?']):
-                    if el:
-                        w1 += 1
-                w1 /= len(list(curr['Unique?']))
-                w2 = np.mean(list(curr['Graph Differences']))
-                weights2.append([p1s[i], p2s[i], w1, w2])
-                u2.add((p1s[i], p2s[i]))
-        cols = ['P1', 'P2', 'Average Uniqueness', 'Average Graph Difference']
-        pd.DataFrame(weights, columns=cols).to_csv(f'{self.file_name}AllTrueEdgesWeight.csv', index=False)
-        pd.DataFrame(weights1, columns=cols).to_csv(f'{self.file_name}AllG1TrueEdgesWeight.csv', index=False)
-        pd.DataFrame(weights2, columns=cols).to_csv(f'{self.file_name}AllG2TrueEdgesWeight.csv', index=False)
         results.append([self.og_difference, 'OG Difference']) # add original difference to dataframe
         if self.bootstrap: # if bootstrapping is true
             for sim in range(0, self.sim): # for the number of simulations, bootstrap a random difference from the perturbed difference
@@ -680,7 +566,7 @@ class SiGhs():
         if self.p_calc == 'simple':
             p_val = stat / len(self.met) # divide number of times perturbed differences are >= the original difference by number of perturbed differences
         else:
-            p_val = (stat + 1) / (len(self.met) + 1)
+            p_val = (stat + 1) / (len(self.met) + 1
         # this will be the p value
         # return p_val, df, meaningful_nodes
         return p_val, df
@@ -688,7 +574,6 @@ class SiGhs():
         '''
             Generate significance and qualitative results as relevent
         '''
-        # p_val, df, meaningful_nodes = self.significance_results() # get the p value and dataframe of all differences (generated and original)
         p_val, df = self.significance_results() # get the p value and dataframe of all differences (generated and original)
         curr = df[df['Calculation Source'] == 'Perturbed Difference'] # get rid of original difference in current dataframe for graph analysis
         lst = list(curr['Difference']) # get differences
@@ -697,26 +582,8 @@ class SiGhs():
         v = lst[-idx] # get the difference that indicates significance in the generated differences at the denoted significance level
         pal = ['#fc592b']
         if self.return_graphs:
+            # Return significance graphs is return_graphs=True
             if self.ty == 'bokeh':
-                # # Return significance graphs is return_graphs=True
-                # s1 = iqplot.striphistogram(data=curr, q="Difference", title="Perturbed Differences Histogram", conf_int=True, palette=pal)
-                # # histogram of perturbed differences
-                # # a 95% confidence interval is included to help visualize the randomness of generating these datasets
-                # s1.vspan(
-                #     x=[self.og_difference],
-                #     line_width=[2.5], line_color='#fcb000', legend_label='Original', line_dash="solid"
-                # )
-                # # create a solid orange line denoting the original graph between the two graphs so users can better visualize significance
-                # s1.vspan(
-                #     x=[v],
-                #     line_width=[2.5], line_color="#eaf900", legend_label=f'P-val', line_dash="dashed"
-                # )
-                # # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
-                # # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
-                # s1.add_layout(s1.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
-                # # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
-                # # these colors and styles were chosen so as to be colorblind/black-and-white printing friendly
-                # s2.add_layout(s2.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
                 s3 = iqplot.ecdf(data=curr, q="Difference", title="Perturbed Differences eCDF", conf_int=True, palette=pal)
                 # empirical cumulative distribution function of perturbed difference --> eCDF(x) = fraction of points <= x
                 # another way of demonstrating the distribution
@@ -732,18 +599,11 @@ class SiGhs():
                 )
                 # create a dashed yellow line denoting the minimum difference to be significant so users can better visualize significance
                 s3.add_layout(s3.legend[0], 'right') # ensure the legend is outside the graph so it doesn't obfuscate the graph
-                # fig = bokeh.layouts.column(s1, s2, s3)
-                # fig = bokeh.layouts.column(s1, s3)
-                # s = 'temporary.svg'
                 p = f"{self.file_name}SignificanceTestResults.png"
-                # export_svg(fig, filename=s)
-                # subprocess.run(["convert", s, p])
-                # surface.write_to_png(p)
-                #fig = bokeh.layouts.gridplot([s1, s2, s3], ncols=1) # get figure containing all graphs
-                # bokeh.io.show(fig) # create and return figure
-                # bokeh.io.export_png(fig, filename=p) # save figure as a png for later use
                 bokeh.io.export_png(s3, filename=p)
             else:
+                # plot eCDF of differences with the seaborn package
+                # with a yellow line indicating the minum difference to be significant and orange line indicating the original difference
                 fig, ax = plt.subplots()
                 sns.ecdfplot(data=curr, x='Difference', ax=ax, label='Perturbed Differences')
                 plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
@@ -752,14 +612,6 @@ class SiGhs():
                 fig1 = fig.get_figure()
                 fig1.savefig(f'{self.file_name}eCDF.png') 
                 plt.clf()
-                # fig, ax = plt.subplots()
-                # sns.histplot(data=curr, x='Difference', label='Perturbed Differences', ax=ax)
-                # plt.axvline(self.og_difference, ls='--', color='#fcb000', label='Original Difference') 
-                # plt.axvline(v, ls=':', color="#eaf900", label='Significance Level')
-                # fig.legend()
-                # fig2 = fig.get_figure()
-                # fig2.savefig(f'{self.file_name}Histogram.png')  
-                # plt.clf()
         # return the metric chosen so user knows which was used (espicially in the case wherein no node correspondance was chosen)
         # return the original difference between graphs as this may be informative, and the p value
         print(f'Difference Metric: {self.chosen_metric}, Difference: {self.og_difference:.4f}, P-Value: {p_val:.4f}')
