@@ -155,14 +155,14 @@ def get_data(num1, num2):
     '''
     subset1 = np.load(f'Experimental Reproducibility/{num1}.npy', allow_pickle=True) # load 1st edge index
     subset2 = np.load(f'Experimental Reproducibility/{num2}.npy', allow_pickle=True) # load 2nd edge index
-    nn = 871 # number of genes used = number of nodes
+    nn = 1091 # number of genes used = number of nodes
     g1 = get_graph(subset1, nn) # convert edge index 1 to networkx graph
     g2 = get_graph(subset2, nn) # convert edge index 2 to networkx graph
     return g1, g2
 compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching'] # focused compartmental models
 labels = ['human', 'rat', 'mouse', 'fly', 'killifish']
 num_sims = 1000
-folder1 = 'scratch/real_world/' # SiGhs file output folder
+folder1 = 'scratch/test/' # SiGhs file output folder
 weighted = False
 return_graphs = False
 ty = 'bokeh'
