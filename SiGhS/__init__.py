@@ -336,9 +336,9 @@ class SiGhs():
             p2 = arr[1, i]
             gr[p1][p2]["weight"] = 1.0
         return gr
-    def ChengLu(self, g):
+    def ChungLu(self, g):
         '''
-            Randomize graph based on ChengLu method.
+            Randomize graph based on ChungLu method.
         '''
         z = [d for v, d in g.degree()]
         gr = nx.expected_degree_graph(z)
@@ -374,8 +374,8 @@ class SiGhs():
             gr1 = self.LRA(g1, weighted=self.weight1)
             gr2 = self.LRA(g2, weighted=self.weight2)
         elif self.compart_model == 'ChengLu' or self.compart_model == 'ChungLu':
-            gr1 = self.ChengLu(g1)
-            gr2 = self.ChengLu(g2)
+            gr1 = self.ChungLu(g1)
+            gr2 = self.ChungLu(g2)
         elif self.compart_model == 'Stubmatching':
             gr1 = self.stubmatching(g1)
             gr2 = self.stubmatching(g2)
