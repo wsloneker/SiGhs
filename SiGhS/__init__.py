@@ -22,12 +22,7 @@ warnings.simplefilter('ignore')
 
 
 class SiGhs():
-    def __init__(self, g1, g2, p_calc='simple', import_node=False, sim=10**3, 
-                    nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, 
-                    compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), 
-                    chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, 
-                    convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'
-                    ): 
+    def __init__(self, g1, g2, p_calc='simple', import_node=False, sim=10**3, nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, sig_level=0.05, ty='bokeh'): 
         super(SiGhs, self).__init__()
         '''
             Initialize significance function. Requires only the two graphs (g1, g2). Other inputs may be adjusted.
@@ -566,9 +561,7 @@ class SiGhs():
         if self.p_calc == 'simple':
             p_val = stat / len(self.met) # divide number of times perturbed differences are >= the original difference by number of perturbed differences
         else:
-            p_val = (stat + 1) / (len(self.met) + 1
-        # this will be the p value
-        # return p_val, df, meaningful_nodes
+            p_val = (stat + 1) / (len(self.met) + 1)
         return p_val, df
     def results(self):
         '''
