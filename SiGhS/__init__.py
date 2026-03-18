@@ -399,7 +399,7 @@ class SiGhs():
     def is_unique_first(self, el1, el2, i, j):
         if el1[i][j] == 1 and el2[i][j] == 0:
             return i, j
-    def is_unique_second(self, el1, el2 i, j):
+    def is_unique_second(self, el1, el2, i, j):
         if el2[i][j] == 1 and el1[i][j] == 0:
             return i, j
     def get_shared(self, el1, el2):
