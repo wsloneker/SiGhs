@@ -26,7 +26,7 @@ class SiGhs():
                     compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), 
                     chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, 
                     aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, 
-                    sig_level=0.05, ty='bokeh'): 
+                    sig_level=0.05, ty='bokeh', qualitative=False): 
         super(SiGhs, self).__init__()
         '''
             Initialize significance function. Requires only the two graphs (g1, g2). Other inputs may be adjusted.
@@ -46,6 +46,7 @@ class SiGhs():
             return_graphs = return graphs representing each graph and distribution of randomized differences
             sig_level = level of significance used (I. E. 0.05)
             ty = type of package used to visualize randomized difference graph (bokeh or seaborn)
+            qualitative = whether unique edges are returned
         '''
         # Set up arguments
         self.ty = ty
@@ -58,6 +59,7 @@ class SiGhs():
         self.graph2 = self.process_graph(g2, nn=nn2, direc=d2)
         self.undirected1 = undirected1
         self.undirected2 = undirected2
+        self.qualitative = qualitative
         # ensure undirected if undirected
         if self.undirected1:
             self.graph1 = self.graph1.to_undirected()
@@ -539,8 +541,8 @@ class SiGhs():
         df = pd.DataFrame(results, columns=['Difference', 'Calculation Source']) # create dataframe
         if self.return_graphs:
             df.to_csv(f'{self.file_name}DifferencesBetweenGraphs.csv', index=False) # save dataframe
-        stat = sum(i >= self.og_difference for i in self.met) # number of times perturbed differences are >= the original difference
-        # stat = calc_stat(self.og_difference, self.met) # number of times perturbed differences >= original difference
+        # stat = sum(i >= self.og_difference for i in self.met) # number of times perturbed differences are >= the original difference
+        stat = calc_stat(self.og_difference, self.met) # number of times perturbed differences >= original difference
         if self.p_calc == 'simple':
             p_val = stat / len(self.met) # divide number of times perturbed differences are >= the original difference by number of perturbed differences
         else:
@@ -602,37 +604,38 @@ class SiGhs():
         # res = [p_val, self.og_difference, meaningful_nodes] # the baseline returned result will be the p value and original difference
         res = [p_val, self.og_difference] # the baseline returned result will be the p value and original difference
         # qualitative results will only be returned in specific circumstances
-        if self.aligned_nodes:
-            uniq1_ei, uniq2_ei = self.qualitative_results() # get shared edge index, and unique edge indices for both graphs
-            # if return_graphs=True, graphs will be returned. Green edges will indicate these edges are shared, purple that they are unique
-            # incorporate these results into known results
-            # res.append(shared_ei)
-            res.append(uniq1_ei)
-            res.append(uniq2_ei)
-            if self.convert != dict():
-                # if these graphs can be converted to qualitative values, do so and add these results to results to be returned
-                # l1 = []
-                # l2 = []
-                # for i in range(0, shared_ei.shape[1]):
-                #     l1.append(convert[shared_ei[0, i]])
-                #     l2.append(convert[shared_ei[1, i]])
-                # sei = [l1, l2]
-                l1 = []
-                l2 = []
-                for i in range(0, uniq1_ei.shape[1]):
-                    l1.append(convert[uniq1_ei[0, i]])
-                    l2.append(convert[uniq1_ei[1, i]])
-                u1ei = [l1, l2]
-                l1 = []
-                l2 = []
-                for i in range(0, uniq2_ei.shape[1]):
-                    l1.append(convert[uniq2_ei[0, i]])
-                    l2.append(convert[uniq2_ei[1, i]])
-                u2ei = [l1, l2]
-                res.append(sei)
-                res.append(u1ei)
-                res.append(u2ei)
-        else:
-            self.unaligned_graph() # if return_graphs=True, the graphs will be returned
-            # as node correspondance is unknown, graphs will not indicate whether edges are shared
+        if self.qualitative:
+            if self.aligned_nodes:
+                uniq1_ei, uniq2_ei = self.qualitative_results() # get shared edge index, and unique edge indices for both graphs
+                # if return_graphs=True, graphs will be returned. Green edges will indicate these edges are shared, purple that they are unique
+                # incorporate these results into known results
+                # res.append(shared_ei)
+                res.append(uniq1_ei)
+                res.append(uniq2_ei)
+                if self.convert != dict():
+                    # if these graphs can be converted to qualitative values, do so and add these results to results to be returned
+                    # l1 = []
+                    # l2 = []
+                    # for i in range(0, shared_ei.shape[1]):
+                    #     l1.append(convert[shared_ei[0, i]])
+                    #     l2.append(convert[shared_ei[1, i]])
+                    # sei = [l1, l2]
+                    l1 = []
+                    l2 = []
+                    for i in range(0, uniq1_ei.shape[1]):
+                        l1.append(convert[uniq1_ei[0, i]])
+                        l2.append(convert[uniq1_ei[1, i]])
+                    u1ei = [l1, l2]
+                    l1 = []
+                    l2 = []
+                    for i in range(0, uniq2_ei.shape[1]):
+                        l1.append(convert[uniq2_ei[0, i]])
+                        l2.append(convert[uniq2_ei[1, i]])
+                    u2ei = [l1, l2]
+                    res.append(sei)
+                    res.append(u1ei)
+                    res.append(u2ei)
+            else:
+                self.unaligned_graph() # if return_graphs=True, the graphs will be returned
+                # as node correspondance is unknown, graphs will not indicate whether edges are shared
         return res
