@@ -82,17 +82,29 @@ def visualizaton(graph1, graph2, name, exp1, exp2):
     # Values only take value zero or one 
     el2 = networkx2adjuw(graph2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
     res = el2 - el1 # Subtract adjacency matrices
-    res = el2 - el1 # Subtract adjacency matrices
-    u2_1, u2_2 = np.where(res == 1)
-    u1_1, u1_2 = np.where(res == -1)
-    # u2_1, u2_2 = np.where((el1 == 0) & (el2 == 1))
-    # u1_1, u1_2 = np.where((el1 == 1) & (el2 == 0))
-    # s1, s2 = np.where((el1 == 1) & (el2 == 1))
-    # shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
+    u1_1 = []
+    u1_2 = []
+    u2_1 = []
+    u2_2 = []
+    s1 = []
+    s2 = []
+    shared = set()
+    for i in range(0, el1.shape[0]):
+        for j in range(el1.shape[1]):
+            if res[i][j] == 0:
+                if el1[i][j] == 1:
+                    s1.append(i)
+                    s2.append(j)
+                    shared.add((i, j))
+            elif res[i][j] == -1:
+                u1_1.append(i)
+                u1_2.append(j)
+            else:
+                u2_1.append(i)
+                u2_2.append(j)
+    shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
     uniq1_ei = np.array([u1_1, u1_2]) # edge index of edges in graph 1
-    uniq1_set = lsts_2_set(u1_1, u1_2)
     uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
-    uniq2_set = lsts_2_set(u2_1, u2_2)
     el1 = networkx2ei(graph1) # convert graph1 to edge index for each of analysis
     el2 = networkx2ei(graph2) # convert graph1 to edge index for each of analysis
     g1 = nx.Graph() # create graphs --> we convert back to a networkx with specific features
@@ -103,7 +115,7 @@ def visualizaton(graph1, graph2, name, exp1, exp2):
     if len(b1) > 0: # add edges to graph if existing
         for i in range(0, len(b1)):
             w = 1
-            if (b1[i], b2[i]) not in uniq1_set: # denote shared edges with color green; unique edges are denoted with color purple
+            if (b1[i], b2[i]) in shared: # denote shared edges with color green; unique edges are denoted with color purple
                 col = '#008000' # green
             else:
                 col = '#4c0199' # purple
@@ -127,7 +139,7 @@ def visualizaton(graph1, graph2, name, exp1, exp2):
     if len(b1) > 0:
         for i in range(0, len(b1)):
             w = 1
-            if (b1[i], b2[i]) in uniq2_set:
+            if (b1[i], b2[i]) in shared:
                 col = '#008000' # green --> shared edge
             else:
                 col = '#4c0199' # purple --> unique edge
