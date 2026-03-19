@@ -192,24 +192,24 @@ for compart_model in compart_models: # test across compartmental models
     p_val = res[0] # p-val
     diff = res[1] # difference
     # ns = res[2].shape[1] # number of shared edges
-    nu1 = res[2].shape[1] # number of edges unique to graph 1
-    nu2 = res[3].shape[1] # number of edges unique to graph 2
+    # nu1 = res[2].shape[1] # number of edges unique to graph 1
+    # nu2 = res[3].shape[1] # number of edges unique to graph 2
     # General graph information to check
     nn1 = g1.number_of_nodes()
     ne1 = g1.number_of_edges()
     nn2 = g2.number_of_nodes()
     ne2 = g2.number_of_edges()
-    ns = ne1 - nu1 # number shared edges = total for graph 1 - total unique to graph 1
+    # ns = ne1 - nu1 # number shared edges = total for graph 1 - total unique to graph 1
     den1 = nx.density(g1)
     den2 = nx.density(g2)
-    df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data1, data2, ns, nu1, nu2])
+    df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data1, data2])
     if data1 != data2:
         # ensure rows for (species1, species2) and (species2, species1) if species1 != species2 for heatmap
-        df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data2, data1, ns, nu1, nu2])
+        df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data2, data1])
 print(df1)
 cols = ['P-Value', 'Difference', 'Num Nodes 1', 'Num Nodes 2', 'Num Edges 1', 'Num Edges 2', 
         'Runtime (seconds)', 'Density 1', 'Density 2', 'Compartment Model', 'Metric', 'Species 1', 
-        'Species 2', '# Shared', '# Unique Graph 1', '# Unique Graph 2'
+        'Species 2'
         ]
 df1 = pd.DataFrame(df1, columns=cols)
 df1['Runtime (minutes)'] = df1['Runtime (seconds)'] / 60
