@@ -426,7 +426,8 @@ class SiGhs():
         uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
         uniq2_set = lsts_2_set(u2_1, u2_2)
         # the number of shared/unique edges can be determined by the number of edges
-        print(f'# of Shared Edges: {len(s1)}, # Unique to Graph 1: {len(u1_1)}, # Unique to Graph 2: {len(u2_1)}')
+        ns = self.graph1.number_of_edges() - len(u1_1)
+        print(f'# of Shared Edges: {ns}, # Unique to Graph 1: {len(u1_1)}, # Unique to Graph 2: {len(u2_1)}')
         if self.return_graphs: # create images of graphs 1 and 2 if return_graphs=True
             g1 = nx.Graph() # create graphs --> we convert back to a networkx with specific features
             b1 = el1[0, :].tolist()
