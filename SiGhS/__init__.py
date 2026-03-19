@@ -8,6 +8,7 @@ from joblib import Parallel, delayed
 import matplotlib.pyplot as plt
 import networkit
 import networkx as nx
+import numba
 import numpy as np
 import random
 import pandas as pd
@@ -19,6 +20,19 @@ import warnings
 warnings.filterwarnings('ignore')
 warnings.simplefilter('ignore')
 # geckodriver_autoinstaller.install()
+
+@numba.njit
+def get_set_element(l1, l2, i):
+    """Get element to add to set"""
+    return (l1[i], l2[i])
+@numba.njit(parallel=True)
+def lsts_2_set(l1, l2):
+    """Convert two lists to set"""
+    out = set()
+    for i in numba.prange(len(l1)):
+        res = get_set_element(l1, l2, i)
+        out.add(res)
+    return out
 
 
 class SiGhs():
@@ -400,18 +414,20 @@ class SiGhs():
         el1 = self.networkx2adjuw(self.graph1) # Convert the graph to an unweighted adjacency matrix for easy subtraction
         # Values only take value zero or one 
         el2 = self.networkx2adjuw(self.graph2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
-        # res = el2 - el1 # Subtract adjacency matrices
-        u2_1, u2_2 = np.where((el1 == 0) & (el2 == 1))
-        u1_1, u1_2 = np.where((el1 == 1) & (el2 == 0))
-        s1, s2 = np.where((el1 == 1) & (el2 == 1))
-        shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
+        res = el2 - el1 # Subtract adjacency matrices
+        u2_1, u2_2 = np.where(res == 1)
+        u1_1, u1_2 = np.where(res == -1)
+        # u2_1, u2_2 = np.where((el1 == 0) & (el2 == 1))
+        # u1_1, u1_2 = np.where((el1 == 1) & (el2 == 0))
+        # s1, s2 = np.where((el1 == 1) & (el2 == 1))
+        # shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
         uniq1_ei = np.array([u1_1, u1_2]) # edge index of edges in graph 1
+        uniq1_set = lsts_2_set(u1_1, u1_2)
         uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
+        uniq2_set = lsts_2_set(u2_1, u2_2)
         # the number of shared/unique edges can be determined by the number of edges
         print(f'# of Shared Edges: {len(s1)}, # Unique to Graph 1: {len(u1_1)}, # Unique to Graph 2: {len(u2_1)}')
         if self.return_graphs: # create images of graphs 1 and 2 if return_graphs=True
-            el1 = self.networkx2ei(self.graph1) # convert graph1 to edge index for each of analysis
-            el2 = self.networkx2ei(self.graph2) # convert graph1 to edge index for each of analysis
             g1 = nx.Graph() # create graphs --> we convert back to a networkx with specific features
             b1 = el1[0, :].tolist()
             b2 = el1[1, :].tolist()
@@ -421,7 +437,7 @@ class SiGhs():
             if len(b1) > 0:
                 for i in range(0, len(b1)):
                     w = ws[i]
-                    if (b1[i], b2[i]) in shared: # denote shared edges with color green; unique edges are denoted with color purple
+                    if (b1[i], b2[i]) not in uniq1_set: # denote shared edges with color green; unique edges are denoted with color purple
                         col = '#008000' # green
                     else:
                         col = '#4c0199' # purple
@@ -446,7 +462,7 @@ class SiGhs():
             if len(b1) > 0:
                 for i in range(0, len(b1)):
                     w = ws[i]
-                    if (b1[i], b2[i]) in shared:
+                    if (b1[i], b2[i]) not in uniq2_set:
                         col = '#008000' # green
                     else:
                         col = '#4c0199' # purple
@@ -457,7 +473,7 @@ class SiGhs():
             nx.draw(g2, edge_color=colors, width=weights, node_size=2.5)
             plt.savefig(f'{self.file_name}Graph2.png') 
             plt.clf()
-        return shared_ei, uniq1_ei, uniq2_ei
+        return uniq1_ei, uniq2_ei
     def unaligned_graph(self):
         '''
             Create graph with no known correspondance; edges will be not denoted in a specific color to indicate whether they are unique
@@ -595,20 +611,20 @@ class SiGhs():
         res = [p_val, self.og_difference] # the baseline returned result will be the p value and original difference
         # qualitative results will only be returned in specific circumstances
         if self.aligned_nodes:
-            shared_ei, uniq1_ei, uniq2_ei = self.qualitative_results() # get shared edge index, and unique edge indices for both graphs
+            uniq1_ei, uniq2_ei = self.qualitative_results() # get shared edge index, and unique edge indices for both graphs
             # if return_graphs=True, graphs will be returned. Green edges will indicate these edges are shared, purple that they are unique
             # incorporate these results into known results
-            res.append(shared_ei)
+            # res.append(shared_ei)
             res.append(uniq1_ei)
             res.append(uniq2_ei)
             if self.convert != dict():
                 # if these graphs can be converted to qualitative values, do so and add these results to results to be returned
-                l1 = []
-                l2 = []
-                for i in range(0, shared_ei.shape[1]):
-                    l1.append(convert[shared_ei[0, i]])
-                    l2.append(convert[shared_ei[1, i]])
-                sei = [l1, l2]
+                # l1 = []
+                # l2 = []
+                # for i in range(0, shared_ei.shape[1]):
+                #     l1.append(convert[shared_ei[0, i]])
+                #     l2.append(convert[shared_ei[1, i]])
+                # sei = [l1, l2]
                 l1 = []
                 l2 = []
                 for i in range(0, uniq1_ei.shape[1]):
