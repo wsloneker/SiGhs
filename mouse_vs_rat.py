@@ -159,7 +159,7 @@ def get_data(num1, num2):
     return g1, g2
 compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching'] # focused compartmental models
 labels = ['human', 'rat', 'mouse', 'fly', 'killifish']
-num_sims = 1000
+num_sims = 100
 folder1 = 'scratch/test/' # SiGhs file output folder
 weighted = False
 return_graphs = False
