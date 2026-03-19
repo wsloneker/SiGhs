@@ -400,10 +400,10 @@ class SiGhs():
         el1 = self.networkx2adjuw(self.graph1) # Convert the graph to an unweighted adjacency matrix for easy subtraction
         # Values only take value zero or one 
         el2 = self.networkx2adjuw(self.graph2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
-        res = el2 - el1 # Subtract adjacency matrices
-        u2_1, u2_2 = np.nonzero(res == 1)
-        u1_1, u1_2 = np.nonzero(res == -1)
-        s1, s2 = np.nonzero(el1 == el2)
+        # res = el2 - el1 # Subtract adjacency matrices
+        u2_1, u2_2 = np.where((el1 == 0) & (el2 == 1))
+        u1_1, u1_2 = np.where((el1 == 1) & (el2 == 0))
+        s1, s2 = np.where((el1 == 1) & (el2 == 1))
         shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
         uniq1_ei = np.array([u1_1, u1_2]) # edge index of edges in graph 1
         uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
