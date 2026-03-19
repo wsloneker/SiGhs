@@ -930,3 +930,38 @@ class network_portrait_divergence():
 def draw_bootstrap_sample(data):
     """Draw a bootstrap sample from a 1D data set."""
     return np.random.choice(data, size=1)
+
+@numba.njit
+def get_set_element(l1, l2, i):
+    """Get element to add to set"""
+    return (l1[i], l2[i])
+    
+@numba.njit(parallel=True)
+def lsts_2_set(l1, l2):
+    """Convert two lists to set"""
+    out = set()
+    for i in numba.prange(len(l1)):
+        res = get_set_element(l1, l2, i)
+        out.add(res)
+    return out
+    
+@numba.njit
+def val_gteq(val, bound):
+    '''
+        Return 1 if value is greater than or equal to bound
+    '''
+    if val >= bound:
+        s = 1
+    else:
+        s = 0
+    return s
+
+@numba.njit(parallel=True)
+def calc_stat(og_diff, new_diffs):
+    '''
+        calculate the number of times the differences of the randomized graphs are at least as large as the original difference
+    '''
+    s = 0
+    for i in numba.prange(len(new_diffs)):
+        s += val_gteq(new_diffs[i], og_diff)
+    return s
