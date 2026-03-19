@@ -170,8 +170,9 @@ def get_data(num1, num2):
     g2 = get_graph(subset2, nn) # convert edge index 2 to networkx graph
     return g1, g2
 compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching'] # focused compartmental models
-labels = ['human', 'rat', 'mouse', 'fly', 'killifish']
-num_sims = 100
+labels = ['mouse', 'rat'] # on 35% of edges randomly dropped on all shared edges for human, mouse, rat, killifish, fly (1091)
+num_sims = 100 # decrease from 1000 helps with runtime --> had used this for baseline experiments
+# may indicate bootstrapping might be neccessary for real-world experiments??
 folder1 = 'scratch/test/' # SiGhs file output folder
 weighted = False
 return_graphs = False
@@ -192,8 +193,8 @@ data2 = 'rat'
 # datasets 
 g1, g2 = get_data(data1, data2) # load graphs
 for compart_model in compart_models: # test across compartmental models
-    if metric == 'NPD' and compart_model == 'Stubmatching':
-        visualizaton(g1, g2, name, data1, data2) # visualize graphs for each experiment combo once
+    # if metric == 'NPD' and compart_model == 'Stubmatching':
+    #     visualizaton(g1, g2, name, data1, data2) # visualize graphs for each experiment combo once --> this seems to be one the main memory/runtime issues
     start = time.time()
     nds = SiGhs(g1, g2, aligned_nodes=True, compart_model=compart_model, 
         metric_calculation=metric_calc, sim=num_sims, file_name=folder1, ty=ty, 
@@ -203,6 +204,7 @@ for compart_model in compart_models: # test across compartmental models
     end = time.time()
     p_val = res[0] # p-val
     diff = res[1] # difference
+    # major runtime/memory issue
     # ns = res[2].shape[1] # number of shared edges
     # nu1 = res[2].shape[1] # number of edges unique to graph 1
     # nu2 = res[3].shape[1] # number of edges unique to graph 2
