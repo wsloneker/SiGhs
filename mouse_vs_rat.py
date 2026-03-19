@@ -2,12 +2,25 @@ from SiGhS import SiGhs
 import pandas as pd
 import networkx as nx
 import time
+import numba
 import numpy as np
 import matplotlib.pyplot as plt
 import sys
 import geckodriver_autoinstaller
 geckodriver_autoinstaller.install()
 from SiGhS.stat_functions import snlaplacian_spectral_difference, laplacian_spectral_difference, basic_spectral_difference, canberra_adjacency_difference, jaccard_adjacency_difference, manhattan_adjacency_difference, averagepath_difference, clustering_difference, deltacon_difference, nlsd_difference, network_portrait_divergence, diameter_difference, euclidean_adjacency_difference
+@numba.njit
+def get_set_element(l1, l2, i):
+    """Get element to add to set"""
+    return (l1[i], l2[i])
+@numba.njit(parallel=True)
+def lsts_2_set(l1, l2):
+    """Convert two lists to set"""
+    out = set()
+    for i in numba.prange(len(l1)):
+        res = get_set_element(l1, l2, i)
+        out.add(res)
+    return out
 def get_met_calc(metric):
     '''
         Initialize the metric to be used
@@ -65,38 +78,23 @@ def networkx2adjuw(g):
     return adj
 def visualizaton(graph1, graph2, name, exp1, exp2):
     # Visualize both graphs (graph1, graph2) and save figures based on overall experiment name (name) and the names of the two specific graphs compared (exp1, exp2)
-
-    # Determine shared edges
     el1 = networkx2adjuw(graph1) # Convert the graph to an unweighted adjacency matrix for easy subtraction
     # Values only take value zero or one 
     el2 = networkx2adjuw(graph2) # Convert the graph to an unweighted adjacency matrix for easy subtraction
     res = el2 - el1 # Subtract adjacency matrices
-    u1_1 = []
-    u1_2 = []
-    u2_1 = []
-    u2_2 = []
-    s1 = []
-    s2 = []
-    shared = set()
-    for i in range(0, el1.shape[0]):
-        for j in range(el1.shape[1]):
-            if res[i][j] == 0:
-                if el1[i][j] == 1:
-                    s1.append(i)
-                    s2.append(j)
-                    shared.add((i, j))
-            elif res[i][j] == -1:
-                u1_1.append(i)
-                u1_2.append(j)
-            else:
-                u2_1.append(i)
-                u2_2.append(j)
-    shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
+    res = el2 - el1 # Subtract adjacency matrices
+    u2_1, u2_2 = np.where(res == 1)
+    u1_1, u1_2 = np.where(res == -1)
+    # u2_1, u2_2 = np.where((el1 == 0) & (el2 == 1))
+    # u1_1, u1_2 = np.where((el1 == 1) & (el2 == 0))
+    # s1, s2 = np.where((el1 == 1) & (el2 == 1))
+    # shared_ei = np.array([s1, s2]) # edge index of edges in both graphs
     uniq1_ei = np.array([u1_1, u1_2]) # edge index of edges in graph 1
+    uniq1_set = lsts_2_set(u1_1, u1_2)
     uniq2_ei = np.array([u2_1, u2_2]) # edge index of edges in graph 2
-    
-    el1 = networkx2ei(graph1) # convert graph1 to edge index
-    el2 = networkx2ei(graph2) # convert graph2 to edge index
+    uniq2_set = lsts_2_set(u2_1, u2_2)
+    el1 = networkx2ei(graph1) # convert graph1 to edge index for each of analysis
+    el2 = networkx2ei(graph2) # convert graph1 to edge index for each of analysis
     g1 = nx.Graph() # create graphs --> we convert back to a networkx with specific features
     b1 = el1[0, :].tolist()
     b2 = el1[1, :].tolist()
@@ -105,7 +103,7 @@ def visualizaton(graph1, graph2, name, exp1, exp2):
     if len(b1) > 0: # add edges to graph if existing
         for i in range(0, len(b1)):
             w = 1
-            if (b1[i], b2[i]) in shared: # denote shared edges with color green; unique edges are denoted with color purple
+            if (b1[i], b2[i]) not in uniq1_set: # denote shared edges with color green; unique edges are denoted with color purple
                 col = '#008000' # green
             else:
                 col = '#4c0199' # purple
@@ -129,7 +127,7 @@ def visualizaton(graph1, graph2, name, exp1, exp2):
     if len(b1) > 0:
         for i in range(0, len(b1)):
             w = 1
-            if (b1[i], b2[i]) in shared:
+            if (b1[i], b2[i]) in uniq2_set:
                 col = '#008000' # green --> shared edge
             else:
                 col = '#4c0199' # purple --> unique edge
@@ -153,9 +151,9 @@ def get_data(num1, num2):
     '''
         Get both graphs needed for an experiment
     '''
-    subset1 = np.load(f'Experimental Reproducibility/{num1}.npy', allow_pickle=True) # load 1st edge index
-    subset2 = np.load(f'Experimental Reproducibility/{num2}.npy', allow_pickle=True) # load 2nd edge index
-    nn = 1091 # number of genes used = number of nodes
+    subset1 = np.load(f'NormLap/species/{num1}.npy', allow_pickle=True) # load 1st edge index
+    subset2 = np.load(f'NormLap/species/{num2}.npy', allow_pickle=True) # load 2nd edge index
+    nn = 1091
     g1 = get_graph(subset1, nn) # convert edge index 1 to networkx graph
     g2 = get_graph(subset2, nn) # convert edge index 2 to networkx graph
     return g1, g2
@@ -193,14 +191,15 @@ for compart_model in compart_models: # test across compartmental models
     end = time.time()
     p_val = res[0] # p-val
     diff = res[1] # difference
-    ns = res[2].shape[1] # number of shared edges
-    nu1 = res[3].shape[1] # number of edges unique to graph 1
-    nu2 = res[4].shape[1] # number of edges unique to graph 2
+    # ns = res[2].shape[1] # number of shared edges
+    nu1 = res[2].shape[1] # number of edges unique to graph 1
+    nu2 = res[3].shape[1] # number of edges unique to graph 2
     # General graph information to check
     nn1 = g1.number_of_nodes()
     ne1 = g1.number_of_edges()
     nn2 = g2.number_of_nodes()
     ne2 = g2.number_of_edges()
+    ns = ne1 - nu1 # number shared edges = total for graph 1 - total unique to graph 1
     den1 = nx.density(g1)
     den2 = nx.density(g2)
     df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data1, data2, ns, nu1, nu2])
