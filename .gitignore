@@ -21,3 +21,4 @@ geckodriver.log
 /test
 /Results/ExampleGraphs/WebKB/.ipynb_checkpoints
 /Results/ExampleGraphs/BasicTest/.ipynb_checkpoints
+/Visualization
