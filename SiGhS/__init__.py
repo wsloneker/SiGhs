@@ -439,8 +439,10 @@ class SiGhs():
             colors = [g1[u][v]['color'] for u,v in edges]
             weights = [g1[u][v]['width'] for u,v in edges]
             pos = nx.spring_layout(g1, k=0.2, iterations=200)
-            # nx.draw_networkx(g1, pos, edge_color=colors, width=weights, with_labels=False)
-            nx.draw_networkx(g1, pos, edge_color=colors)
+            for key in pos:
+                x, y = pos[key]
+                plt.text(x,y,key,fc="r", ha="center", va="center")
+            nx.draw_networkx(g1, pos, edge_color=colors, width=weights, with_labels=False)
             plt.savefig(f'{self.file_name}Graph1.png') 
             plt.clf()
             # repeat for graph 2
@@ -466,8 +468,10 @@ class SiGhs():
             colors = [g2[u][v]['color'] for u,v in edges]
             weights = [g2[u][v]['width'] for u,v in edges]
             pos = nx.spring_layout(g2, k=0.2, iterations=200)
-            # nx.draw_networkx(g2, pos, edge_color=colors, width=weights, with_labels=False)
-            nx.draw_networkx(g2, pos, edge_color=colors)
+            for key in pos:
+                x, y = pos[key]
+                plt.text(x,y,key,fc="r", ha="center", va="center")
+            nx.draw_networkx(g2, pos, edge_color=colors, width=weights, with_labels=False)
             plt.savefig(f'{self.file_name}Graph2.png') 
             plt.clf()
         return uniq1_ei, uniq2_ei
