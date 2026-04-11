@@ -3,6 +3,7 @@ from .stat_functions import draw_bootstrap_sample, network_portrait_divergence, 
 
 import bokeh.io
 import geckodriver_autoinstaller
+import graphviz
 import iqplot
 from joblib import Parallel, delayed
 import matplotlib.pyplot as plt
@@ -11,6 +12,7 @@ import networkx as nx
 import numpy as np
 import random
 import pandas as pd
+import pydot
 from scipy.stats import pearsonr
 import seaborn as sns
 import torch
@@ -438,8 +440,9 @@ class SiGhs():
             edges = g1.edges()
             colors = [g1[u][v]['color'] for u,v in edges]
             weights = [g1[u][v]['width'] for u,v in edges]
-            pos = nx.spring_layout(g1, k=0.2, iterations=200)
-            nx.draw_networkx(g1, pos, edge_color=colors, width=weights, with_labels=False, node_size=2.5)
+            # pos = nx.spring_layout(g1, k=0.2, iterations=200)
+            pos = nx.nx_pydot.pydot_layout(g1)
+            nx.draw_networkx(g1, pos, edge_color=colors, width=weights, with_labels=False, node_size=5)
             plt.savefig(f'{self.file_name}Graph1.png') 
             plt.clf()
             # repeat for graph 2
@@ -464,8 +467,9 @@ class SiGhs():
             edges = g2.edges()
             colors = [g2[u][v]['color'] for u,v in edges]
             weights = [g2[u][v]['width'] for u,v in edges]
-            pos = nx.spring_layout(g2, k=0.2, iterations=200)
-            nx.draw_networkx(g2, pos, edge_color=colors, width=weights, with_labels=False, node_size=2.5)
+            # pos = nx.spring_layout(g2, k=0.2, iterations=200)
+            pos = nx.nx_pydot.pydot_layout(g2)
+            nx.draw_networkx(g2, pos, edge_color=colors, width=weights, with_labels=False, node_size=5)
             plt.savefig(f'{self.file_name}Graph2.png') 
             plt.clf()
         return uniq1_ei, uniq2_ei
@@ -490,8 +494,9 @@ class SiGhs():
                     g1.add_edge(b1[i], b2[i], width=w)
             edges = g1.edges()
             weights = [g1[u][v]['width'] for u,v in edges]
-            pos = nx.spring_layout(g1, k=0.2, iterations=200)
-            nx.draw_networkx(g1, pos, width=weights, with_labels=False, node_size=2.5)
+            # pos = nx.spring_layout(g1, k=0.2, iterations=200)
+            pos = nx.nx_pydot.pydot_layout(g1)
+            nx.draw_networkx(g1, pos, width=weights, with_labels=False, node_size=5)
             plt.savefig(f'{self.file_name}Graph1.png') 
             plt.clf()
             g2 = nx.Graph()
@@ -509,8 +514,9 @@ class SiGhs():
                     g2.add_edge(b1[i], b2[i], width=w)
             edges = g2.edges()
             weights = [g2[u][v]['width'] for u,v in edges]
-            pos = nx.spring_layout(g2, k=0.2, iterations=200)
-            nx.draw_networkx(g2, pos, width=weights, with_labels=False, node_size=2.5)
+            # pos = nx.spring_layout(g2, k=0.2, iterations=200)
+            pos = nx.nx_pydot.pydot_layout(g2)
+            nx.draw_networkx(g2, pos, width=weights, with_labels=False, node_size=5)
             plt.savefig(f'{self.file_name}Graph2.png') 
             plt.clf()
     def flatten(self, xss):
