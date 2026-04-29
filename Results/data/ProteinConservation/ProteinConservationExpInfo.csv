@@ -1,0 +1,387 @@
+﻿SCOP ID,Structures,Families,SCRs / Total,SCR fraction,Seq Identity,Name,Experiment
+d.4.1,8,6,133 / 1435,0.0927,0.1008,His-Me finger endonucleases,d_4_1
+e.8.1,23,6,1171 / 11333,0.1033,0.1269,DNA/RNA polymerases,e_8_1
+c.52.1,39,33,1397 / 8133,0.1718,0.102,Restriction endonuclease-like,c_52_1
+c.55.3,43,14,1907 / 10073,0.1893,0.1124,Ribonuclease H-like,c_55_3
+d.92.1,28,17,1593 / 8254,0.193,0.122,"Metalloproteases ('zincins'), catalytic domain",d_92_1
+b.121.5,7,3,594 / 2793,0.2127,0.1308,ssDNA viruses,b_121_5
+c.81.1,9,1,1456 / 6178,0.2357,0.2115,"Formate dehydrogenase/DMSO reductase, domains 1-3",c_81_1
+d.32.1,32,10,1211 / 4648,0.2605,0.1449,Glyoxalase/Bleomycin resistance protein/Dihydroxybiphenyl dioxygenase,d_32_1
+d.166.1,16,7,879 / 3214,0.2735,0.1395,ADP-ribosylation,d_166_1
+a.39.1,50,11,1936 / 6372,0.3038,0.1629,EF-hand,a_39_1
+b.52.1,7,4,533 / 1714,0.311,0.2038,Barwin-like endoglucanases,b_52_1
+d.89.1,7,5,415 / 1280,0.3242,0.1303,"Origin of replication-binding domain, RBD-like",d_89_1
+b.19.1,8,3,560 / 1704,0.3286,0.1776,Viral protein domain,b_19_1
+d.128.1,7,5,797 / 2391,0.3333,0.1358,Glutamine synthetase/guanido kinase,d_128_1
+c.94.1,59,3,5873 / 17550,0.3346,0.1179,Periplasmic binding protein-like II,c_94_1
+b.82.2,21,13,1879 / 5598,0.3357,0.1239,Clavaminate synthase-like,b_82_2
+a.211.1,19,5,1655 / 4842,0.3418,0.1651,HD-domain/PDEase-like,a_211_1
+d.58.1,22,6,1005 / 2917,0.3445,0.2168,4Fe-4S ferredoxins,d_58_1
+b.50.1,16,3,1422 / 4085,0.3481,0.2153,Acid proteases,b_50_1
+c.3.1,73,8,5946 / 17076,0.3482,0.1726,FAD/NAD(P)-binding domain,c_3_1
+d.81.1,30,5,1708 / 4798,0.356,0.1093,"Glyceraldehyde-3-phosphate dehydrogenase-like, C-terminal domain",d_81_1
+b.106.1,13,3,710 / 1968,0.3608,0.1265,Phage tail proteins,b_106_1
+b.40.4,101,16,4274 / 11762,0.3634,0.1133,Nucleic acid-binding proteins,b_40_4
+d.24.1,12,7,550 / 1498,0.3672,0.1079,Pili subunits,d_24_1
+c.124.1,27,8,2346 / 6318,0.3713,0.1419,NagB/RpiA/CoA transferase-like,c_124_1
+c.26.1,32,5,3500 / 9427,0.3713,0.138,Nucleotidylyl transferase,c_26_1
+d.104.1,28,4,2885 / 7704,0.3745,0.1334,Class II aaRS and biotin synthetases,d_104_1
+d.153.1,31,7,3016 / 7827,0.3853,0.1626,N-terminal nucleophile aminohydrolases (Ntn hydrolases),d_153_1
+f.4.3,11,4,1977 / 5106,0.3872,0.1289,Porins,f_4_3
+b.81.1,15,8,1138 / 2928,0.3887,0.1837,Trimeric LpxA-like enzymes,b_81_1
+d.218.1,23,14,1425 / 3648,0.3906,0.1312,Nucleotidyltransferase,d_218_1
+d.145.1,21,4,1238 / 3112,0.3978,0.1572,FAD-binding/transporter-associated domain-like,d_145_1
+c.87.1,17,11,2711 / 6788,0.3994,0.1227,UDP-Glycosyltransferase/glycogen phosphorylase,c_87_1
+b.121.2,6,3,678 / 1670,0.406,0.0815,Group II dsDNA viruses VP,b_121_2
+b.2.3,17,6,1044 / 2549,0.4096,0.1046,Bacterial adhesins,b_2_3
+c.60.1,9,3,1181 / 2857,0.4134,0.191,Phosphoglycerate mutase-like,c_60_1
+c.55.1,68,14,4709 / 11355,0.4147,0.1208,Actin-like ATPase domain,c_55_1
+a.152.1,9,4,601 / 1441,0.4171,0.1883,AhpD-like,a_152_1
+d.14.1,41,12,2601 / 6229,0.4176,0.113,Ribosomal protein S5 domain 2-like,d_14_1
+c.26.2,28,6,2370 / 5601,0.4231,0.1361,Adenine nucleotide alpha hydrolases-like,c_26_2
+c.76.1,9,5,1681 / 3918,0.429,0.2094,Alkaline phosphatase-like,c_76_1
+c.58.1,14,5,905 / 2103,0.4303,0.1273,"Aminoacid dehydrogenase-like, N-terminal domain",c_58_1
+c.1.12,13,7,1917 / 4454,0.4304,0.1422,Phosphoenolpyruvate/pyruvate domain,c_1_12
+d.122.1,16,4,1210 / 2808,0.4309,0.1949,ATPase domain of HSP90 chaperone/DNA topoisomerase II/histidine kinase,d_122_1
+c.2.1,97,12,8955 / 20778,0.431,0.1356,NAD(P)-binding Rossmann-fold domains,c_2_1
+b.34.4,5,4,275 / 636,0.4324,0.2251,Electron transport accessory proteins,b_34_4
+a.133.1,5,3,270 / 624,0.4327,0.2531,"Phospholipase A2, PLA2",a_133_1
+c.80.1,10,3,1337 / 3074,0.4349,0.1524,SIS domain,c_80_1
+b.2.5,11,7,950 / 2139,0.4441,0.1227,p53-like transcription factors,b_2_5
+b.1.18,75,23,3834 / 8629,0.4443,0.1013,E set domains,b_1_18
+b.30.5,22,11,2900 / 6483,0.4473,0.1047,Galactose mutarotase-like,b_30_5
+b.122.1,32,13,1557 / 3453,0.4509,0.1174,PUA domain-like,b_122_1
+a.127.1,8,2,1812 / 3992,0.4539,0.1768,L-aspartase-like,a_127_1
+b.80.1,19,11,3293 / 7220,0.4561,0.1298,Pectin lyase-like,b_80_1
+a.3.1,33,8,1653 / 3581,0.4616,0.1806,Cytochrome c,a_3_1
+b.34.13,17,3,572 / 1237,0.4624,0.1852,Chromo domain-like,b_34_13
+d.26.1,17,3,932 / 2014,0.4628,0.2014,FKBP-like,d_26_1
+c.43.1,11,3,1248 / 2681,0.4655,0.1141,CoA-dependent acyltransferases,c_43_1
+c.68.1,32,19,4273 / 9118,0.4686,0.1191,Nucleotide-diphospho-sugar transferases,c_68_1
+b.60.1,37,9,2735 / 5834,0.4688,0.1302,Lipocalins,b_60_1
+a.102.4,11,4,1606 / 3414,0.4704,0.1585,Terpenoid cyclases/Protein prenyltransferases,a_102_4
+c.97.1,16,5,1348 / 2864,0.4707,0.1838,Cytidine deaminase-like,c_97_1
+b.121.4,31,9,3538 / 7488,0.4725,0.1036,Positive stranded ssRNA viruses,b_121_4
+c.7.1,7,5,2027 / 4272,0.4745,0.1269,PFL-like glycyl radical enzymes,c_7_1
+b.18.1,56,32,4344 / 9135,0.4755,0.0974,Galactose-binding domain-like,b_18_1
+c.4.1,9,3,1052 / 2201,0.478,0.1836,Nucleotide-binding domain,c_4_1
+d.142.1,22,9,2573 / 5379,0.4783,0.1514,Glutathione synthetase ATP-binding domain-like,d_142_1
+b.34.9,18,4,746 / 1559,0.4785,0.1598,Tudor/PWWP/MBT,b_34_9
+b.29.1,56,25,5742 / 11969,0.4797,0.0961,Concanavalin A-like lectins/glucanases,b_29_1
+d.159.1,23,12,2923 / 6084,0.4804,0.154,Metallo-dependent phosphatases,d_159_1
+c.66.1,103,57,12824 / 26607,0.482,0.1325,S-adenosyl-L-methionine-dependent methyltransferases,c_66_1
+a.4.1,102,19,3508 / 7274,0.4823,0.1213,Homeodomain-like,a_4_1
+c.108.1,56,25,6131 / 12684,0.4834,0.169,HAD-like,c_108_1
+a.26.1,29,3,1988 / 4108,0.4839,0.1027,4-helical cytokines,a_26_1
+c.84.1,6,1,377 / 779,0.484,0.1288,"Phosphoglucomutase, first 3 domains",c_84_1
+a.177.1,5,1,369 / 760,0.4855,0.2419,Sigma2 domain of RNA polymerase sigma factors,a_177_1
+c.69.1,82,41,12136 / 24915,0.4871,0.1379,alpha/beta-Hydrolases,c_69_1
+d.157.1,28,14,3788 / 7753,0.4886,0.1638,Metallo-hydrolase/oxidoreductase,d_157_1
+c.92.2,13,4,2189 / 4477,0.4889,0.1572,Helical backbone' metal receptor,c_92_2
+d.16.1,24,7,1396 / 2843,0.491,0.0866,"FAD-linked reductases, C-terminal domain",d_16_1
+b.85.7,5,3,517 / 1051,0.4919,0.2373,SET domain,b_85_7
+c.95.1,24,2,2400 / 4851,0.4947,0.1643,Thiolase-like,c_95_1
+c.23.16,29,9,3088 / 6232,0.4955,0.1526,Class I glutamine amidotransferase-like,c_23_16
+c.56.5,33,9,4597 / 9260,0.4964,0.1309,Zn-dependent exopeptidases,c_56_5
+b.45.1,27,4,2306 / 4643,0.4967,0.1353,FMN-binding split barrel,b_45_1
+a.204.1,8,4,509 / 1018,0.5,0.1978,all-alpha NTP pyrophosphatases,a_204_1
+a.43.1,16,11,516 / 1030,0.501,0.1229,Ribbon-helix-helix,a_43_1
+b.88.1,5,4,375 / 748,0.5013,0.1412,Mss4-like,b_88_1
+c.23.14,7,3,673 / 1340,0.5022,0.1758,N-(deoxy)ribosyltransferase-like,c_23_14
+a.116.1,6,2,674 / 1341,0.5026,0.1983,"GTPase activation domain, GAP",a_116_1
+d.58.4,36,23,2460 / 4847,0.5075,0.1016,Dimeric alpha+beta barrel,d_58_4
+b.49.2,7,2,569 / 1107,0.514,0.2253,Alanine racemase C-terminal domain-like,b_49_2
+c.14.1,28,4,3865 / 7513,0.5144,0.1645,ClpP/crotonase,c_14_1
+a.61.1,6,6,337 / 653,0.5161,0.1053,Retroviral matrix proteins,a_61_1
+d.10.1,5,4,182 / 350,0.52,0.1286,DNA-binding domain,d_10_1
+d.265.1,9,4,1121 / 2141,0.5236,0.2021,Pseudouridine synthase,d_265_1
+c.78.1,7,1,597 / 1137,0.5251,0.1932,Aspartate/ornithine carbamoyltransferase,c_78_1
+b.6.1,44,7,3361 / 6400,0.5252,0.1458,Cupredoxins,b_6_1
+d.65.1,5,5,456 / 868,0.5253,0.1655,Hedgehog/DD-peptidase,d_65_1
+a.25.1,40,9,4557 / 8599,0.5299,0.1241,Ferritin-like,a_25_1
+c.1.4,20,1,3742 / 7045,0.5312,0.169,FMN-linked oxidoreductases,c_1_4
+d.136.1,11,5,1168 / 2199,0.5312,0.1273,Phospholipase D/nuclease,d_136_1
+a.4.5,161,84,8227 / 15484,0.5313,0.124,Winged helix' DNA-binding domain,a_4_5
+a.130.1,7,4,446 / 837,0.5329,0.2101,Chorismate mutase II,a_130_1
+d.21.1,12,4,1115 / 2091,0.5332,0.155,Diaminopimelate epimerase-like,d_21_1
+c.120.1,11,2,891 / 1667,0.5345,0.1552,PIN domain-like,c_120_1
+d.80.1,11,6,585 / 1092,0.5357,0.1582,Tautomerase/MIF,d_80_1
+b.43.3,20,6,1252 / 2325,0.5385,0.1562,Translation proteins,b_43_3
+c.1.19,5,4,1385 / 2567,0.5395,0.1185,Cobalamin (vitamin B12)-dependent enzymes,c_1_19
+d.110.2,12,4,1172 / 2172,0.5396,0.1361,GAF domain-like,d_110_2
+d.12.1,6,3,356 / 659,0.5402,0.169,"Ribosomal proteins S24e, L23 and L15e",d_12_1
+c.8.2,6,3,639 / 1181,0.5411,0.187,LeuD/IlvD-like,c_8_2
+c.31.1,19,6,2048 / 3783,0.5414,0.1726,DHS-like NAD/FAD-binding domain,c_31_1
+c.1.10,37,8,5740 / 10579,0.5426,0.1248,Aldolase,c_1_10
+d.194.1,5,3,664 / 1217,0.5456,0.2166,CNF1/YfiH-like putative cysteine hydrolases,d_194_1
+c.55.4,6,2,436 / 798,0.5464,0.1322,Translational machinery components,c_55_4
+c.77.1,10,5,2151 / 3920,0.5487,0.1715,Isocitrate/Isopropylmalate dehydrogenase-like,c_77_1
+d.142.2,8,4,1057 / 1919,0.5508,0.1637,"DNA ligase/mRNA capping enzyme, catalytic domain",d_142_2
+a.93.1,7,3,1338 / 2408,0.5556,0.2006,Heme-dependent peroxidases,a_93_1
+a.22.1,21,4,1100 / 1974,0.5572,0.1565,Histone-fold,a_22_1
+b.71.1,38,5,1902 / 3404,0.5588,0.1252,Glycosyl hydrolase domain,b_71_1
+c.61.1,27,2,2797 / 5005,0.5588,0.1709,PRTase-like,c_61_1
+a.102.1,21,9,5115 / 9132,0.5601,0.1109,Six-hairpin glycosidases,a_102_1
+a.40.1,10,1,897 / 1597,0.5617,0.2009,"Calponin-homology domain, CH-domain",a_40_1
+d.163.1,7,2,838 / 1486,0.5639,0.1346,DNA breaking-rejoining enzymes,d_163_1
+a.2.3,7,1,352 / 624,0.5641,0.2011,Chaperone J-domain,a_2_3
+d.344.1,5,4,177 / 313,0.5655,0.1205,PriA/YqbF domain,d_344_1
+c.116.1,18,8,1830 / 3234,0.5659,0.1492,alpha/beta knot,c_116_1
+d.18.1,6,4,437 / 772,0.5661,0.1314,ssDNA-binding transcriptional regulator domain,d_18_1
+c.10.1,5,3,808 / 1420,0.569,0.1763,RNI-like,c_10_1
+e.3.1,30,3,5436 / 9550,0.5692,0.1538,beta-lactamase/transpeptidase-like,e_3_1
+c.36.1,30,8,4094 / 7183,0.57,0.1495,Thiamin diphosphate-binding fold (THDP-binding),c_36_1
+c.45.1,20,5,2689 / 4701,0.572,0.1741,(Phosphotyrosine protein) phosphatases II,c_45_1
+d.108.1,70,10,7042 / 12298,0.5726,0.1334,Acyl-CoA N-acyltransferases (Nat),d_108_1
+c.1.18,7,3,1079 / 1880,0.5739,0.1788,PLC-like phosphodiesterases,c_1_18
+a.4.6,12,3,617 / 1071,0.5761,0.2083,C-terminal effector domain of the bipartite response regulators,a_4_6
+b.21.1,6,3,530 / 915,0.5792,0.1719,Virus attachment protein globular domain,b_21_1
+d.13.1,10,4,916 / 1580,0.5797,0.1614,HIT-like,d_13_1
+a.35.1,29,13,1347 / 2320,0.5806,0.1575,lambda repressor-like DNA-binding domains,a_35_1
+d.66.1,7,5,398 / 684,0.5819,0.1864,Alpha-L RNA-binding motif,d_66_1
+a.27.1,10,1,969 / 1659,0.5841,0.1641,Anticodon-binding domain of a subclass of class I aminoacyl-tRNA synthetases,a_27_1
+d.95.2,12,2,813 / 1383,0.5879,0.1561,Homing endonucleases,d_95_2
+d.87.1,13,1,855 / 1453,0.5884,0.1701,"FAD/NAD-linked reductases, dimerisation (C-terminal) domain",d_87_1
+a.60.2,15,7,672 / 1141,0.589,0.2005,RuvA domain 2-like,a_60_2
+a.52.1,7,3,407 / 690,0.5899,0.1847,Bifunctional inhibitor/lipid-transfer protein/seed storage 2S albumin,a_52_1
+d.109.1,14,2,1026 / 1733,0.592,0.1589,Actin depolymerizing proteins,d_109_1
+b.15.1,8,4,597 / 1006,0.5934,0.1814,HSP20-like chaperones,b_15_1
+b.11.1,12,6,686 / 1155,0.5939,0.1858,gamma-Crystallin-like,b_11_1
+c.1.9,41,18,7892 / 13288,0.5939,0.1404,Metallo-dependent hydrolases,c_1_9
+d.126.1,12,7,2432 / 4086,0.5952,0.153,Pentein,d_126_1
+d.58.3,7,3,403 / 676,0.5962,0.1234,Protease propeptides/inhibitors,d_58_3
+c.6.2,13,8,2115 / 3545,0.5966,0.1519,Glycoside hydrolase/deacetylase,c_6_2
+f.1.4,9,1,883 / 1480,0.5966,0.1608,Bcl-2 inhibitors of programmed cell death,f_1_4
+a.60.8,10,4,605 / 1011,0.5984,0.1551,HRDC-like,a_60_8
+a.96.1,10,6,1243 / 2073,0.5996,0.1525,DNA-glycosylase,a_96_1
+a.4.13,7,3,301 / 500,0.602,0.1841,Sigma3 and sigma4 domains of RNA polymerase sigma factors,a_4_13
+d.129.3,33,10,3537 / 5848,0.6048,0.1072,Bet v1-like,d_129_3
+b.43.4,17,3,1364 / 2249,0.6065,0.1727,Riboflavin synthase domain-like,b_43_4
+c.30.1,16,8,1084 / 1782,0.6083,0.1362,PreATP-grasp domain,c_30_1
+e.7.1,8,2,1489 / 2446,0.6087,0.1912,Carbohydrate phosphatase,e_7_1
+d.19.1,15,1,1356 / 2226,0.6092,0.1679,MHC antigen-recognition domain,d_19_1
+b.52.2,15,3,1086 / 1782,0.6094,0.1622,ADC-like,b_52_2
+d.144.1,48,7,8707 / 14256,0.6108,0.2172,Protein kinase-like (PK-like),d_144_1
+b.40.2,17,2,1013 / 1653,0.6128,0.1409,Bacterial enterotoxins,b_40_2
+d.17.6,5,5,283 / 461,0.6139,0.1417,Pre-PUA domain,d_17_6
+a.160.1,5,5,451 / 734,0.6144,0.1195,PAP/OAS1 substrate-binding domain,a_160_1
+d.92.2,8,3,663 / 1077,0.6156,0.2197,beta-N-acetylhexosaminidase-like domain,d_92_2
+c.1.17,7,2,1060 / 1721,0.6159,0.2112,Nicotinate/Quinolinate PRTase C-terminal domain-like,c_1_17
+d.15.4,18,2,1117 / 1808,0.6178,0.205,2Fe-2S ferredoxin-like,d_15_4
+d.151.1,9,3,1483 / 2394,0.6195,0.1628,DNase I-like,d_151_1
+a.60.7,5,1,363 / 585,0.6205,0.1792,"5' to 3' exonuclease, C-terminal subdomain",a_60_7
+d.79.4,8,1,799 / 1285,0.6218,0.1594,PurM N-terminal domain-like,d_79_4
+b.92.1,28,11,1937 / 3107,0.6234,0.2163,Composite domain of metallo-dependent hydrolases,b_92_1
+d.224.1,6,3,463 / 738,0.6274,0.1684,SufE/NifU,d_224_1
+d.96.1,12,4,1128 / 1798,0.6274,0.1216,Tetrahydrobiopterin biosynthesis enzymes-like,d_96_1
+d.58.36,8,2,562 / 895,0.6279,0.1853,Nitrite/Sulfite reductase N-terminal domain-like,d_58_36
+b.58.1,5,2,439 / 699,0.628,0.1992,PK beta-barrel domain-like,b_58_1
+d.41.2,8,2,655 / 1041,0.6292,0.1804,Nicotinate/Quinolinate PRTase N-terminal domain-like,d_41_2
+a.60.1,18,3,862 / 1365,0.6315,0.1842,SAM/Pointed domain,a_60_1
+d.17.1,10,6,637 / 1008,0.6319,0.1287,Cystatin/monellin,d_17_1
+a.24.10,8,6,627 / 990,0.6333,0.1475,"Histidine-containing phosphotransfer domain, HPT domain",a_24_10
+c.42.1,8,2,1677 / 2648,0.6333,0.1795,Arginase/deacetylase,c_42_1
+b.2.2,10,3,892 / 1405,0.6349,0.1264,Carbohydrate-binding domain,b_2_2
+a.38.1,7,1,334 / 526,0.635,0.185,"HLH, helix-loop-helix DNA-binding domain",a_38_1
+d.17.2,10,1,703 / 1106,0.6356,0.1449,Amine oxidase N-terminal region,d_17_2
+c.41.1,8,2,1932 / 3037,0.6362,0.2467,Subtilisin-like,c_41_1
+b.55.1,77,13,6105 / 9567,0.6381,0.1226,PH domain-like,b_55_1
+d.106.1,9,4,650 / 1017,0.6391,0.1605,SCP-like,d_106_1
+c.23.10,13,9,1913 / 2992,0.6394,0.1676,SGNH hydrolase,c_23_10
+d.1.1,5,3,367 / 571,0.6427,0.1872,Microbial ribonucleases,d_1_1
+b.33.1,14,3,1244 / 1935,0.6429,0.1888,ISP domain,b_33_1
+b.34.11,5,4,285 / 441,0.6463,0.1203,Prokaryotic SH3-related domain,b_34_11
+c.15.1,8,5,550 / 851,0.6463,0.1555,BRCT domain,c_15_1
+d.139.1,8,1,870 / 1343,0.6478,0.1534,PurM C-terminal domain-like,d_139_1
+c.18.1,5,4,624 / 963,0.648,0.1278,Uracil-DNA glycosylase-like,c_18_1
+b.34.1,6,3,249 / 383,0.6501,0.1292,C-terminal domain of transcriptional repressors,b_34_1
+b.1.1,105,4,7000 / 10760,0.6506,0.1516,Immunoglobulin,b_1_1
+a.128.1,11,5,2212 / 3392,0.6521,0.1289,Terpenoid synthases,a_128_1
+d.115.1,5,2,677 / 1035,0.6541,0.186,YrdC/RibB,d_115_1
+d.63.1,5,2,649 / 992,0.6542,0.173,CYTH-like phosphatases,d_63_1
+f.21.2,5,2,490 / 745,0.6577,0.1254,Fumarate reductase respiratory complex transmembrane subunits,f_21_2
+b.40.6,12,3,637 / 967,0.6587,0.2024,MOP-like,b_40_6
+b.46.1,5,2,379 / 575,0.6591,0.1751,FMT C-terminal domain-like,b_46_1
+c.46.1,21,4,1894 / 2870,0.6599,0.1929,Rhodanese/Cell cycle control phosphatase,c_46_1
+d.42.1,8,2,522 / 791,0.6599,0.1973,POZ domain,d_42_1
+b.3.1,8,3,562 / 851,0.6604,0.1516,Starch-binding domain-like,b_3_1
+d.38.1,51,8,4661 / 7041,0.662,0.1348,Thioesterase/thiol ester dehydrase-isomerase,d_38_1
+a.28.1,8,3,455 / 687,0.6623,0.1823,ACP-like,a_28_1
+b.67.2,8,5,1746 / 2636,0.6624,0.1451,Arabinanase/levansucrase/invertase,b_67_2
+a.5.2,30,4,1129 / 1703,0.6629,0.2009,UBA-like,a_5_2
+a.80.1,13,2,1047 / 1578,0.6635,0.1276,post-AAA+ oligomerization domain-like,a_80_1
+d.43.1,5,1,393 / 590,0.6661,0.266,"Elongation factor Ts (EF-Ts), dimerisation domain",d_43_1
+b.1.4,11,1,772 / 1158,0.6667,0.135,beta-Galactosidase/glucuronidase domain,b_1_4
+a.55.1,5,2,275 / 411,0.6691,0.2789,IHF-like DNA-binding proteins,a_55_1
+a.24.9,12,2,1076 / 1608,0.6692,0.1245,alpha-catenin/vinculin-like,a_24_9
+d.79.2,6,1,604 / 901,0.6704,0.2098,Tubulin C-terminal domain-like,d_79_2
+c.72.1,21,5,4425 / 6592,0.6713,0.1748,Ribokinase-like,c_72_1
+d.58.11,8,3,417 / 621,0.6715,0.1665,EF-G C-terminal domain-like,d_58_11
+b.47.1,41,4,6084 / 9031,0.6737,0.207,Trypsin-like serine proteases,b_47_1
+a.74.1,23,3,1954 / 2898,0.6743,0.133,Cyclin-like,a_74_1
+b.68.1,11,2,3049 / 4514,0.6755,0.1503,Sialidases,b_68_1
+d.113.1,30,7,3221 / 4768,0.6755,0.1726,Nudix,d_113_1
+d.185.1,21,2,3074 / 4550,0.6756,0.1205,LuxS/MPP-like metallohydrolase,d_185_1
+d.79.3,9,3,644 / 953,0.6758,0.1807,L30e-like,d_79_3
+b.62.1,6,4,595 / 880,0.6761,0.1882,Cyclophilin-like,b_62_1
+b.38.1,17,6,829 / 1222,0.6784,0.1784,Sm-like ribonucleoproteins,b_38_1
+b.85.4,9,1,887 / 1305,0.6797,0.2429,dUTPase-like,b_85_4
+a.77.1,17,4,1187 / 1745,0.6802,0.1354,DEATH domain,a_77_1
+c.74.1,6,2,884 / 1299,0.6805,0.1707,AraD/HMP-PK domain-like,c_74_1
+d.58.32,5,4,950 / 1396,0.6805,0.1142,"FAD-linked oxidases, C-terminal domain",d_58_32
+b.7.1,20,2,1813 / 2660,0.6816,0.1977,"C2 domain (Calcium/lipid-binding domain, CaLB)",b_7_1
+d.110.6,6,3,602 / 883,0.6818,0.1306,Sensory domain-like,d_110_6
+d.77.1,6,2,581 / 852,0.6819,0.1898,RL5-like,d_77_1
+d.15.3,10,4,522 / 764,0.6832,0.2039,MoaD/ThiS,d_15_3
+b.26.1,16,4,1360 / 1990,0.6834,0.1595,SMAD/FHA domain,b_26_1
+d.15.2,12,2,746 / 1089,0.685,0.1375,CAD & PB1 domains,d_15_2
+d.58.18,31,14,1699 / 2480,0.6851,0.1312,ACT-like,d_58_18
+c.50.1,8,2,1001 / 1460,0.6856,0.1626,Macro domain-like,c_50_1
+c.1.2,23,6,3762 / 5485,0.6859,0.1535,Ribulose-phoshate binding barrel,c_1_2
+c.73.1,9,3,1674 / 2438,0.6866,0.2103,Carbamate kinase-like,c_73_1
+c.67.1,63,9,17140 / 24866,0.6893,0.1448,PLP-dependent transferases,c_67_1
+d.50.1,16,3,1004 / 1453,0.691,0.2236,dsRNA-binding domain-like,d_50_1
+d.118.1,8,1,930 / 1340,0.694,0.2181,N-acetylmuramoyl-L-alanine amidase-like,d_118_1
+a.121.1,34,1,2831 / 4074,0.6949,0.1089,"Tetracyclin repressor-like, C-terminal domain",a_121_1
+d.58.19,8,1,672 / 966,0.6957,0.1502,Bacterial exopeptidase dimerisation domain,d_58_19
+b.34.10,6,1,420 / 603,0.6965,0.2911,Cap-Gly domain,b_34_10
+d.129.1,6,2,407 / 583,0.6981,0.2291,TATA-box binding protein-like,d_129_1
+d.20.1,21,4,2101 / 3007,0.6987,0.2103,UBC-like,d_20_1
+d.110.4,7,4,672 / 959,0.7007,0.1027,SNARE-like,d_110_4
+b.1.6,7,2,548 / 781,0.7017,0.1548,Cadherin-like,b_1_6
+c.23.12,11,3,1230 / 1749,0.7033,0.1605,Formate/glycerate dehydrogenase catalytic domain-like,c_23_12
+a.64.1,6,4,326 / 462,0.7056,0.1661,Saposin,a_64_1
+b.82.3,16,3,1558 / 2207,0.7059,0.1748,cAMP-binding domain-like,b_82_3
+c.79.1,14,1,3598 / 5093,0.7065,0.1999,Tryptophan synthase beta subunit-like PLP-dependent enzymes,c_79_1
+d.110.3,12,7,974 / 1377,0.7073,0.1487,PYP-like sensor domain (PAS domain),d_110_3
+a.47.2,5,1,429 / 606,0.7079,0.1169,t-snare proteins,a_47_2
+b.40.3,5,3,505 / 713,0.7083,0.1634,TIMP-like,b_40_3
+c.51.4,7,3,941 / 1325,0.7102,0.1967,ITPase-like,c_51_4
+b.24.1,6,1,427 / 601,0.7105,0.1751,"Hyaluronate lyase-like, C-terminal domain",b_24_1
+a.140.2,6,1,197 / 277,0.7112,0.2213,SAP domain,a_140_2
+d.15.1,56,8,3694 / 5193,0.7113,0.144,Ubiquitin-like,d_15_1
+d.93.1,23,1,1787 / 2503,0.7139,0.2487,SH2 domain,d_93_1
+b.1.14,6,1,406 / 568,0.7148,0.1806,Invasin/intimin cell-adhesion fragments,b_1_14
+b.35.1,19,2,2234 / 3113,0.7176,0.2139,GroES-like,b_35_1
+d.17.4,57,30,5764 / 8019,0.7188,0.1142,NTF2-like,d_17_4
+c.24.1,5,3,554 / 770,0.7195,0.2403,Methylglyoxal synthase-like,c_24_1
+b.34.2,35,1,1830 / 2538,0.721,0.2478,SH3-domain,b_34_2
+a.156.1,6,3,414 / 573,0.7225,0.2451,S13-like H2TH domain,a_156_1
+c.1.15,11,7,2518 / 3485,0.7225,0.136,Xylose isomerase-like,c_1_15
+d.58.26,11,7,1253 / 1732,0.7234,0.1546,"GHMP Kinase, C-terminal domain",d_58_26
+b.44.1,6,1,417 / 576,0.724,0.1785,EF-Tu/eEF-1alpha/eIF2-gamma C-terminal domain,b_44_1
+e.23.1,6,1,2325 / 3195,0.7277,0.2111,Acetyl-CoA synthetase-like,e_23_1
+d.51.1,24,1,1484 / 2039,0.7278,0.2038,Eukaryotic type KH-domain (KH-domain type I),d_51_1
+b.36.1,57,6,4194 / 5758,0.7284,0.2284,PDZ domain-like,b_36_1
+c.51.1,12,2,1063 / 1452,0.7321,0.178,Class II aaRS ABD-related,c_51_1
+d.58.5,10,5,692 / 945,0.7323,0.1615,GlnB-like,d_58_5
+d.134.1,8,1,950 / 1291,0.7359,0.1898,Nitrite and sulphite reductase 4Fe-4S domain-like,d_134_1
+c.62.1,13,5,1957 / 2658,0.7363,0.145,vWA-like,c_62_1
+d.90.1,10,2,1567 / 2128,0.7364,0.2048,FMN-dependent nitroreductase-like,d_90_1
+c.72.2,7,2,1215 / 1643,0.7395,0.214,"MurD-like peptide ligases, catalytic domain",c_72_2
+c.93.1,16,1,3861 / 5204,0.7419,0.1372,Periplasmic binding protein-like I,c_93_1
+c.23.5,21,8,2739 / 3669,0.7465,0.1611,Flavoproteins,c_23_5
+d.58.10,7,2,569 / 762,0.7467,0.2025,Acylphosphatase/BLUF domain-like,d_58_10
+d.162.1,16,2,2277 / 3047,0.7473,0.2206,LDH C-terminal domain-like,d_162_1
+a.24.13,5,1,306 / 409,0.7482,0.2204,Domain of the SRP/SRP receptor G-proteins,a_24_13
+c.1.11,14,2,2637 / 3509,0.7515,0.1887,Enolase C-terminal domain-like,c_1_11
+c.48.1,6,3,678 / 901,0.7525,0.179,TK C-terminal domain-like,c_48_1
+c.25.1,13,5,1443 / 1914,0.7539,0.2014,"Ferredoxin reductase-like, C-terminal NADP-linked domain",c_25_1
+b.22.1,14,1,1471 / 1947,0.7555,0.1875,TNF-like,b_22_1
+a.213.1,7,4,847 / 1118,0.7576,0.1252,DinB/YfiT-like putative metalloenzymes,a_213_1
+b.49.3,6,1,390 / 514,0.7588,0.2387,Aminopeptidase/glucanase lid domain,b_49_3
+b.86.1,5,2,647 / 852,0.7594,0.1712,Hedgehog/intein (Hint) domain,b_86_1
+c.82.1,10,2,3531 / 4647,0.7598,0.2176,ALDH-like,c_82_1
+d.58.7,80,5,5650 / 7432,0.7602,0.1978,"RNA-binding domain, RBD",d_58_7
+a.45.1,29,2,2941 / 3857,0.7625,0.168,GST C-terminal domain-like,a_45_1
+b.84.1,8,1,543 / 710,0.7648,0.2501,Single hybrid motif,b_84_1
+a.91.1,6,1,721 / 942,0.7654,0.1754,"Regulator of G-protein signaling, RGS",a_91_1
+d.79.1,6,2,594 / 774,0.7674,0.1788,YjgF-like,d_79_1
+c.57.1,8,2,964 / 1254,0.7687,0.2273,Molybdenum cofactor biosynthesis proteins,c_57_1
+c.90.1,7,1,1278 / 1662,0.769,0.2054,Tetrapyrrole methylase,c_90_1
+c.33.1,6,1,942 / 1223,0.7702,0.1979,Isochorismatase-like hydrolases,c_33_1
+a.238.1,6,4,1081 / 1403,0.7705,0.1067,BAR/IMD domain-like,a_238_1
+c.71.1,14,2,2009 / 2607,0.7706,0.2267,Dihydrofolate reductase-like,c_71_1
+a.24.16,5,4,501 / 650,0.7708,0.1148,Nucleotidyltransferase substrate binding subunit/domain,a_24_16
+b.1.11,6,2,567 / 735,0.7714,0.1713,PapD-like,b_1_11
+b.42.4,7,2,1036 / 1341,0.7726,0.213,STI-like,b_42_4
+a.1.1,37,4,4127 / 5334,0.7737,0.1536,Globin-like,a_1_1
+d.177.1,6,1,1113 / 1433,0.7767,0.2375,FAH,d_177_1
+a.73.1,5,1,535 / 688,0.7776,0.1338,"Retrovirus capsid protein, N-terminal core domain",a_73_1
+f.3.1,6,1,228 / 293,0.7782,0.123,Light-harvesting complex subunits,f_3_1
+a.21.1,9,1,591 / 759,0.7787,0.2293,HMG-box,a_21_1
+b.1.2,97,1,7736 / 9925,0.7794,0.1663,Fibronectin type III,b_1_2
+a.102.3,6,2,1678 / 2146,0.7819,0.1654,Chondroitin AC/alginate lyase,a_102_3
+c.49.1,5,2,545 / 697,0.7819,0.2815,PK C-terminal domain-like,c_49_1
+c.56.2,11,1,2257 / 2886,0.7821,0.1886,Purine and uridine phosphorylases,c_56_2
+d.31.1,5,1,370 / 473,0.7822,0.1275,Cdc48 domain 2-like,d_31_1
+d.9.1,14,1,764 / 974,0.7844,0.2521,Interleukin 8-like chemokines,d_9_1
+b.69.4,14,2,3623 / 4604,0.7869,0.1828,WD40 repeat-like,b_69_4
+d.141.1,6,1,397 / 504,0.7877,0.1978,Ribosomal protein L6,d_141_1
+b.72.1,6,1,175 / 222,0.7883,0.2731,WW domain,b_72_1
+d.58.48,6,2,531 / 673,0.789,0.2071,MTH1187/YkoF-like,d_58_48
+d.54.1,16,1,1592 / 2010,0.792,0.1948,Enolase N-terminal domain-like,d_54_1
+c.1.6,8,2,1533 / 1929,0.7947,0.1845,PLP-binding barrel,c_1_6
+d.189.1,5,1,515 / 648,0.7948,0.2016,PX domain,d_189_1
+c.1.7,8,1,2008 / 2524,0.7956,0.2569,NAD(P)-linked oxidoreductase,c_1_7
+c.23.6,5,1,625 / 784,0.7972,0.1906,Cobalamin (vitamin B12)-binding domain,c_23_6
+a.126.1,6,1,814 / 1021,0.7973,0.1976,Serum albumin-like,a_126_1
+d.131.1,22,2,2159 / 2707,0.7976,0.1319,DNA clamp,d_131_1
+b.1.10,5,3,545 / 681,0.8003,0.143,Clathrin adaptor appendage domain,b_1_10
+d.26.3,7,1,415 / 518,0.8012,0.2452,Chitinase insertion domain,d_26_3
+c.1.16,7,4,1833 / 2286,0.8018,0.1816,Bacterial luciferase-like,c_1_16
+c.59.1,7,2,780 / 972,0.8025,0.182,"MurD-like peptide ligases, peptide-binding domain",c_59_1
+a.29.3,9,2,1226 / 1524,0.8045,0.1818,Acyl-CoA dehydrogenase C-terminal domain-like,a_29_3
+b.42.1,9,2,1023 / 1271,0.8049,0.2136,Cytokine,b_42_1
+b.34.6,5,3,409 / 507,0.8067,0.1679,Cell growth inhibitor/plasmid maintenance toxic component,b_34_6
+e.22.1,7,2,2114 / 2610,0.81,0.2143,Dehydroquinate synthase-like,e_22_1
+a.7.1,11,1,1034 / 1276,0.8103,0.162,Spectrin repeat,a_7_1
+b.42.2,16,3,1798 / 2217,0.811,0.1681,Ricin B-like lectins,b_42_2
+d.41.1,6,1,673 / 828,0.8128,0.3387,CO dehydrogenase molybdoprotein N-domain-like,d_41_1
+a.7.3,5,1,587 / 722,0.813,0.2565,Succinate dehydrogenase/fumarate reductase flavoprotein C-terminal domain,a_7_3
+d.58.29,5,2,792 / 972,0.8148,0.1763,Nucleotide cyclase,d_58_29
+a.132.1,13,4,2252 / 2762,0.8154,0.1406,Heme oxygenase-like,a_132_1
+d.250.1,5,2,1027 / 1257,0.817,0.2162,Folate-binding domain,d_250_1
+b.64.1,5,1,578 / 707,0.8175,0.2328,Mannose 6-phosphate receptor domain,b_64_1
+a.87.1,8,1,1365 / 1661,0.8218,0.2238,DBL homology domain (DH-domain),a_87_1
+b.68.6,5,3,1283 / 1561,0.8219,0.1709,Calcium-dependent phosphotriesterase,b_68_6
+d.120.1,5,2,374 / 454,0.8238,0.2664,Cytochrome b5-like heme/steroid binding domain,d_120_1
+a.104.1,17,1,5772 / 7006,0.8239,0.2048,Cytochrome P450,a_104_1
+c.114.1,8,2,735 / 892,0.824,0.1835,DsrEFH-like,c_114_1
+f.13.1,5,2,1032 / 1251,0.8249,0.2185,Family A G protein-coupled receptor-like,f_13_1
+b.84.4,6,2,286 / 346,0.8266,0.2233,Ribosomal L27 protein-like,b_84_4
+c.129.1,6,2,893 / 1080,0.8269,0.2313,MCP/YpsA-like,c_129_1
+d.37.1,24,1,2634 / 3182,0.8278,0.1955,CBS-domain pair,d_37_1
+c.23.1,30,7,3298 / 3974,0.8299,0.2025,CheY-like,c_23_1
+d.287.1,5,2,805 / 969,0.8308,0.1957,DNA methylase specificity domain,d_287_1
+b.1.5,8,1,705 / 848,0.8314,0.1779,"Transglutaminase, two C-terminal domains",b_1_5
+b.69.2,5,3,1414 / 1700,0.8318,0.1833,YVTN repeat-like/Quinoprotein amine dehydrogenase,b_69_2
+b.23.1,6,1,558 / 670,0.8328,0.2468,"Spermadhesin, CUB domain",b_23_1
+d.127.1,7,1,1455 / 1741,0.8357,0.2511,Creatinase/aminopeptidase,d_127_1
+d.124.1,7,1,1191 / 1425,0.8358,0.2951,Ribonuclease Rh-like,d_124_1
+d.227.1,9,2,1090 / 1301,0.8378,0.1731,OsmC-like,d_227_1
+a.123.1,17,1,3434 / 4097,0.8382,0.2393,Nuclear receptor ligand-binding domain,a_123_1
+a.39.2,5,1,513 / 608,0.8438,0.154,Insect pheromone/odorant-binding proteins,a_39_2
+d.15.6,9,1,836 / 982,0.8513,0.265,"Superantigen toxins, C-terminal domain",d_15_6
+d.161.1,6,1,2240 / 2623,0.854,0.2504,ADC synthase,d_161_1
+a.194.1,6,1,284 / 332,0.8554,0.165,L27 domain,a_194_1
+a.159.2,6,1,343 / 400,0.8575,0.2396,FF domain,a_159_2
+d.101.1,12,1,959 / 1116,0.8593,0.1786,Ribonuclease PH domain 2-like,d_101_1
+d.240.1,5,1,469 / 544,0.8621,0.1552,"Lesion bypass DNA polymerase (Y-family), little finger domain",d_240_1
+d.167.1,5,1,738 / 855,0.8632,0.3598,Peptide deformylase,d_167_1
+d.190.1,12,3,1552 / 1787,0.8685,0.1854,Chorismate lyase-like,d_190_1
+e.6.1,10,2,2093 / 2408,0.8692,0.2508,Acyl-CoA dehydrogenase NM domain-like,e_6_1
+c.65.1,6,1,1029 / 1175,0.8757,0.2332,Formyltransferase,c_65_1
+d.58.17,12,1,751 / 856,0.8773,0.2481,"HMA, heavy metal-associated domain",d_58_17
+a.79.1,5,3,601 / 683,0.8799,0.2097,NusB-like,a_79_1
+b.44.2,5,1,385 / 432,0.8912,0.2316,Aminomethyltransferase beta-barrel domain,b_44_2
+a.29.2,5,1,529 / 593,0.8921,0.3086,Bromodomain,a_29_2
+e.1.1,6,1,2088 / 2325,0.8981,0.271,Serpins,e_1_1
+b.66.1,5,1,884 / 984,0.8984,0.2549,Hemopexin-like domain,b_66_1
+c.28.1,5,1,870 / 961,0.9053,0.2499,"Cryptochrome/photolyase, N-terminal domain",c_28_1
+b.30.2,5,1,1971 / 2177,0.9054,0.2855,Amine oxidase catalytic domain,b_30_2
+d.165.1,10,2,2334 / 2562,0.911,0.2816,Ribosome inactivating proteins (RIP),d_165_1
+b.113.1,6,1,701 / 766,0.9151,0.277,N-terminal domain of MutM-like DNA repair proteins,b_113_1
+a.24.3,7,2,808 / 873,0.9255,0.2342,Cytochromes,a_24_3
+b.42.5,5,2,566 / 593,0.9545,0.1818,Actin-crosslinking proteins,b_42_5
+d.87.2,5,1,531 / 556,0.955,0.1932,CO dehydrogenase flavoprotein C-terminal domain-like,d_87_2
