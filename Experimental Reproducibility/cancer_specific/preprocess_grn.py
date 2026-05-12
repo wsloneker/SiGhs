@@ -227,13 +227,11 @@ def get_feature_data(dataset_name):
 if __name__ == '__main__':
     set_seed(42)
     edge_tys = ['GRNBoost2', 'GENIE3']
-    edge_amts = [500, 750, 1000, 1250, 1500, 1750, 2000]
+    edge_amts = [50, 100, 150, 200, 250, 300, 400, 500, 600, 750]
     edge_pers = [0.97, 0.98, 0.99]
-    ks = [500]
-    ks = [300]
-    ks = [125]
-    scale_modes = ['standardization', 'normalization']
-    # scale_modes = ['standardization']
+    ks = [126]
+    # scale_modes = ['standardization', 'normalization']
+    scale_modes = ['standardization']
     dataset_nms = ['BRCA']
     for dataset_nm in dataset_nms:
         Cancer, Healthy = get_feature_data(dataset_nm)
