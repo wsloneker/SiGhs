@@ -192,10 +192,11 @@ compart_models = ['MaximumEntropy', 'LRA', 'ChungLu', 'Stubmatching', 'Curveball
 compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching']
 exp_typ_dct = dict()
 
-num_sims = 100
-folder1 = 'scratch/real_world/'
+folder1 = ''
 weighted = False
 return_graphs = False
+if int(sys.argv[1]) == 0:
+    return_graphs = True
 ty = 'bokeh'
 df = []
 runs = 1
@@ -208,22 +209,6 @@ st = set()
 metric = metrics[int(sys.argv[1])]
 metric_calc = get_met_calc(metric)
 name = 'CancerGeneSpecific'
-samples = ['BRCA']
-# df = pd.read_csv('NormLap/cancer/denseDataOnlyDownload.tsv', sep='\t')
-# sites = df['_primary_site'].unique()
-# dataset_nms = ['BRCA']
-# for site in sites:
-#     if site != 'Brain':
-#         curr = df[df['_primary_site'] == site]
-#         cancer = curr[curr['_sample_type'] == 'Primary Tumor']
-#         healthy = curr[curr['_sample_type'] == 'Normal Tissue']
-#         cs = cancer.shape[0]
-#         hs = healthy.shape[0]
-#         if cs >= 100 and hs >= 100:
-#             print(f'{site}: # Cancer -- {cs}, # Healthy -- {hs}')
-#             samples.append(site)
-# basics = [f'Healthy1GRNBoost2', f'Healthy2GRNBoost2', f'Cancer1GRNBoost2', f'Cancer2GRNBoost2',
-#         f'Healthy1GENIE3', f'Healthy2GENIE3', f'Cancer1GENIE3', f'Cancer2GENIE3']
 basics = ['Healthy1', 'Healthy2', 'Cancer1', 'Cancer2']
 def get_exp_info(data1):
     info1 = data1.split('_')
@@ -245,30 +230,29 @@ def get_exp_info(data1):
         hc1 = 'Cancer2'
     return k1, per1, norm1, grn1, hc1, xty1
 edge_tys = ['GRNBoost2', 'GENIE3']
-ks = [500]
-ks = [300]
-ks = [125]
-ks = [126]
+exp_types = ['top', 'random']
+sample = 'BRCA'
+ks = [275]
 scale_modes = ['standardization']
-exp_types = ['Random', 'FeatSelect']
-edge_amts = [0.97, 0.98, 0.99]
-print(ks, edge_amts)
-for sample in samples:
-    for k in ks:
-        for edge in edge_amts:
-            for norm in scale_modes:
-                for edge_ty in edge_tys:
-                    for exp_ty in exp_types:
-                        to_add = f'{edge_ty}_k{k}_per{edge}_{norm}_{exp_ty}'
-                        if norm == 'normalization' and edge_ty == 'GENIE3':
-                            continue
-                        else:
-                            exp_typ_dct[f'{sample}{to_add}'] = []
-                            for basic in basics:
-                                exp_typ_dct[f'{sample}{to_add}'].append(f'{sample}{basic}{to_add}')
+splits = [0.35]
+edge_handles = ['amt']
+edge_amts = [775]
+exp_typ_dct = dict()
+for idx in range(0, len(ks)):
+    k = ks[idx]
+    norm = scale_modes[idx]
+    split = splits[idx]
+    edge_handle = edge_handles[idx]
+    edge_amt = edge_amts[idx]
+    for exp_ty in exp_types:
+        for edge_ty in edge_tys:
+            to_add = f'{edge_ty}_k{k}_{edge_handle}{edge_amt}_{norm}_{exp_ty}'
+            exp_typ_dct[f'{sample}{to_add}'] = []
+            to_add1 = f'{edge_ty}_k{k}_{edge_handle}{edge_amt}_{norm}_{exp_ty}'
+            for basic in basics:
+                exp_typ_dct[f'{sample}{to_add}'].append(f'{sample}{basic}{to_add1}')
 keys = list(exp_typ_dct.keys())
 print(keys)
-# print(exp_typ_dct)
 denom = 0
 for key in keys:
     labels = exp_typ_dct[key]
@@ -278,6 +262,8 @@ for key in keys:
     denom += 3 * s
 ct = 0
 print(f'{denom} experiments')
+print(os.cpu_count())
+num_sims  = 100
 for key in keys:
     labels = exp_typ_dct[key]
     with open(f"NormLap/cancer_specific/gene2num{key}.pkl", "rb") as f:
@@ -290,11 +276,11 @@ for key in keys:
             g1, g2 = get_data(data1, data2, nn)
             for compart_model in compart_models:
                 if (data1, data2, compart_model) not in st:
-                    if metric == 'NPD' and compart_model == 'Stubmatching':
+                    if metric == 'NPD' and compart_model == 'Stubmatching' and num_sims == 100:
                         visualizaton(g1, g2, name, data1, data2)
                     start = time.time()
                     nds = SiGhs(g1, g2, aligned_nodes=True, compart_model=compart_model, 
-                        metric_calculation=metric_calc, sim=num_sims, file_name=folder1, ty=ty, 
+                        metric_calculation=metric_calc, sim=num_sims, file_name=f'{name}{data1}vs{data2}{compart_model}', ty=ty, 
                         weight1=weighted, weight2=weighted, return_graphs=return_graphs
                     )
                     res = nds.results()
@@ -317,87 +303,10 @@ for key in keys:
                     print(f'{ct * 100 / denom}% Done')
 cols = ['P-Value', 'Difference', 'Num Nodes 1', 'Num Nodes 2', 'Num Edges 1', 'Num Edges 2', 
         'Runtime (seconds)', 'Density 1', 'Density 2', 'Compartment Model', 'Metric', 'GRN 1',
-        'GRN 2', 'Experiment', 'K 1', 'Percentile 1', 'Normalization 1', 'GRN Reconstruction 1',
-        'Healthy or Cancerous Dataset 1', 'K 2', 'Percentile 2', 'Normalization 2', 'GRN Reconstruction 2',
+        'GRN 2', 'Experiment', 'K 1', f'{edge_handle} 1', 'Normalization 1', 'GRN Reconstruction 1',
+        'Healthy or Cancerous Dataset 1', 'K 2', f'{edge_handle} 2', 'Normalization 2', 'GRN Reconstruction 2',
         'Healthy or Cancerous Dataset 2', 'Feature Selection 1', 'Feature Selection 2'
         ]
 df1 = pd.DataFrame(df1, columns=cols)
 df1['Runtime (minutes)'] = df1['Runtime (seconds)'] / 60
-df1.to_csv(f'CancerSpecific{metric}Percentile.csv', index=False)
-
-edge_amts = [500, 750, 1000, 1250, 1500, 1750, 2000]
-edge_amts = [50, 100, 150, 200, 250, 300, 400, 500, 600, 750]
-print(ks, edge_amts)
-for sample in samples:
-    for k in ks:
-        for edge in edge_amts:
-            for norm in scale_modes:
-                for edge_ty in edge_tys:
-                        for exp_type in exp_types:
-                            if norm == 'normalization' and edge_ty == 'GENIE3':
-                                continue
-                            else:
-                                to_add = f'{edge_ty}_k{k}_amt{edge}_{norm}_{exp_type}'
-                                exp_typ_dct[f'{sample}{to_add}'] = []
-                                for basic in basics:
-                                    exp_typ_dct[f'{sample}{to_add}'].append(f'{sample}{basic}{to_add}')
-keys = list(exp_typ_dct.keys())
-print(keys)
-# print(exp_typ_dct)
-denom = 0
-for key in keys:
-    labels = exp_typ_dct[key]
-    s = 0
-    for i in range(0, len(labels) + 1):
-        s += i
-    denom += 3 * s
-ct = 0
-print(f'{denom} experiments')
-df1 = []
-for key in keys:
-    labels = exp_typ_dct[key]
-    with open(f"NormLap/cancer_specific/gene2num{key}.pkl", "rb") as f:
-        dt = pkl.load(f)
-    nn = len(dt.keys())
-    for data1 in labels:
-        k1, per1, norm1, grn1, hc1, xty1 = get_exp_info(data1)
-        for data2 in labels:
-            k2, per2, norm2, grn2, hc2, xty2 = get_exp_info(data2)
-            g1, g2 = get_data(data1, data2, nn)
-            for compart_model in compart_models:
-                if (data1, data2, compart_model) not in st:
-                    if metric == 'NPD' and compart_model == 'Stubmatching':
-                        visualizaton(g1, g2, name, data1, data2)
-                    start = time.time()
-                    nds = SiGhs(g1, g2, aligned_nodes=True, compart_model=compart_model, 
-                        metric_calculation=metric_calc, sim=num_sims, file_name=folder1, ty=ty, 
-                        weight1=weighted, weight2=weighted, return_graphs=return_graphs
-                    )
-                    res = nds.results()
-                    end = time.time()
-                    p_val = res[0]
-                    diff = res[1]
-                    nn1 = g1.number_of_nodes()
-                    ne1 = g1.number_of_edges()
-                    nn2 = g2.number_of_nodes()
-                    ne2 = g2.number_of_edges()
-                    den1 = nx.density(g1)
-                    den2 = nx.density(g2)
-                    
-                    df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data1, data2, key, k1, per1, norm1, grn1, hc1, k2, per2, norm2, grn2, hc2, xty1, xty2])
-                    if data1 != data2:
-                        df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, den1, den2, compart_model, metric, data2, data1, key, k2, per2, norm2, grn2, hc2, k1, per1, norm1, grn1, hc1, xty2, xty1])
-                    st.add((data1, data2, compart_model))
-                    st.add((data2, data1, compart_model))
-                    print(df)
-                    ct += 1
-                    print(f'{ct * 100 / denom}% Done')
-cols = ['P-Value', 'Difference', 'Num Nodes 1', 'Num Nodes 2', 'Num Edges 1', 'Num Edges 2', 
-        'Runtime (seconds)', 'Density 1', 'Density 2', 'Compartment Model', 'Metric', 'GRN 1',
-        'GRN 2', 'Experiment', 'K 1', 'Amt 1', 'Normalization 1', 'GRN Reconstruction 1',
-        'Healthy or Cancerous Dataset 1', 'K 2', 'Amt 2', 'Normalization 2', 'GRN Reconstruction 2',
-        'Healthy or Cancerous Dataset 2', 'Feature Selection 1', 'Feature Selection 2'
-        ]
-df1 = pd.DataFrame(df1, columns=cols)
-df1['Runtime (minutes)'] = df1['Runtime (seconds)'] / 60
-df1.to_csv(f'CancerSpecific{metric}EdgeAmt.csv', index=False)
+df1.to_csv(f'CancerSpecific{metric}{num_sims}Sims.csv', index=False)
