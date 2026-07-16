@@ -210,39 +210,34 @@ metric = metrics[int(sys.argv[1])]
 metric_calc = get_met_calc(metric)
 name = 'Fly'
 def get_exp_info(data1):
-    info1 = data1.split('_')
-    k1 = info1[1]
-    per1 = info1[2]
-    norm1 = info1[3]
-    xty1 = info1[4]
-    hc1 = info1[0]
-    if 'GENIE3' in data1:
-        grn1 = 'GENIE3'
+    k1 = 500
+    per1 = 1500
+    norm1 = 'n/a'
+    if 'random' in data1:
+        xty1 = 'random'
     else:
-        grn1 = 'GRNBoost2'
+        xty1 = 'top'
+    basics = ['female_5', 'female_30', 'female_50', 'female_70', 'male_5', 'male_30', 'male_50', 'male_70']
+    curr = data1.split('_')
+    hc1 = f'{curr[0]}{curr[1][0]}'
+    grn1 = 'GRNBoost2'
     return k1, per1, norm1, grn1, hc1, xty1
 
 exp_typ_dct = dict()
 folder = 'NormLap/fly/'
 basics = ['female_5', 'female_30', 'female_50', 'female_70', 'male_5', 'male_30', 'male_50', 'male_70']
-ks = [500]
+k = 500
 selections = ['top', 'random']
-scale_modes = ['']
-edge_tys = ['GRNBoost2']
-edge_handles = ['amt']
-edge_amts = [1500]
+scale_modes = ''
+edge_tys = 'GRNBoost2'
+edge_handle = 'amt'
+edge_amt = 1500
 seed = 777
 for selection in selections:
-    for k in ks:
-        for scale_mode in scale_modes:
-            for edge_ty in edge_tys:
-                for idx in range(0, len(edge_handles)):
-                    edge_handle = edge_handles[idx]
-                    edge_amt = edge_amts[idx]
-                    key = f'{edge_ty}_k{k}_{edge_handle}{edge_amt}_{scale_mode}_{selection}'
-                    exp_typ_dct[key] = []
-                    for basic in basics:
-                        exp_typ_dct[key].append(f'{basic}{key}')
+    key = f'{edge_ty}_k{k}_{edge_handle}{edge_amt}_{scale_mode}_{selection}'
+    exp_typ_dct[key] = []
+    for basic in basics:
+        exp_typ_dct[key].append(f'{basic}{key}')
 keys = list(exp_typ_dct.keys())
 print(keys)
 denom = 0
