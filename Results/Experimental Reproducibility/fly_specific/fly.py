@@ -209,6 +209,12 @@ st = set()
 metric = metrics[int(sys.argv[1])]
 metric_calc = get_met_calc(metric)
 name = 'Fly'
+def is_convertible_to_int(s):
+    try:
+        int(s)
+        return True
+    except ValueError:
+        return False
 def get_exp_info(data1):
     k1 = 500
     per1 = 1500
@@ -217,9 +223,13 @@ def get_exp_info(data1):
         xty1 = 'random'
     else:
         xty1 = 'top'
-    basics = ['female_5', 'female_30', 'female_50', 'female_70', 'male_5', 'male_30', 'male_50', 'male_70']
     curr = data1.split('_')
-    hc1 = f'{curr[0]}{curr[1][0]}'
+    nxt = curr[1][0:4]
+    num = ''
+    for n in nxt:
+        if is_convertible_to_int(n):
+            num += n
+    hc1 = f'{curr[0]}{num}'
     grn1 = 'GRNBoost2'
     return k1, per1, norm1, grn1, hc1, xty1
 
@@ -228,8 +238,8 @@ folder = 'NormLap/fly/'
 basics = ['female_5', 'female_30', 'female_50', 'female_70', 'male_5', 'male_30', 'male_50', 'male_70']
 k = 500
 selections = ['top', 'random']
-scale_modes = ''
-edge_tys = 'GRNBoost2'
+scale_mode = ''
+edge_ty = 'GRNBoost2'
 edge_handle = 'amt'
 edge_amt = 1500
 seed = 777
