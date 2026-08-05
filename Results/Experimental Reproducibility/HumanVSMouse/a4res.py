@@ -215,52 +215,6 @@ for selection in selections:
                     st.add((data2, data1, compart_model))
     
                     
-                
-k = 1300
-edge_handle = 'amt'
-edge_amt = 1875
-standard = 'standardization'
-graph_ty = 'WGCNA'
-for selection in selections:
-    with open(f'NormLap/archs4_exp/gene2num{graph_ty}_k{k}_{edge_handle}{edge_amt}_{selection}_{standard}.pkl', "rb") as f:
-        dt = pkl.load(f)
-    nn = len(list(dt.keys()))
-    labels = []
-    for spec in species:
-        labels.append(f'Feat1{spec}{graph_ty}_k{k}_{edge_handle}{edge_amt}_{selection}_{standard}')
-        labels.append(f'Feat2{spec}{graph_ty}_k{k}_{edge_handle}{edge_amt}_{selection}_{standard}')
-    for data1 in labels:
-        for data2 in labels:
-            g1, g2 = get_data(data1, data2, nn)
-            res1 = get_info(data1)
-            res2 = get_info(data2)
-            sh = shared_edges(g1, g2)
-            for compart_model in compart_models:
-                if (data1, data2, compart_model) not in st:
-                    if metric == 'NPD' and compart_model == 'Stubmatching':
-                        visualization(g1, g2, name, data1, data2)
-                    start = time.time()
-                    nds = SiGhs(g1, g2, aligned_nodes=True, compart_model=compart_model, 
-                        metric_calculation=metric_calc, sim=num_sims, file_name=f'{name}{data1}vs{data2}{compart_model}', ty=ty, 
-                        weight1=weighted, weight2=weighted, return_graphs=return_graphs
-                    )
-                    res = nds.results()
-                    end = time.time()
-                    p_val = res[0]
-                    diff = res[1]
-                    nn1 = g1.number_of_nodes()
-                    ne1 = g1.number_of_edges()
-                    nn2 = g2.number_of_nodes()
-                    ne2 = g2.number_of_edges()
-                    den1 = nx.density(g1)
-                    den2 = nx.density(g2)
-                    df1.append([p_val, diff, nn1, nn2, ne1, ne2, end - start, sh, den1, den2, compart_model, metric, data1, data2, graph_ty, selection, res1, res2])
-                    if data1 != data2:
-                        df1.append([p_val, diff, nn2, nn1, ne2, ne1, end - start, sh, den2, den1, compart_model, metric, data2, data1, graph_ty, selection, res2, res1])
-                    st.add((data1, data2, compart_model))
-                    st.add((data2, data1, compart_model))
-                    
-                
 cols = ['P-Value', 'Difference', 'Num Nodes 1', 'Num Nodes 2', 'Num Edges 1', 'Num Edges 2', 
         'Runtime (seconds)', 'Shared Edges %', 'Density 1', 'Density 2', 'Compartment Model', 
         'Metric', 'Data1', 'Data2', 'GRN Reconstruction', 'Gene Selection', 'Data 1 Category', 'Data 2 Category']
