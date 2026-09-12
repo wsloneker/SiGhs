@@ -101,21 +101,25 @@ def graph_drop(g, nums):
 def graph_perturb(g, nums, ty):
     ne = 0
     tne = g.number_of_edges()
-    while ne != tne:
-        if ty == 'Perturb':
-            graph = graph_perturb_perturb(g, nums)
-        elif ty == 'Add-Drop':
-            graph = graph_perturb_adddrop(g, nums)
-        else:
-            graph = graph_drop(g, nums)
-        ne = graph.number_of_edges()
+    if ty in ['Perturb', 'Add-Drop']:
+        while ne != tne:
+            if ty == 'Perturb':
+                graph = graph_perturb_perturb(g, nums)
+            elif ty == 'Add-Drop':
+                graph = graph_perturb_adddrop(g, nums)
+            else:
+                graph = g
+            ne = graph.number_of_edges()
+    else:
+        graph = graph_drop(g, nums)
     return graph
 def get_results(compart_model, metric_calc, runs, n, p, pty, metric, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
     set_seed(np.random.randint(0, 1000001))
     for run in range(1, runs + 1):
-        og_graph = nx.erdos_renyi_graph(n, p)
-        while nx.density(og_graph) > p + err or nx.density(og_graph) < p - err: 
-            og_graph = nx.erdos_renyi_graph(n, p)
+        g1 = nx.erdos_renyi_graph(n, p)
+        while nx.density(g1) > p + err or nx.density(g1) < p - err: 
+            g1 = nx.erdos_renyi_graph(n, p)
+        og_graph = g1
         df = []
         ct = og_graph.number_of_edges()
         ct1 = int(ct * 0.25)
@@ -250,7 +254,8 @@ for metric in metrics:
             for pty in tys:
                 for compart_model in compart_models:
                     print(compart_model, metric_calc)
-                    res = get_results(compart_model, metric_calc, runs, num_node, p, pty, metric, num_sims=num_sims, folder1=f'scratch/Aim2/ER{num_node}{p}', ty='bokeh', err=1e-7)
+                    res = get_results(compart_model, metric_calc, runs, num_node, p, pty, metric, 
+                                    num_sims=num_sims, folder1=f'scratch/Aim2/ER{num_node}{p}', ty='bokeh', err=1e-7)
                     df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
                     print(df)
                     df['Method'] = compart_model
