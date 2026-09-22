@@ -109,7 +109,6 @@ def get_data(num1, num2, nn):
     g2 = get_graph(subset2, nn) # convert edge index 2 to networkx graph
     return g1, g2
 compart_models = ['MaximumEntropy', 'LRA', 'ChungLu', 'Stubmatching', 'Curveball']
-compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching']
 exp_typ_dct = dict()
 
 folder1 = ''

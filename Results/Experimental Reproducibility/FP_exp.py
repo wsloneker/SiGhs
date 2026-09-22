@@ -219,39 +219,43 @@ def get_metric(metric):
     return metric_calc
     
 if sys.argv[2] == 'ER':
-compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching', 'LRA', 'Curveball']
-runs = 50
-df_lst = []
-num_nodes = [100, 200, 300]
-ps = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
-pos = int(sys.argv[1])
-metrics = [metrics[pos]]
-for metric in metrics:
-    metric_calc = get_metric(metric)
-    for n in num_nodes:
-        for p in ps:
-            for compart_model in compart_models:
-                print(compart_model, metric_calc)
-                res = get_er_results(compart_model, metric_calc, runs, metric, n, p, num_sims=num_sims, folder1=f'scratch/Aim2/ER', ty='bokeh', err=1e-7)
-                df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
-                print(df)
-                df['Method'] = compart_model
-                df['Metric'] = metric
-                df['Num Node Generation'] = n
-                df['P Edges'] = p
-                df_lst.append(df)
-    df = pd.concat(df_lst, axis=0)
-    df['Runtime (minutes)'] = df['Runtime (seconds)'] / 60
-    df['Metric + Method'] = df['Metric'] + ' + ' + df['Method']
-    df.to_csv(f'SimulationResultsFPRates_{metric}_ERGraph.csv', index=False)
+    compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching', 'LRA', 'Curveball']
+    runs = 50
+    df_lst = []
+    num_nodes = [100, 200, 300]
+    ps = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+    pos = int(sys.argv[1])
+    metrics = [metrics[pos]]
+    for metric in metrics:
+        metric_calc = get_metric(metric)
+        for n in num_nodes:
+            for p in ps:
+                for compart_model in compart_models:
+                    print(compart_model, metric_calc)
+                    res = get_er_results(compart_model, metric_calc, runs, metric, n, p, num_sims=num_sims, folder1=f'scratch/Aim2/ER', ty='bokeh', err=1e-7)
+                    df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
+                    print(df)
+                    df['Method'] = compart_model
+                    df['Metric'] = metric
+                    df['Num Node Generation'] = n
+                    df['P Edges'] = p
+                    df_lst.append(df)
+        df = pd.concat(df_lst, axis=0)
+        df['Runtime (minutes)'] = df['Runtime (seconds)'] / 60
+        df['Metric + Method'] = df['Metric'] + ' + ' + df['Method']
+        df.to_csv(f'SimulationResultsFPRates_{metric}_ERGraph.csv', index=False)
 else:
-    compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching']
+    compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching', 'LRA', 'Curveball']
     runs = 50
     df_lst = []
     tys = ['Perturb', 'Add-Drop']
     ns = [100, 400, 1200]
     kids = [3, 5, 10]
+    pos = int(sys.argv[1])
+    metrics = [metrics[pos]]
     for metric in metrics:
+        if metric == 'nlsd':
+            ns = [100, 400]
         metric_calc = get_metric(metric)
         for n in ns:
             for child in kids:

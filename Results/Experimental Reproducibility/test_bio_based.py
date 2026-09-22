@@ -135,33 +135,9 @@ def get_results(og_graph, compart_model, metric_calc, runs, num_node, pty, metri
             nx.draw(og_graph, node_size=2.5)
             plt.savefig(f'OG_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
             plt.clf()
-            # nx.draw(new1, node_size=2.5)
-            # plt.savefig(f'Drop0.05_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new2, node_size=2.5)
-            # plt.savefig(f'Drop0.1_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new3, node_size=2.5)
-            # plt.savefig(f'Drop0.15_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new4, node_size=2.5)
-            # plt.savefig(f'Drop0.2_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
             nx.draw(new5, node_size=2.5)
             plt.savefig(f'Drop0.25_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
             plt.clf()
-            # nx.draw(new6, node_size=2.5)
-            # plt.savefig(f'Drop0.3_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new7, node_size=2.5)
-            # plt.savefig(f'Drop0.35_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new8, node_size=2.5)
-            # plt.savefig(f'Drop0.4_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
-            # nx.draw(new9, node_size=2.5)
-            # plt.savefig(f'Drop0.45_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            # plt.clf()
             nx.draw(new10, node_size=2.5)
             plt.savefig(f'Drop0.5_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
             plt.clf()
@@ -182,74 +158,7 @@ def get_results(og_graph, compart_model, metric_calc, runs, num_node, pty, metri
         den2 = nx.density(g2)
         df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
         
-        # fn = f'5PerturbedRun{run}'
-        # g2 = new1
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        # fn = f'10PerturbedRun{run}'
-        # g2 = new2
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        # fn = f'15PerturbedRun{run}'
-        # g2 = new3
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        # fn = f'20PerturbedRun{run}'
-        # g2 = new4
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
+       
         fn = f'25PerturbedRun{run}'
         g2 = new5
         start = time.time()
@@ -267,73 +176,7 @@ def get_results(og_graph, compart_model, metric_calc, runs, num_node, pty, metri
         den2 = nx.density(g2)
         df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
         
-        # fn = f'30PerturbedRun{run}'
-        # g2 = new6
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
         
-        # fn = f'35PerturbedRun{run}'
-        # g2 = new7
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        # fn = f'40PerturbedRun{run}'
-        # g2 = new8
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        # fn = f'45PerturbedRun{run}'
-        # g2 = new9
-        # start = time.time()
-        # nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        # print(nds.compart_model)
-        # res = nds.results()
-        # end = time.time()
-        # p_val = res[0]
-        # diff = res[1]
-        # nn1 = g1.number_of_nodes()
-        # ne1 = g1.number_of_edges()
-        # nn2 = g2.number_of_nodes()
-        # ne2 = g2.number_of_edges()
-        # den1 = nx.density(g1)
-        # den2 = nx.density(g2)
-        # df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
         
         fn = f'50PerturbedRun{run}'
         g2 = new10
@@ -360,7 +203,10 @@ if w == 'Unweighted':
 else:
     weight = True
 runs = 50
-metric = sys.argv[1]
+metrics = ['NPD', 'averagepath', 'clustering', 'diameter', 'euclidean_adjacency', 
+        'manhattan_adjacency', 'jaccard_adjacency', 'canberra_adjacency', 'laplacian_spectral', 
+        'symmetric_normalized_laplacian_spectral', 'basic_spectral', 'deltacon', 'nlsd']
+metric = metrics[int(sys.argv[1])]
 if metric == 'NPD':
     metric_calc = network_portrait_divergence(weighted=True)
 elif metric == 'averagepath':
@@ -391,10 +237,10 @@ elif metric == 'nlsd':
     metric_calc = nlsd_difference()
 else:
     metric_calc = 'NotImplemented'
-# compart_models = ['MaximumEntropy', 'LRA', 'ChengLu', 'Stubmatching', 'Curveball']
+compart_models = ['MaximumEntropy', 'LRA', 'ChengLu', 'Stubmatching', 'Curveball']
 def get_og_graph(num_nodes):
     lst = []
-    df = pd.read_csv(f'NormLap/data/SERGIO{num_nodes}.csv')
+    df = pd.read_csv(f'NormLap/SERGIO{num_nodes}.csv')
     og_graph = nx.Graph()
     og_graph.add_nodes_from([i for i in range(0, num_nodes)])
     p1 = list(df['P1'])
@@ -403,7 +249,6 @@ def get_og_graph(num_nodes):
         lst.append([int(p1[i]), int(p2[i])])
     og_graph.add_edges_from(lst)
     return og_graph
-compart_models = ['MaximumEntropy', 'ChengLu', 'Stubmatching']
 runs = 50
 df_lst = []
 num_nodes = [100, 400, 1200]
