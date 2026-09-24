@@ -146,14 +146,17 @@ def LRA(g):
         p2 = arr[1, i]
         gr[p1][p2]["weight"] = 1.0
     return gr
-def get_sergio_results(compart_model, metric_calc, runs, metric, n, sgf, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
+def hub_and_spoke(nn):
+    G = nx.scale_free_graph(nn).to_undirected()
+    G.remove_edges_from(nx.selfloop_edges(G))
+    G = nx.Graph(G)
+    return G
+def get_sergio_results(compart_model, metric_calc, runs, metric, n, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
     set_seed(np.random.randint(0, 1000001))
     df = []
-    og = get_og_graph(n)
-    pty = 'OGGraphVSLRAVersion'
     for run in range(1, runs + 1):
-        g1 = og
-        g2 = nx.spectral_graph_forge(og, sgf)
+        g1 = hub_and_spoke(n)
+        g2 = hub_and_spoke(n)
         weighted = False
         print(g1.number_of_edges(), g2.number_of_edges())
         return_graphs = run == 1
@@ -162,7 +165,7 @@ def get_sergio_results(compart_model, metric_calc, runs, metric, n, sgf, num_sim
         if run == 1 and metric == 'NPD' and compart_model == 'ChungLu':
             pty = 'DiffGraphSameParam'
             nx.draw(g1, node_size=2.5)
-            plt.savefig(f'OG_Graph_SERGIO{n}_{pty}_{metric}_{sgf}Reconstruction_forFP.png') 
+            plt.savefig(f'OG_Graph_SERGIO{n}_{pty}_{metric}_Reconstruction_forFP.png') 
             plt.clf()
             nx.draw(g2, node_size=2.5)
             plt.savefig(f'SameValAsOG_Graph_Hierarchical{n}_{pty}_{metric}_forFP.png') 
@@ -230,25 +233,24 @@ compart_models = ['MaximumEntropy', 'ChungLu', 'Stubmatching', 'LRA', 'Curveball
 runs = 50
 df_lst = []
 num_nodes = [100, 400, 1200]
-sgfs = [0.1, 0.15, 0.2, 0.25, 0.3]
 pos = int(sys.argv[1])
 metrics = [metrics[pos]]
 for metric in metrics:
     if metrics == 'nlsd':
         num_nodes = [100, 400]
+    else:
+        num_nodes = [100, 400, 1200]
     metric_calc = get_metric(metric)
     for n in num_nodes:
-        for sgf in sgfs:
-            for compart_model in compart_models:
-                print(compart_model, metric_calc)
-                res = get_sergio_results(compart_model, metric_calc, runs, metric, n, sgf, num_sims=num_sims, folder1=f'scratch/Aim2/SERGIO', ty='bokeh', err=1e-7)
-                df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
-                print(df)
-                df['Method'] = compart_model
-                df['Metric'] = metric
-                df['Num Node Generation'] = n
-                df['SGF Alpha'] = sgf
-                df_lst.append(df)
+        for compart_model in compart_models:
+            print(compart_model, metric_calc)
+            res = get_sergio_results(compart_model, metric_calc, runs, metric, n, num_sims=num_sims, folder1=f'scratch/Aim2/SERGIO', ty='bokeh', err=1e-7)
+            df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
+            print(df)
+            df['Method'] = compart_model
+            df['Metric'] = metric
+            df['Num Node Generation'] = n
+            df_lst.append(df)
     df = pd.concat(df_lst, axis=0)
     df['Runtime (minutes)'] = df['Runtime (seconds)'] / 60
     df['Metric + Method'] = df['Metric'] + ' + ' + df['Method']
