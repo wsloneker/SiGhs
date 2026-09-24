@@ -236,7 +236,7 @@ num_nodes = [100, 400, 1200]
 pos = int(sys.argv[1])
 metrics = [metrics[pos]]
 for metric in metrics:
-    if metrics == 'nlsd':
+    if metric == 'nlsd':
         num_nodes = [100, 400]
     else:
         num_nodes = [100, 400, 1200]

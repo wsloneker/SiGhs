@@ -232,6 +232,10 @@ tys = ['Perturb', 'Add-Drop']
 ns = [100, 400, 1200]
 kids = [3, 5, 10]
 for pty in tys:
+    if metric == 'nlsd':
+        ns = [100, 400]
+    else:
+        ns = [100, 400, 1200]
     for n in ns:
         for child in kids:
             for compart_model in compart_models:
