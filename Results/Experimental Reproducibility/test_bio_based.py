@@ -98,92 +98,11 @@ def graph_perturb(g, nums, ty):
             graph = graph_perturb_adddrop(g, nums)
         ne = graph.number_of_edges()
     return graph
-def hub_and_spoke(nn):
-    G = nx.scale_free_graph(nn).to_undirected()
+def hub_and_spoke(nn, p):
+    G = nx.gnr_graph(nn, p).to_undirected()
     G.remove_edges_from(nx.selfloop_edges(G))
     G = nx.Graph(G)
     return G
-def get_results_hs(og_graph, compart_model, metric_calc, runs, num_node, pty, metric, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
-    set_seed(np.random.randint(0, 1000001))
-    df = []
-    weighted = False
-    for run in range(1, runs + 1):
-        og_graph = hub_and_spoke(num_node)
-        ct = og_graph.number_of_edges()
-        ct1 = int(ct * 0.25)
-        print(ct1)
-        num_edges = og_graph.number_of_edges()
-        g1 = og_graph
-        new5 = graph_perturb(og_graph.copy(), ct1, pty)
-        new10 = graph_perturb(new5.copy(), ct1, pty)
-        print(g1.number_of_edges(), new5.number_of_edges(), new10.number_of_edges())
-        return_graphs = run == 1
-        return_graphs = True
-        return_graphs = False
-        
-        if run == 1 and sys.argv[1] == 'NPD' and compart_model == 'ChengLu':
-            nx.draw(og_graph, node_size=2.5)
-            plt.savefig(f'OG_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            plt.clf()
-            nx.draw(new5, node_size=2.5)
-            plt.savefig(f'Drop0.25_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            plt.clf()
-            nx.draw(new10, node_size=2.5)
-            plt.savefig(f'Drop0.5_Graph_BioPerturb_SERGIO{num_node}{pty}{metric}.png') 
-            plt.clf()
-        fn = f'DiffFeatIdenticalGraphRun{run}'
-        g2 = og_graph
-        start = time.time()
-        nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        print(nds.compart_model)
-        res = nds.results()
-        end = time.time()
-        p_val = res[0]
-        diff = res[1]
-        nn1 = g1.number_of_nodes()
-        ne1 = g1.number_of_edges()
-        nn2 = g2.number_of_nodes()
-        ne2 = g2.number_of_edges()
-        den1 = nx.density(g1)
-        den2 = nx.density(g2)
-        df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-       
-        fn = f'25PerturbedRun{run}'
-        g2 = new5
-        start = time.time()
-        nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        print(nds.compart_model)
-        res = nds.results()
-        end = time.time()
-        p_val = res[0]
-        diff = res[1]
-        nn1 = g1.number_of_nodes()
-        ne1 = g1.number_of_edges()
-        nn2 = g2.number_of_nodes()
-        ne2 = g2.number_of_edges()
-        den1 = nx.density(g1)
-        den2 = nx.density(g2)
-        df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
-        
-        
-        
-        fn = f'50PerturbedRun{run}'
-        g2 = new10
-        start = time.time()
-        nds = SiGhs(g1, g2, aligned_nodes=False, compart_model=compart_model, metric_calculation=metric_calc, sim=num_sims, file_name=folder1 + '_' + fn, ty=ty, weight1=weighted, weight2=weighted, return_graphs=return_graphs)
-        print(nds.compart_model)
-        res = nds.results()
-        end = time.time()
-        p_val = res[0]
-        diff = res[1]
-        nn1 = g1.number_of_nodes()
-        ne1 = g1.number_of_edges()
-        nn2 = g2.number_of_nodes()
-        ne2 = g2.number_of_edges()
-        den1 = nx.density(g1)
-        den2 = nx.density(g2)
-        df.append([p_val, diff, fn, nn1, ne1, nn2, ne2, end - start, den1, den2])
 def get_results_sergio(og_graph, compart_model, metric_calc, runs, num_node, pty, metric, num_sims=10**3, folder1='test_results/', ty='bokeh', err=0.015):
     set_seed(np.random.randint(0, 1000001))
     df = []
@@ -329,24 +248,6 @@ num_nodes = [100, 400, 1200]
 if metric == 'nlsd':
     num_nodes = [100, 400]
 tys = ['Perturb', 'Add-Drop']
-for num_node in num_nodes:
-    og_graph = get_og_graph(num_node)
-    for pty in tys:
-        for compart_model in compart_models:
-            print(compart_model, metric_calc)
-            res = get_results_hs(og_graph, compart_model, metric_calc, runs, num_node, pty, metric, num_sims=num_sims, folder1=f'scratch/Aim2/SERGIO{num_node}', ty='bokeh', err=1e-7)
-            df = pd.DataFrame(res, columns=['P-Value', 'Difference', 'Test Type', 'G1 Num Nodes', 'G1 Num Edges', 'G2 Num Nodes', 'G2 Num Edges', 'Runtime (seconds)', 'Density OG', 'Density New'])
-            print(df)
-            df['Method'] = compart_model
-            df['Metric'] = metric
-            df['Num Node Generation'] = num_node
-            df['Perturbation Methods to Get Hypotheses'] = pty
-            df['Type'] = 'Basic Hub & Spoke'
-            df_lst.append(df)
-df = pd.concat(df_lst, axis=0)
-df['Runtime (minutes)'] = df['Runtime (seconds)'] / 60
-df['Metric + Method'] = df['Metric'] + ' + ' + df['Method']
-df.to_csv(f'SimulationResults_{metric}_BasicHubSpoke.csv', index=False)
 
 for num_node in num_nodes:
     og_graph = get_og_graph(num_node)
