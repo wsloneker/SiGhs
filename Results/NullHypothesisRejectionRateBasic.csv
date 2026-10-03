@@ -2,9 +2,9 @@
 0,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.1 Density
 1,100,0.1,H1: Density Lowered by 25%,24.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
 2,100,0.1,H2: Density Lowered by 50%,36.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.1 Density
-3,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,100 Nodes & 0.1 Density
-4,100,0.1,H1: Density Lowered by 25%,26.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.1 Density
-5,100,0.1,H2: Density Lowered by 50%,50.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.1 Density
+3,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,100 Nodes & 0.1 Density
+4,100,0.1,H1: Density Lowered by 25%,26.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.1 Density
+5,100,0.1,H2: Density Lowered by 50%,50.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.1 Density
 6,100,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.1 Density
 7,100,0.1,H1: Density Lowered by 25%,8.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.1 Density
 8,100,0.1,H2: Density Lowered by 50%,6.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.1 Density
@@ -17,9 +17,9 @@
 15,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.1 Density
 16,200,0.1,H1: Density Lowered by 25%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.1 Density
 17,200,0.1,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.1 Density
-18,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,200 Nodes & 0.1 Density
-19,200,0.1,H1: Density Lowered by 25%,98.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.1 Density
-20,200,0.1,H2: Density Lowered by 50%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.1 Density
+18,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,200 Nodes & 0.1 Density
+19,200,0.1,H1: Density Lowered by 25%,98.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.1 Density
+20,200,0.1,H2: Density Lowered by 50%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.1 Density
 21,200,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.1 Density
 22,200,0.1,H1: Density Lowered by 25%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.1 Density
 23,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.1 Density
@@ -32,9 +32,9 @@
 30,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.1 Density
 31,300,0.1,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.1 Density
 32,300,0.1,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.1 Density
-33,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,300 Nodes & 0.1 Density
-34,300,0.1,H1: Density Lowered by 25%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.1 Density
-35,300,0.1,H2: Density Lowered by 50%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.1 Density
+33,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,300 Nodes & 0.1 Density
+34,300,0.1,H1: Density Lowered by 25%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.1 Density
+35,300,0.1,H2: Density Lowered by 50%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.1 Density
 36,300,0.1,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.1 Density
 37,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.1 Density
 38,300,0.1,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.1 Density
@@ -47,9 +47,9 @@
 45,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.2 Density
 46,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.2 Density
 47,100,0.2,H2: Density Lowered by 50%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.2 Density
-48,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,100 Nodes & 0.2 Density
-49,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.2 Density
-50,100,0.2,H2: Density Lowered by 50%,92.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.2 Density
+48,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,100 Nodes & 0.2 Density
+49,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.2 Density
+50,100,0.2,H2: Density Lowered by 50%,92.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.2 Density
 51,100,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.2 Density
 52,100,0.2,H1: Density Lowered by 25%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.2 Density
 53,100,0.2,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.2 Density
@@ -62,9 +62,9 @@
 60,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.2 Density
 61,200,0.2,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.2 Density
 62,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.2 Density
-63,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,200 Nodes & 0.2 Density
-64,200,0.2,H1: Density Lowered by 25%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.2 Density
-65,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.2 Density
+63,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,200 Nodes & 0.2 Density
+64,200,0.2,H1: Density Lowered by 25%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.2 Density
+65,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.2 Density
 66,200,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.2 Density
 67,200,0.2,H1: Density Lowered by 25%,6.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.2 Density
 68,200,0.2,H2: Density Lowered by 50%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.2 Density
@@ -77,9 +77,9 @@
 75,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.2 Density
 76,300,0.2,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.2 Density
 77,300,0.2,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.2 Density
-78,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,300 Nodes & 0.2 Density
-79,300,0.2,H1: Density Lowered by 25%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.2 Density
-80,300,0.2,H2: Density Lowered by 50%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.2 Density
+78,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,300 Nodes & 0.2 Density
+79,300,0.2,H1: Density Lowered by 25%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.2 Density
+80,300,0.2,H2: Density Lowered by 50%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.2 Density
 81,300,0.2,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.2 Density
 82,300,0.2,H1: Density Lowered by 25%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.2 Density
 83,300,0.2,H2: Density Lowered by 50%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.2 Density
@@ -92,9 +92,9 @@
 90,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,100 Nodes & 0.3 Density
 91,100,0.3,H1: Density Lowered by 25%,98.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.3 Density
 92,100,0.3,H2: Density Lowered by 50%,96.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,100 Nodes & 0.3 Density
-93,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,100 Nodes & 0.3 Density
-94,100,0.3,H1: Density Lowered by 25%,96.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.3 Density
-95,100,0.3,H2: Density Lowered by 50%,96.0,50,ChungLu,NPD,True,NPD + ChungLu,100 Nodes & 0.3 Density
+93,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,100 Nodes & 0.3 Density
+94,100,0.3,H1: Density Lowered by 25%,96.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.3 Density
+95,100,0.3,H2: Density Lowered by 50%,96.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,100 Nodes & 0.3 Density
 96,100,0.3,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,100 Nodes & 0.3 Density
 97,100,0.3,H1: Density Lowered by 25%,10.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.3 Density
 98,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,NPD,True,NPD + LRA,100 Nodes & 0.3 Density
@@ -107,9 +107,9 @@
 105,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,200 Nodes & 0.3 Density
 106,200,0.3,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.3 Density
 107,200,0.3,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,200 Nodes & 0.3 Density
-108,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,200 Nodes & 0.3 Density
-109,200,0.3,H1: Density Lowered by 25%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.3 Density
-110,200,0.3,H2: Density Lowered by 50%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,200 Nodes & 0.3 Density
+108,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,200 Nodes & 0.3 Density
+109,200,0.3,H1: Density Lowered by 25%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.3 Density
+110,200,0.3,H2: Density Lowered by 50%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,200 Nodes & 0.3 Density
 111,200,0.3,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,200 Nodes & 0.3 Density
 112,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.3 Density
 113,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,NPD,True,NPD + LRA,200 Nodes & 0.3 Density
@@ -122,9 +122,9 @@
 120,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,NPD,False,NPD + Maximum Entropy,300 Nodes & 0.3 Density
 121,300,0.3,H1: Density Lowered by 25%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.3 Density
 122,300,0.3,H2: Density Lowered by 50%,100.0,50,Maximum Entropy,NPD,True,NPD + Maximum Entropy,300 Nodes & 0.3 Density
-123,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,NPD,False,NPD + ChungLu,300 Nodes & 0.3 Density
-124,300,0.3,H1: Density Lowered by 25%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.3 Density
-125,300,0.3,H2: Density Lowered by 50%,100.0,50,ChungLu,NPD,True,NPD + ChungLu,300 Nodes & 0.3 Density
+123,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,NPD,False,NPD + Chung-Lu,300 Nodes & 0.3 Density
+124,300,0.3,H1: Density Lowered by 25%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.3 Density
+125,300,0.3,H2: Density Lowered by 50%,100.0,50,Chung-Lu,NPD,True,NPD + Chung-Lu,300 Nodes & 0.3 Density
 126,300,0.3,H0: Identical Graphs,0.0,50,LRA,NPD,False,NPD + LRA,300 Nodes & 0.3 Density
 127,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.3 Density
 128,300,0.3,H2: Density Lowered by 50%,8.0,50,LRA,NPD,True,NPD + LRA,300 Nodes & 0.3 Density
@@ -137,9 +137,9 @@
 135,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,100 Nodes & 0.1 Density
 136,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.1 Density
 137,100,0.1,H2: Density Lowered by 50%,4.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.1 Density
-138,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,100 Nodes & 0.1 Density
-139,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.1 Density
-140,100,0.1,H2: Density Lowered by 50%,2.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.1 Density
+138,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,100 Nodes & 0.1 Density
+139,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.1 Density
+140,100,0.1,H2: Density Lowered by 50%,2.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.1 Density
 141,100,0.1,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.1 Density
 142,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.1 Density
 143,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.1 Density
@@ -152,9 +152,9 @@
 150,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,200 Nodes & 0.1 Density
 151,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.1 Density
 152,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.1 Density
-153,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,200 Nodes & 0.1 Density
-154,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.1 Density
-155,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.1 Density
+153,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,200 Nodes & 0.1 Density
+154,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.1 Density
+155,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.1 Density
 156,200,0.1,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.1 Density
 157,200,0.1,H1: Density Lowered by 25%,6.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
 158,200,0.1,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.1 Density
@@ -167,9 +167,9 @@
 165,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
 166,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
 167,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.1 Density
-168,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,300 Nodes & 0.1 Density
-169,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.1 Density
-170,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.1 Density
+168,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,300 Nodes & 0.1 Density
+169,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.1 Density
+170,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.1 Density
 171,300,0.1,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,300 Nodes & 0.1 Density
 172,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.1 Density
 173,300,0.1,H2: Density Lowered by 50%,6.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.1 Density
@@ -182,9 +182,9 @@
 180,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
 181,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
 182,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.2 Density
-183,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,100 Nodes & 0.2 Density
-184,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.2 Density
-185,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.2 Density
+183,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,100 Nodes & 0.2 Density
+184,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.2 Density
+185,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.2 Density
 186,100,0.2,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.2 Density
 187,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.2 Density
 188,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.2 Density
@@ -197,9 +197,9 @@
 195,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,200 Nodes & 0.2 Density
 196,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.2 Density
 197,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.2 Density
-198,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,200 Nodes & 0.2 Density
-199,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.2 Density
-200,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.2 Density
+198,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,200 Nodes & 0.2 Density
+199,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.2 Density
+200,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.2 Density
 201,200,0.2,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.2 Density
 202,200,0.2,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.2 Density
 203,200,0.2,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.2 Density
@@ -212,9 +212,9 @@
 210,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,300 Nodes & 0.2 Density
 211,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.2 Density
 212,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.2 Density
-213,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,300 Nodes & 0.2 Density
-214,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.2 Density
-215,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.2 Density
+213,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,300 Nodes & 0.2 Density
+214,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.2 Density
+215,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.2 Density
 216,300,0.2,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,300 Nodes & 0.2 Density
 217,300,0.2,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.2 Density
 218,300,0.2,H2: Density Lowered by 50%,12.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.2 Density
@@ -227,9 +227,9 @@
 225,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,100 Nodes & 0.3 Density
 226,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.3 Density
 227,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,100 Nodes & 0.3 Density
-228,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,100 Nodes & 0.3 Density
-229,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.3 Density
-230,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,100 Nodes & 0.3 Density
+228,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,100 Nodes & 0.3 Density
+229,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.3 Density
+230,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,100 Nodes & 0.3 Density
 231,100,0.3,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,100 Nodes & 0.3 Density
 232,100,0.3,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.3 Density
 233,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,100 Nodes & 0.3 Density
@@ -242,9 +242,9 @@
 240,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,200 Nodes & 0.3 Density
 241,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.3 Density
 242,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,200 Nodes & 0.3 Density
-243,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,200 Nodes & 0.3 Density
-244,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.3 Density
-245,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,200 Nodes & 0.3 Density
+243,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,200 Nodes & 0.3 Density
+244,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.3 Density
+245,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,200 Nodes & 0.3 Density
 246,200,0.3,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,200 Nodes & 0.3 Density
 247,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.3 Density
 248,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,averagepath,True,averagepath + LRA,200 Nodes & 0.3 Density
@@ -257,9 +257,9 @@
 255,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,averagepath,False,averagepath + Maximum Entropy,300 Nodes & 0.3 Density
 256,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.3 Density
 257,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,averagepath,True,averagepath + Maximum Entropy,300 Nodes & 0.3 Density
-258,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,averagepath,False,averagepath + ChungLu,300 Nodes & 0.3 Density
-259,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.3 Density
-260,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,averagepath,True,averagepath + ChungLu,300 Nodes & 0.3 Density
+258,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,averagepath,False,averagepath + Chung-Lu,300 Nodes & 0.3 Density
+259,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.3 Density
+260,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,averagepath,True,averagepath + Chung-Lu,300 Nodes & 0.3 Density
 261,300,0.3,H0: Identical Graphs,0.0,50,LRA,averagepath,False,averagepath + LRA,300 Nodes & 0.3 Density
 262,300,0.3,H1: Density Lowered by 25%,2.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.3 Density
 263,300,0.3,H2: Density Lowered by 50%,10.0,50,LRA,averagepath,True,averagepath + LRA,300 Nodes & 0.3 Density
@@ -272,9 +272,9 @@
 270,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,100 Nodes & 0.1 Density
 271,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.1 Density
 272,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.1 Density
-273,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,100 Nodes & 0.1 Density
-274,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.1 Density
-275,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.1 Density
+273,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,100 Nodes & 0.1 Density
+274,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.1 Density
+275,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.1 Density
 276,100,0.1,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.1 Density
 277,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.1 Density
 278,100,0.1,H2: Density Lowered by 50%,12.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.1 Density
@@ -287,9 +287,9 @@
 285,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,200 Nodes & 0.1 Density
 286,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.1 Density
 287,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.1 Density
-288,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,200 Nodes & 0.1 Density
-289,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.1 Density
-290,200,0.1,H2: Density Lowered by 50%,2.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.1 Density
+288,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,200 Nodes & 0.1 Density
+289,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.1 Density
+290,200,0.1,H2: Density Lowered by 50%,2.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.1 Density
 291,200,0.1,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.1 Density
 292,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.1 Density
 293,200,0.1,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.1 Density
@@ -302,9 +302,9 @@
 300,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,300 Nodes & 0.1 Density
 301,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.1 Density
 302,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.1 Density
-303,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,300 Nodes & 0.1 Density
-304,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.1 Density
-305,300,0.1,H2: Density Lowered by 50%,2.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.1 Density
+303,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,300 Nodes & 0.1 Density
+304,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.1 Density
+305,300,0.1,H2: Density Lowered by 50%,2.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.1 Density
 306,300,0.1,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.1 Density
 307,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.1 Density
 308,300,0.1,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.1 Density
@@ -317,9 +317,9 @@
 315,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,100 Nodes & 0.2 Density
 316,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.2 Density
 317,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.2 Density
-318,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,100 Nodes & 0.2 Density
-319,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.2 Density
-320,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.2 Density
+318,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,100 Nodes & 0.2 Density
+319,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.2 Density
+320,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.2 Density
 321,100,0.2,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.2 Density
 322,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.2 Density
 323,100,0.2,H2: Density Lowered by 50%,4.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.2 Density
@@ -332,9 +332,9 @@
 330,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,200 Nodes & 0.2 Density
 331,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.2 Density
 332,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.2 Density
-333,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,200 Nodes & 0.2 Density
-334,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.2 Density
-335,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.2 Density
+333,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,200 Nodes & 0.2 Density
+334,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.2 Density
+335,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.2 Density
 336,200,0.2,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.2 Density
 337,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.2 Density
 338,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.2 Density
@@ -347,9 +347,9 @@
 345,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,300 Nodes & 0.2 Density
 346,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.2 Density
 347,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.2 Density
-348,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,300 Nodes & 0.2 Density
-349,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.2 Density
-350,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.2 Density
+348,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,300 Nodes & 0.2 Density
+349,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.2 Density
+350,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.2 Density
 351,300,0.2,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.2 Density
 352,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.2 Density
 353,300,0.2,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.2 Density
@@ -362,9 +362,9 @@
 360,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,100 Nodes & 0.3 Density
 361,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.3 Density
 362,100,0.3,H2: Density Lowered by 50%,4.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,100 Nodes & 0.3 Density
-363,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,100 Nodes & 0.3 Density
-364,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.3 Density
-365,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,100 Nodes & 0.3 Density
+363,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,100 Nodes & 0.3 Density
+364,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.3 Density
+365,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,100 Nodes & 0.3 Density
 366,100,0.3,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,100 Nodes & 0.3 Density
 367,100,0.3,H1: Density Lowered by 25%,2.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.3 Density
 368,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,100 Nodes & 0.3 Density
@@ -377,9 +377,9 @@
 375,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,200 Nodes & 0.3 Density
 376,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.3 Density
 377,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,200 Nodes & 0.3 Density
-378,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,200 Nodes & 0.3 Density
-379,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.3 Density
-380,200,0.3,H2: Density Lowered by 50%,2.0,50,ChungLu,clustering,True,clustering + ChungLu,200 Nodes & 0.3 Density
+378,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,200 Nodes & 0.3 Density
+379,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.3 Density
+380,200,0.3,H2: Density Lowered by 50%,2.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,200 Nodes & 0.3 Density
 381,200,0.3,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,200 Nodes & 0.3 Density
 382,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.3 Density
 383,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,clustering,True,clustering + LRA,200 Nodes & 0.3 Density
@@ -392,9 +392,9 @@
 390,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,clustering,False,clustering + Maximum Entropy,300 Nodes & 0.3 Density
 391,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.3 Density
 392,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,clustering,True,clustering + Maximum Entropy,300 Nodes & 0.3 Density
-393,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,clustering,False,clustering + ChungLu,300 Nodes & 0.3 Density
-394,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.3 Density
-395,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,clustering,True,clustering + ChungLu,300 Nodes & 0.3 Density
+393,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,clustering,False,clustering + Chung-Lu,300 Nodes & 0.3 Density
+394,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.3 Density
+395,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,clustering,True,clustering + Chung-Lu,300 Nodes & 0.3 Density
 396,300,0.3,H0: Identical Graphs,0.0,50,LRA,clustering,False,clustering + LRA,300 Nodes & 0.3 Density
 397,300,0.3,H1: Density Lowered by 25%,4.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.3 Density
 398,300,0.3,H2: Density Lowered by 50%,6.0,50,LRA,clustering,True,clustering + LRA,300 Nodes & 0.3 Density
@@ -407,9 +407,9 @@
 405,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,100 Nodes & 0.1 Density
 406,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.1 Density
 407,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.1 Density
-408,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,100 Nodes & 0.1 Density
-409,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.1 Density
-410,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.1 Density
+408,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,100 Nodes & 0.1 Density
+409,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.1 Density
+410,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.1 Density
 411,100,0.1,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,100 Nodes & 0.1 Density
 412,100,0.1,H1: Density Lowered by 25%,2.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.1 Density
 413,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.1 Density
@@ -422,9 +422,9 @@
 420,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,200 Nodes & 0.1 Density
 421,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.1 Density
 422,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.1 Density
-423,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,200 Nodes & 0.1 Density
-424,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.1 Density
-425,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.1 Density
+423,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,200 Nodes & 0.1 Density
+424,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.1 Density
+425,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.1 Density
 426,200,0.1,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,200 Nodes & 0.1 Density
 427,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.1 Density
 428,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.1 Density
@@ -437,9 +437,9 @@
 435,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,300 Nodes & 0.1 Density
 436,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.1 Density
 437,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.1 Density
-438,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,300 Nodes & 0.1 Density
-439,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.1 Density
-440,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.1 Density
+438,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,300 Nodes & 0.1 Density
+439,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.1 Density
+440,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.1 Density
 441,300,0.1,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,300 Nodes & 0.1 Density
 442,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.1 Density
 443,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.1 Density
@@ -452,9 +452,9 @@
 450,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,100 Nodes & 0.2 Density
 451,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.2 Density
 452,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.2 Density
-453,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,100 Nodes & 0.2 Density
-454,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.2 Density
-455,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.2 Density
+453,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,100 Nodes & 0.2 Density
+454,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.2 Density
+455,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.2 Density
 456,100,0.2,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,100 Nodes & 0.2 Density
 457,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.2 Density
 458,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.2 Density
@@ -467,9 +467,9 @@
 465,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,200 Nodes & 0.2 Density
 466,200,0.2,H1: Density Lowered by 25%,2.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.2 Density
 467,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.2 Density
-468,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,200 Nodes & 0.2 Density
-469,200,0.2,H1: Density Lowered by 25%,2.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.2 Density
-470,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.2 Density
+468,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,200 Nodes & 0.2 Density
+469,200,0.2,H1: Density Lowered by 25%,2.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.2 Density
+470,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.2 Density
 471,200,0.2,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,200 Nodes & 0.2 Density
 472,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.2 Density
 473,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.2 Density
@@ -482,9 +482,9 @@
 480,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,300 Nodes & 0.2 Density
 481,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.2 Density
 482,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.2 Density
-483,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,300 Nodes & 0.2 Density
-484,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.2 Density
-485,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.2 Density
+483,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,300 Nodes & 0.2 Density
+484,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.2 Density
+485,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.2 Density
 486,300,0.2,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,300 Nodes & 0.2 Density
 487,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.2 Density
 488,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.2 Density
@@ -497,9 +497,9 @@
 495,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,100 Nodes & 0.3 Density
 496,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.3 Density
 497,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,100 Nodes & 0.3 Density
-498,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,100 Nodes & 0.3 Density
-499,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.3 Density
-500,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,100 Nodes & 0.3 Density
+498,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,100 Nodes & 0.3 Density
+499,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.3 Density
+500,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,100 Nodes & 0.3 Density
 501,100,0.3,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,100 Nodes & 0.3 Density
 502,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.3 Density
 503,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,100 Nodes & 0.3 Density
@@ -512,9 +512,9 @@
 510,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,200 Nodes & 0.3 Density
 511,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.3 Density
 512,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,200 Nodes & 0.3 Density
-513,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,200 Nodes & 0.3 Density
-514,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.3 Density
-515,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,200 Nodes & 0.3 Density
+513,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,200 Nodes & 0.3 Density
+514,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.3 Density
+515,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,200 Nodes & 0.3 Density
 516,200,0.3,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,200 Nodes & 0.3 Density
 517,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.3 Density
 518,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,200 Nodes & 0.3 Density
@@ -527,9 +527,9 @@
 525,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,diameter,False,diameter + Maximum Entropy,300 Nodes & 0.3 Density
 526,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.3 Density
 527,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,diameter,True,diameter + Maximum Entropy,300 Nodes & 0.3 Density
-528,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,diameter,False,diameter + ChungLu,300 Nodes & 0.3 Density
-529,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.3 Density
-530,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,diameter,True,diameter + ChungLu,300 Nodes & 0.3 Density
+528,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,diameter,False,diameter + Chung-Lu,300 Nodes & 0.3 Density
+529,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.3 Density
+530,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,diameter,True,diameter + Chung-Lu,300 Nodes & 0.3 Density
 531,300,0.3,H0: Identical Graphs,0.0,50,LRA,diameter,False,diameter + LRA,300 Nodes & 0.3 Density
 532,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.3 Density
 533,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,diameter,True,diameter + LRA,300 Nodes & 0.3 Density
@@ -542,9 +542,9 @@
 540,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,100 Nodes & 0.1 Density
 541,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.1 Density
 542,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.1 Density
-543,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,100 Nodes & 0.1 Density
-544,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.1 Density
-545,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.1 Density
+543,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,100 Nodes & 0.1 Density
+544,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.1 Density
+545,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.1 Density
 546,100,0.1,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,100 Nodes & 0.1 Density
 547,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.1 Density
 548,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.1 Density
@@ -557,9 +557,9 @@
 555,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
 556,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
 557,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.1 Density
-558,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,200 Nodes & 0.1 Density
-559,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.1 Density
-560,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.1 Density
+558,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,200 Nodes & 0.1 Density
+559,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.1 Density
+560,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.1 Density
 561,200,0.1,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,200 Nodes & 0.1 Density
 562,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.1 Density
 563,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.1 Density
@@ -572,9 +572,9 @@
 570,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,300 Nodes & 0.1 Density
 571,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.1 Density
 572,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.1 Density
-573,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,300 Nodes & 0.1 Density
-574,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.1 Density
-575,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.1 Density
+573,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,300 Nodes & 0.1 Density
+574,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.1 Density
+575,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.1 Density
 576,300,0.1,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.1 Density
 577,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.1 Density
 578,300,0.1,H2: Density Lowered by 50%,2.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.1 Density
@@ -587,9 +587,9 @@
 585,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,100 Nodes & 0.2 Density
 586,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.2 Density
 587,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.2 Density
-588,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,100 Nodes & 0.2 Density
-589,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.2 Density
-590,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.2 Density
+588,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,100 Nodes & 0.2 Density
+589,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.2 Density
+590,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.2 Density
 591,100,0.2,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,100 Nodes & 0.2 Density
 592,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.2 Density
 593,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.2 Density
@@ -602,9 +602,9 @@
 600,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,200 Nodes & 0.2 Density
 601,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.2 Density
 602,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.2 Density
-603,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,200 Nodes & 0.2 Density
-604,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.2 Density
-605,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.2 Density
+603,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,200 Nodes & 0.2 Density
+604,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.2 Density
+605,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.2 Density
 606,200,0.2,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,200 Nodes & 0.2 Density
 607,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.2 Density
 608,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.2 Density
@@ -617,9 +617,9 @@
 615,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,300 Nodes & 0.2 Density
 616,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.2 Density
 617,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.2 Density
-618,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,300 Nodes & 0.2 Density
-619,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.2 Density
-620,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.2 Density
+618,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,300 Nodes & 0.2 Density
+619,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.2 Density
+620,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.2 Density
 621,300,0.2,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.2 Density
 622,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.2 Density
 623,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.2 Density
@@ -632,9 +632,9 @@
 630,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,100 Nodes & 0.3 Density
 631,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.3 Density
 632,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,100 Nodes & 0.3 Density
-633,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,100 Nodes & 0.3 Density
-634,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.3 Density
-635,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,100 Nodes & 0.3 Density
+633,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,100 Nodes & 0.3 Density
+634,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.3 Density
+635,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,100 Nodes & 0.3 Density
 636,100,0.3,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,100 Nodes & 0.3 Density
 637,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.3 Density
 638,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,deltacon,True,deltacon + LRA,100 Nodes & 0.3 Density
@@ -647,9 +647,9 @@
 645,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,200 Nodes & 0.3 Density
 646,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.3 Density
 647,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,200 Nodes & 0.3 Density
-648,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,200 Nodes & 0.3 Density
-649,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.3 Density
-650,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,200 Nodes & 0.3 Density
+648,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,200 Nodes & 0.3 Density
+649,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.3 Density
+650,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,200 Nodes & 0.3 Density
 651,200,0.3,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,200 Nodes & 0.3 Density
 652,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.3 Density
 653,200,0.3,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,200 Nodes & 0.3 Density
@@ -662,9 +662,9 @@
 660,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,deltacon,False,deltacon + Maximum Entropy,300 Nodes & 0.3 Density
 661,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.3 Density
 662,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,deltacon,True,deltacon + Maximum Entropy,300 Nodes & 0.3 Density
-663,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,deltacon,False,deltacon + ChungLu,300 Nodes & 0.3 Density
-664,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.3 Density
-665,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,deltacon,True,deltacon + ChungLu,300 Nodes & 0.3 Density
+663,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,deltacon,False,deltacon + Chung-Lu,300 Nodes & 0.3 Density
+664,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.3 Density
+665,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,deltacon,True,deltacon + Chung-Lu,300 Nodes & 0.3 Density
 666,300,0.3,H0: Identical Graphs,0.0,50,LRA,deltacon,False,deltacon + LRA,300 Nodes & 0.3 Density
 667,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.3 Density
 668,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,deltacon,True,deltacon + LRA,300 Nodes & 0.3 Density
@@ -677,9 +677,9 @@
 675,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 676,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 677,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.1 Density
-678,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,100 Nodes & 0.1 Density
-679,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.1 Density
-680,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.1 Density
+678,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,100 Nodes & 0.1 Density
+679,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.1 Density
+680,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.1 Density
 681,100,0.1,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,100 Nodes & 0.1 Density
 682,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.1 Density
 683,100,0.1,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.1 Density
@@ -692,9 +692,9 @@
 690,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 691,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 692,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.1 Density
-693,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,200 Nodes & 0.1 Density
-694,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.1 Density
-695,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.1 Density
+693,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,200 Nodes & 0.1 Density
+694,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.1 Density
+695,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.1 Density
 696,200,0.1,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.1 Density
 697,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.1 Density
 698,200,0.1,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.1 Density
@@ -707,9 +707,9 @@
 705,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 706,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 707,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.1 Density
-708,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,300 Nodes & 0.1 Density
-709,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.1 Density
-710,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.1 Density
+708,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,300 Nodes & 0.1 Density
+709,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.1 Density
+710,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.1 Density
 711,300,0.1,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,300 Nodes & 0.1 Density
 712,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.1 Density
 713,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.1 Density
@@ -722,9 +722,9 @@
 720,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 721,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 722,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.2 Density
-723,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,100 Nodes & 0.2 Density
-724,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.2 Density
-725,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.2 Density
+723,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,100 Nodes & 0.2 Density
+724,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.2 Density
+725,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.2 Density
 726,100,0.2,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,100 Nodes & 0.2 Density
 727,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.2 Density
 728,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.2 Density
@@ -737,9 +737,9 @@
 735,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 736,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 737,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.2 Density
-738,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,200 Nodes & 0.2 Density
-739,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.2 Density
-740,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.2 Density
+738,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,200 Nodes & 0.2 Density
+739,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.2 Density
+740,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.2 Density
 741,200,0.2,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.2 Density
 742,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.2 Density
 743,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.2 Density
@@ -752,9 +752,9 @@
 750,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 751,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 752,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.2 Density
-753,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,300 Nodes & 0.2 Density
-754,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.2 Density
-755,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.2 Density
+753,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,300 Nodes & 0.2 Density
+754,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.2 Density
+755,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.2 Density
 756,300,0.2,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,300 Nodes & 0.2 Density
 757,300,0.2,H1: Density Lowered by 25%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.2 Density
 758,300,0.2,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.2 Density
@@ -767,9 +767,9 @@
 765,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 766,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 767,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,100 Nodes & 0.3 Density
-768,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,100 Nodes & 0.3 Density
-769,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.3 Density
-770,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,100 Nodes & 0.3 Density
+768,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,100 Nodes & 0.3 Density
+769,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.3 Density
+770,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,100 Nodes & 0.3 Density
 771,100,0.3,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,100 Nodes & 0.3 Density
 772,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.3 Density
 773,100,0.3,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,100 Nodes & 0.3 Density
@@ -782,9 +782,9 @@
 780,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 781,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 782,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,200 Nodes & 0.3 Density
-783,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,200 Nodes & 0.3 Density
-784,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.3 Density
-785,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,200 Nodes & 0.3 Density
+783,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,200 Nodes & 0.3 Density
+784,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.3 Density
+785,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,200 Nodes & 0.3 Density
 786,200,0.3,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,200 Nodes & 0.3 Density
 787,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.3 Density
 788,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,basic_spectral,True,basic_spectral + LRA,200 Nodes & 0.3 Density
@@ -797,9 +797,9 @@
 795,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,basic_spectral,False,basic_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 796,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 797,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,basic_spectral,True,basic_spectral + Maximum Entropy,300 Nodes & 0.3 Density
-798,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,basic_spectral,False,basic_spectral + ChungLu,300 Nodes & 0.3 Density
-799,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.3 Density
-800,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,basic_spectral,True,basic_spectral + ChungLu,300 Nodes & 0.3 Density
+798,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,basic_spectral,False,basic_spectral + Chung-Lu,300 Nodes & 0.3 Density
+799,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.3 Density
+800,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,basic_spectral,True,basic_spectral + Chung-Lu,300 Nodes & 0.3 Density
 801,300,0.3,H0: Identical Graphs,0.0,50,LRA,basic_spectral,False,basic_spectral + LRA,300 Nodes & 0.3 Density
 802,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.3 Density
 803,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,basic_spectral,True,basic_spectral + LRA,300 Nodes & 0.3 Density
@@ -812,9 +812,9 @@
 810,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 811,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 812,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
-813,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
-814,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
-815,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
+813,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
+814,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
+815,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
 816,100,0.1,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,100 Nodes & 0.1 Density
 817,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.1 Density
 818,100,0.1,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.1 Density
@@ -827,9 +827,9 @@
 825,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 826,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 827,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
-828,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
-829,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
-830,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
+828,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
+829,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
+830,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
 831,200,0.1,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.1 Density
 832,200,0.1,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.1 Density
 833,200,0.1,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.1 Density
@@ -842,9 +842,9 @@
 840,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 841,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 842,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
-843,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
-844,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
-845,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
+843,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
+844,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
+845,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
 846,300,0.1,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.1 Density
 847,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.1 Density
 848,300,0.1,H2: Density Lowered by 50%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.1 Density
@@ -857,9 +857,9 @@
 855,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 856,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 857,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
-858,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
-859,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
-860,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
+858,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
+859,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
+860,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
 861,100,0.2,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,100 Nodes & 0.2 Density
 862,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.2 Density
 863,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.2 Density
@@ -872,9 +872,9 @@
 870,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 871,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 872,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
-873,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
-874,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
-875,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
+873,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
+874,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
+875,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
 876,200,0.2,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.2 Density
 877,200,0.2,H1: Density Lowered by 25%,8.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
 878,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.2 Density
@@ -887,9 +887,9 @@
 885,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 886,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 887,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
-888,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
-889,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
-890,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
+888,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
+889,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
+890,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
 891,300,0.2,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.2 Density
 892,300,0.2,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.2 Density
 893,300,0.2,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.2 Density
@@ -902,9 +902,9 @@
 900,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 901,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 902,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
-903,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
-904,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
-905,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
+903,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
+904,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
+905,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
 906,100,0.3,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,100 Nodes & 0.3 Density
 907,100,0.3,H1: Density Lowered by 25%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.3 Density
 908,100,0.3,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,100 Nodes & 0.3 Density
@@ -917,9 +917,9 @@
 915,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 916,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 917,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
-918,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
-919,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
-920,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
+918,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
+919,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
+920,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
 921,200,0.3,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,200 Nodes & 0.3 Density
 922,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.3 Density
 923,200,0.3,H2: Density Lowered by 50%,2.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,200 Nodes & 0.3 Density
@@ -932,9 +932,9 @@
 930,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,laplacian_spectral,False,laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 931,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 932,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,laplacian_spectral,True,laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
-933,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,laplacian_spectral,False,laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
-934,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
-935,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,laplacian_spectral,True,laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
+933,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,laplacian_spectral,False,laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
+934,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
+935,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,laplacian_spectral,True,laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
 936,300,0.3,H0: Identical Graphs,0.0,50,LRA,laplacian_spectral,False,laplacian_spectral + LRA,300 Nodes & 0.3 Density
 937,300,0.3,H1: Density Lowered by 25%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.3 Density
 938,300,0.3,H2: Density Lowered by 50%,4.0,50,LRA,laplacian_spectral,True,laplacian_spectral + LRA,300 Nodes & 0.3 Density
@@ -947,9 +947,9 @@
 945,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 946,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
 947,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.1 Density
-948,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
-949,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
-950,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.1 Density
+948,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
+949,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
+950,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.1 Density
 951,100,0.1,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.1 Density
 952,100,0.1,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.1 Density
 953,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.1 Density
@@ -962,9 +962,9 @@
 960,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 961,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
 962,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.1 Density
-963,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
-964,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
-965,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.1 Density
+963,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
+964,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
+965,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.1 Density
 966,200,0.1,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
 967,200,0.1,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
 968,200,0.1,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.1 Density
@@ -977,9 +977,9 @@
 975,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 976,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
 977,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.1 Density
-978,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
-979,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
-980,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.1 Density
+978,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
+979,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
+980,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.1 Density
 981,300,0.1,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.1 Density
 982,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.1 Density
 983,300,0.1,H2: Density Lowered by 50%,8.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.1 Density
@@ -992,9 +992,9 @@
 990,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 991,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
 992,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.2 Density
-993,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
-994,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
-995,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.2 Density
+993,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
+994,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
+995,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.2 Density
 996,100,0.2,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.2 Density
 997,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.2 Density
 998,100,0.2,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.2 Density
@@ -1007,9 +1007,9 @@
 1005,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 1006,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
 1007,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.2 Density
-1008,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
-1009,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
-1010,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.2 Density
+1008,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
+1009,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
+1010,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.2 Density
 1011,200,0.2,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
 1012,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
 1013,200,0.2,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.2 Density
@@ -1022,9 +1022,9 @@
 1020,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 1021,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
 1022,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.2 Density
-1023,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
-1024,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
-1025,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.2 Density
+1023,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
+1024,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
+1025,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.2 Density
 1026,300,0.2,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
 1027,300,0.2,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
 1028,300,0.2,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.2 Density
@@ -1037,9 +1037,9 @@
 1035,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 1036,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
 1037,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,100 Nodes & 0.3 Density
-1038,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
-1039,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
-1040,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,100 Nodes & 0.3 Density
+1038,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
+1039,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
+1040,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,100 Nodes & 0.3 Density
 1041,100,0.3,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.3 Density
 1042,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.3 Density
 1043,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,100 Nodes & 0.3 Density
@@ -1052,9 +1052,9 @@
 1050,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 1051,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
 1052,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,200 Nodes & 0.3 Density
-1053,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
-1054,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
-1055,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,200 Nodes & 0.3 Density
+1053,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
+1054,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
+1055,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,200 Nodes & 0.3 Density
 1056,200,0.3,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
 1057,200,0.3,H1: Density Lowered by 25%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
 1058,200,0.3,H2: Density Lowered by 50%,6.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,200 Nodes & 0.3 Density
@@ -1067,9 +1067,9 @@
 1065,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 1066,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
 1067,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Maximum Entropy,300 Nodes & 0.3 Density
-1068,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
-1069,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
-1070,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + ChungLu,300 Nodes & 0.3 Density
+1068,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
+1069,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
+1070,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + Chung-Lu,300 Nodes & 0.3 Density
 1071,300,0.3,H0: Identical Graphs,0.0,50,LRA,symmetric_normalized_laplacian_spectral,False,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.3 Density
 1072,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.3 Density
 1073,300,0.3,H2: Density Lowered by 50%,2.0,50,LRA,symmetric_normalized_laplacian_spectral,True,symmetric_normalized_laplacian_spectral + LRA,300 Nodes & 0.3 Density
@@ -1082,9 +1082,9 @@
 1080,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1081,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1082,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
-1083,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,100 Nodes & 0.1 Density
-1084,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.1 Density
-1085,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.1 Density
+1083,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1084,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1085,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.1 Density
 1086,100,0.1,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,100 Nodes & 0.1 Density
 1087,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.1 Density
 1088,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.1 Density
@@ -1097,9 +1097,9 @@
 1095,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1096,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1097,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
-1098,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,200 Nodes & 0.1 Density
-1099,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.1 Density
-1100,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.1 Density
+1098,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1099,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1100,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.1 Density
 1101,200,0.1,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,200 Nodes & 0.1 Density
 1102,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.1 Density
 1103,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.1 Density
@@ -1112,9 +1112,9 @@
 1110,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1111,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1112,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
-1113,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,300 Nodes & 0.1 Density
-1114,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.1 Density
-1115,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.1 Density
+1113,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1114,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1115,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.1 Density
 1116,300,0.1,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,300 Nodes & 0.1 Density
 1117,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.1 Density
 1118,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.1 Density
@@ -1127,9 +1127,9 @@
 1125,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1126,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1127,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
-1128,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,100 Nodes & 0.2 Density
-1129,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.2 Density
-1130,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.2 Density
+1128,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1129,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1130,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.2 Density
 1131,100,0.2,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,100 Nodes & 0.2 Density
 1132,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.2 Density
 1133,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.2 Density
@@ -1142,9 +1142,9 @@
 1140,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1141,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1142,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
-1143,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,200 Nodes & 0.2 Density
-1144,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.2 Density
-1145,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.2 Density
+1143,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1144,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1145,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.2 Density
 1146,200,0.2,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,200 Nodes & 0.2 Density
 1147,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.2 Density
 1148,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.2 Density
@@ -1157,9 +1157,9 @@
 1155,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1156,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1157,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
-1158,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,300 Nodes & 0.2 Density
-1159,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.2 Density
-1160,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.2 Density
+1158,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1159,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1160,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.2 Density
 1161,300,0.2,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,300 Nodes & 0.2 Density
 1162,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.2 Density
 1163,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.2 Density
@@ -1172,9 +1172,9 @@
 1170,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1171,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1172,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
-1173,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,100 Nodes & 0.3 Density
-1174,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.3 Density
-1175,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,100 Nodes & 0.3 Density
+1173,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1174,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1175,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,100 Nodes & 0.3 Density
 1176,100,0.3,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,100 Nodes & 0.3 Density
 1177,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.3 Density
 1178,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,100 Nodes & 0.3 Density
@@ -1187,9 +1187,9 @@
 1185,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1186,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1187,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
-1188,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,200 Nodes & 0.3 Density
-1189,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.3 Density
-1190,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,200 Nodes & 0.3 Density
+1188,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1189,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1190,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,200 Nodes & 0.3 Density
 1191,200,0.3,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,200 Nodes & 0.3 Density
 1192,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.3 Density
 1193,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,200 Nodes & 0.3 Density
@@ -1202,9 +1202,9 @@
 1200,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,euclidean_adjacency,False,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1201,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1202,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,euclidean_adjacency,True,euclidean_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
-1203,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,euclidean_adjacency,False,euclidean_adjacency + ChungLu,300 Nodes & 0.3 Density
-1204,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.3 Density
-1205,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,euclidean_adjacency,True,euclidean_adjacency + ChungLu,300 Nodes & 0.3 Density
+1203,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,euclidean_adjacency,False,euclidean_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1204,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1205,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,euclidean_adjacency,True,euclidean_adjacency + Chung-Lu,300 Nodes & 0.3 Density
 1206,300,0.3,H0: Identical Graphs,0.0,50,LRA,euclidean_adjacency,False,euclidean_adjacency + LRA,300 Nodes & 0.3 Density
 1207,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.3 Density
 1208,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,euclidean_adjacency,True,euclidean_adjacency + LRA,300 Nodes & 0.3 Density
@@ -1217,9 +1217,9 @@
 1215,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1216,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1217,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
-1218,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,100 Nodes & 0.1 Density
-1219,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.1 Density
-1220,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.1 Density
+1218,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1219,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1220,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.1 Density
 1221,100,0.1,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,100 Nodes & 0.1 Density
 1222,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.1 Density
 1223,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.1 Density
@@ -1232,9 +1232,9 @@
 1230,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1231,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1232,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
-1233,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,200 Nodes & 0.1 Density
-1234,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.1 Density
-1235,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.1 Density
+1233,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1234,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1235,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.1 Density
 1236,200,0.1,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,200 Nodes & 0.1 Density
 1237,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.1 Density
 1238,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.1 Density
@@ -1247,9 +1247,9 @@
 1245,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1246,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1247,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
-1248,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,300 Nodes & 0.1 Density
-1249,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.1 Density
-1250,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.1 Density
+1248,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1249,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1250,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.1 Density
 1251,300,0.1,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,300 Nodes & 0.1 Density
 1252,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.1 Density
 1253,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.1 Density
@@ -1262,9 +1262,9 @@
 1260,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1261,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1262,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
-1263,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,100 Nodes & 0.2 Density
-1264,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.2 Density
-1265,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.2 Density
+1263,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1264,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1265,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.2 Density
 1266,100,0.2,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,100 Nodes & 0.2 Density
 1267,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.2 Density
 1268,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.2 Density
@@ -1277,9 +1277,9 @@
 1275,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1276,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1277,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
-1278,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,200 Nodes & 0.2 Density
-1279,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.2 Density
-1280,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.2 Density
+1278,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1279,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1280,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.2 Density
 1281,200,0.2,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,200 Nodes & 0.2 Density
 1282,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.2 Density
 1283,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.2 Density
@@ -1292,9 +1292,9 @@
 1290,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1291,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1292,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
-1293,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,300 Nodes & 0.2 Density
-1294,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.2 Density
-1295,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.2 Density
+1293,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1294,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1295,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.2 Density
 1296,300,0.2,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,300 Nodes & 0.2 Density
 1297,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.2 Density
 1298,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.2 Density
@@ -1307,9 +1307,9 @@
 1305,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1306,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1307,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
-1308,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,100 Nodes & 0.3 Density
-1309,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.3 Density
-1310,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,100 Nodes & 0.3 Density
+1308,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1309,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1310,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,100 Nodes & 0.3 Density
 1311,100,0.3,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,100 Nodes & 0.3 Density
 1312,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.3 Density
 1313,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,100 Nodes & 0.3 Density
@@ -1322,9 +1322,9 @@
 1320,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1321,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1322,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
-1323,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,200 Nodes & 0.3 Density
-1324,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.3 Density
-1325,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,200 Nodes & 0.3 Density
+1323,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1324,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1325,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,200 Nodes & 0.3 Density
 1326,200,0.3,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,200 Nodes & 0.3 Density
 1327,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.3 Density
 1328,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,200 Nodes & 0.3 Density
@@ -1337,9 +1337,9 @@
 1335,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,manhattan_adjacency,False,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1336,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1337,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,manhattan_adjacency,True,manhattan_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
-1338,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,manhattan_adjacency,False,manhattan_adjacency + ChungLu,300 Nodes & 0.3 Density
-1339,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.3 Density
-1340,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,manhattan_adjacency,True,manhattan_adjacency + ChungLu,300 Nodes & 0.3 Density
+1338,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,manhattan_adjacency,False,manhattan_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1339,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1340,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,manhattan_adjacency,True,manhattan_adjacency + Chung-Lu,300 Nodes & 0.3 Density
 1341,300,0.3,H0: Identical Graphs,0.0,50,LRA,manhattan_adjacency,False,manhattan_adjacency + LRA,300 Nodes & 0.3 Density
 1342,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.3 Density
 1343,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,manhattan_adjacency,True,manhattan_adjacency + LRA,300 Nodes & 0.3 Density
@@ -1352,9 +1352,9 @@
 1350,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1351,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1352,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
-1353,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,100 Nodes & 0.1 Density
-1354,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.1 Density
-1355,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.1 Density
+1353,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1354,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1355,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.1 Density
 1356,100,0.1,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,100 Nodes & 0.1 Density
 1357,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.1 Density
 1358,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.1 Density
@@ -1367,9 +1367,9 @@
 1365,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1366,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1367,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
-1368,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,200 Nodes & 0.1 Density
-1369,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.1 Density
-1370,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.1 Density
+1368,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1369,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1370,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.1 Density
 1371,200,0.1,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,200 Nodes & 0.1 Density
 1372,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.1 Density
 1373,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.1 Density
@@ -1382,9 +1382,9 @@
 1380,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1381,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1382,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
-1383,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,300 Nodes & 0.1 Density
-1384,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.1 Density
-1385,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.1 Density
+1383,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1384,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1385,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.1 Density
 1386,300,0.1,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,300 Nodes & 0.1 Density
 1387,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.1 Density
 1388,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.1 Density
@@ -1397,9 +1397,9 @@
 1395,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1396,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1397,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
-1398,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,100 Nodes & 0.2 Density
-1399,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.2 Density
-1400,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.2 Density
+1398,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1399,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1400,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.2 Density
 1401,100,0.2,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,100 Nodes & 0.2 Density
 1402,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.2 Density
 1403,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.2 Density
@@ -1412,9 +1412,9 @@
 1410,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1411,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1412,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
-1413,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,200 Nodes & 0.2 Density
-1414,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.2 Density
-1415,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.2 Density
+1413,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1414,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1415,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.2 Density
 1416,200,0.2,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,200 Nodes & 0.2 Density
 1417,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.2 Density
 1418,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.2 Density
@@ -1427,9 +1427,9 @@
 1425,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1426,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1427,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
-1428,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,300 Nodes & 0.2 Density
-1429,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.2 Density
-1430,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.2 Density
+1428,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1429,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1430,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.2 Density
 1431,300,0.2,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,300 Nodes & 0.2 Density
 1432,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.2 Density
 1433,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.2 Density
@@ -1442,9 +1442,9 @@
 1440,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1441,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1442,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
-1443,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,100 Nodes & 0.3 Density
-1444,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.3 Density
-1445,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,100 Nodes & 0.3 Density
+1443,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1444,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1445,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,100 Nodes & 0.3 Density
 1446,100,0.3,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,100 Nodes & 0.3 Density
 1447,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.3 Density
 1448,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,100 Nodes & 0.3 Density
@@ -1457,9 +1457,9 @@
 1455,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1456,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1457,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
-1458,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,200 Nodes & 0.3 Density
-1459,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.3 Density
-1460,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,200 Nodes & 0.3 Density
+1458,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1459,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1460,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,200 Nodes & 0.3 Density
 1461,200,0.3,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,200 Nodes & 0.3 Density
 1462,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.3 Density
 1463,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,200 Nodes & 0.3 Density
@@ -1472,9 +1472,9 @@
 1470,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,canberra_adjacency,False,canberra_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1471,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1472,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,canberra_adjacency,True,canberra_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
-1473,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,canberra_adjacency,False,canberra_adjacency + ChungLu,300 Nodes & 0.3 Density
-1474,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.3 Density
-1475,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,canberra_adjacency,True,canberra_adjacency + ChungLu,300 Nodes & 0.3 Density
+1473,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,canberra_adjacency,False,canberra_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1474,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1475,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,canberra_adjacency,True,canberra_adjacency + Chung-Lu,300 Nodes & 0.3 Density
 1476,300,0.3,H0: Identical Graphs,0.0,50,LRA,canberra_adjacency,False,canberra_adjacency + LRA,300 Nodes & 0.3 Density
 1477,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.3 Density
 1478,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,canberra_adjacency,True,canberra_adjacency + LRA,300 Nodes & 0.3 Density
@@ -1487,9 +1487,9 @@
 1485,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1486,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
 1487,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.1 Density
-1488,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,100 Nodes & 0.1 Density
-1489,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.1 Density
-1490,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.1 Density
+1488,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1489,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.1 Density
+1490,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.1 Density
 1491,100,0.1,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,100 Nodes & 0.1 Density
 1492,100,0.1,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.1 Density
 1493,100,0.1,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.1 Density
@@ -1502,9 +1502,9 @@
 1500,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1501,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
 1502,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.1 Density
-1503,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,200 Nodes & 0.1 Density
-1504,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.1 Density
-1505,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.1 Density
+1503,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1504,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.1 Density
+1505,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.1 Density
 1506,200,0.1,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,200 Nodes & 0.1 Density
 1507,200,0.1,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.1 Density
 1508,200,0.1,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.1 Density
@@ -1517,9 +1517,9 @@
 1515,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1516,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
 1517,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.1 Density
-1518,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,300 Nodes & 0.1 Density
-1519,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.1 Density
-1520,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.1 Density
+1518,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1519,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.1 Density
+1520,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.1 Density
 1521,300,0.1,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,300 Nodes & 0.1 Density
 1522,300,0.1,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.1 Density
 1523,300,0.1,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.1 Density
@@ -1532,9 +1532,9 @@
 1530,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1531,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
 1532,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.2 Density
-1533,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,100 Nodes & 0.2 Density
-1534,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.2 Density
-1535,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.2 Density
+1533,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1534,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.2 Density
+1535,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.2 Density
 1536,100,0.2,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,100 Nodes & 0.2 Density
 1537,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.2 Density
 1538,100,0.2,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.2 Density
@@ -1547,9 +1547,9 @@
 1545,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1546,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
 1547,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.2 Density
-1548,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,200 Nodes & 0.2 Density
-1549,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.2 Density
-1550,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.2 Density
+1548,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1549,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.2 Density
+1550,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.2 Density
 1551,200,0.2,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,200 Nodes & 0.2 Density
 1552,200,0.2,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.2 Density
 1553,200,0.2,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.2 Density
@@ -1562,9 +1562,9 @@
 1560,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1561,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
 1562,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.2 Density
-1563,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,300 Nodes & 0.2 Density
-1564,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.2 Density
-1565,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.2 Density
+1563,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1564,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.2 Density
+1565,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.2 Density
 1566,300,0.2,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,300 Nodes & 0.2 Density
 1567,300,0.2,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.2 Density
 1568,300,0.2,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.2 Density
@@ -1577,9 +1577,9 @@
 1575,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1576,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
 1577,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,100 Nodes & 0.3 Density
-1578,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,100 Nodes & 0.3 Density
-1579,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.3 Density
-1580,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,100 Nodes & 0.3 Density
+1578,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1579,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.3 Density
+1580,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,100 Nodes & 0.3 Density
 1581,100,0.3,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,100 Nodes & 0.3 Density
 1582,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.3 Density
 1583,100,0.3,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,100 Nodes & 0.3 Density
@@ -1592,9 +1592,9 @@
 1590,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1591,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
 1592,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,200 Nodes & 0.3 Density
-1593,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,200 Nodes & 0.3 Density
-1594,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.3 Density
-1595,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,200 Nodes & 0.3 Density
+1593,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1594,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.3 Density
+1595,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,200 Nodes & 0.3 Density
 1596,200,0.3,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,200 Nodes & 0.3 Density
 1597,200,0.3,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.3 Density
 1598,200,0.3,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,200 Nodes & 0.3 Density
@@ -1607,9 +1607,9 @@
 1605,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,jaccard_adjacency,False,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1606,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
 1607,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,jaccard_adjacency,True,jaccard_adjacency + Maximum Entropy,300 Nodes & 0.3 Density
-1608,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,jaccard_adjacency,False,jaccard_adjacency + ChungLu,300 Nodes & 0.3 Density
-1609,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.3 Density
-1610,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,jaccard_adjacency,True,jaccard_adjacency + ChungLu,300 Nodes & 0.3 Density
+1608,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,jaccard_adjacency,False,jaccard_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1609,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.3 Density
+1610,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,jaccard_adjacency,True,jaccard_adjacency + Chung-Lu,300 Nodes & 0.3 Density
 1611,300,0.3,H0: Identical Graphs,0.0,50,LRA,jaccard_adjacency,False,jaccard_adjacency + LRA,300 Nodes & 0.3 Density
 1612,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.3 Density
 1613,300,0.3,H2: Density Lowered by 50%,0.0,50,LRA,jaccard_adjacency,True,jaccard_adjacency + LRA,300 Nodes & 0.3 Density
@@ -1622,9 +1622,9 @@
 1620,100,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,100 Nodes & 0.1 Density
 1621,100,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.1 Density
 1622,100,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.1 Density
-1623,100,0.1,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,100 Nodes & 0.1 Density
-1624,100,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.1 Density
-1625,100,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.1 Density
+1623,100,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,100 Nodes & 0.1 Density
+1624,100,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.1 Density
+1625,100,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.1 Density
 1626,100,0.1,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.1 Density
 1627,100,0.1,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.1 Density
 1628,100,0.1,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.1 Density
@@ -1637,9 +1637,9 @@
 1635,200,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,200 Nodes & 0.1 Density
 1636,200,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.1 Density
 1637,200,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.1 Density
-1638,200,0.1,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,200 Nodes & 0.1 Density
-1639,200,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.1 Density
-1640,200,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.1 Density
+1638,200,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,200 Nodes & 0.1 Density
+1639,200,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.1 Density
+1640,200,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.1 Density
 1641,200,0.1,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,200 Nodes & 0.1 Density
 1642,200,0.1,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.1 Density
 1643,200,0.1,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.1 Density
@@ -1652,9 +1652,9 @@
 1650,300,0.1,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,300 Nodes & 0.1 Density
 1651,300,0.1,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.1 Density
 1652,300,0.1,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.1 Density
-1653,300,0.1,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,300 Nodes & 0.1 Density
-1654,300,0.1,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.1 Density
-1655,300,0.1,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.1 Density
+1653,300,0.1,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,300 Nodes & 0.1 Density
+1654,300,0.1,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.1 Density
+1655,300,0.1,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.1 Density
 1656,300,0.1,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.1 Density
 1657,300,0.1,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.1 Density
 1658,300,0.1,H2: Density Lowered by 50%,10.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.1 Density
@@ -1667,9 +1667,9 @@
 1665,100,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,100 Nodes & 0.2 Density
 1666,100,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.2 Density
 1667,100,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.2 Density
-1668,100,0.2,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,100 Nodes & 0.2 Density
-1669,100,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.2 Density
-1670,100,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.2 Density
+1668,100,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,100 Nodes & 0.2 Density
+1669,100,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.2 Density
+1670,100,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.2 Density
 1671,100,0.2,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.2 Density
 1672,100,0.2,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.2 Density
 1673,100,0.2,H2: Density Lowered by 50%,6.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.2 Density
@@ -1682,9 +1682,9 @@
 1680,200,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,200 Nodes & 0.2 Density
 1681,200,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.2 Density
 1682,200,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.2 Density
-1683,200,0.2,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,200 Nodes & 0.2 Density
-1684,200,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.2 Density
-1685,200,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.2 Density
+1683,200,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,200 Nodes & 0.2 Density
+1684,200,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.2 Density
+1685,200,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.2 Density
 1686,200,0.2,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,200 Nodes & 0.2 Density
 1687,200,0.2,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
 1688,200,0.2,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.2 Density
@@ -1697,9 +1697,9 @@
 1695,300,0.2,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,300 Nodes & 0.2 Density
 1696,300,0.2,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.2 Density
 1697,300,0.2,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.2 Density
-1698,300,0.2,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,300 Nodes & 0.2 Density
-1699,300,0.2,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.2 Density
-1700,300,0.2,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.2 Density
+1698,300,0.2,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,300 Nodes & 0.2 Density
+1699,300,0.2,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.2 Density
+1700,300,0.2,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.2 Density
 1701,300,0.2,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.2 Density
 1702,300,0.2,H1: Density Lowered by 25%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.2 Density
 1703,300,0.2,H2: Density Lowered by 50%,4.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.2 Density
@@ -1712,9 +1712,9 @@
 1710,100,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,100 Nodes & 0.3 Density
 1711,100,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.3 Density
 1712,100,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,100 Nodes & 0.3 Density
-1713,100,0.3,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,100 Nodes & 0.3 Density
-1714,100,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.3 Density
-1715,100,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,100 Nodes & 0.3 Density
+1713,100,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,100 Nodes & 0.3 Density
+1714,100,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.3 Density
+1715,100,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,100 Nodes & 0.3 Density
 1716,100,0.3,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,100 Nodes & 0.3 Density
 1717,100,0.3,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.3 Density
 1718,100,0.3,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,100 Nodes & 0.3 Density
@@ -1727,9 +1727,9 @@
 1725,200,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,200 Nodes & 0.3 Density
 1726,200,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.3 Density
 1727,200,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,200 Nodes & 0.3 Density
-1728,200,0.3,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,200 Nodes & 0.3 Density
-1729,200,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.3 Density
-1730,200,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,200 Nodes & 0.3 Density
+1728,200,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,200 Nodes & 0.3 Density
+1729,200,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.3 Density
+1730,200,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,200 Nodes & 0.3 Density
 1731,200,0.3,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,200 Nodes & 0.3 Density
 1732,200,0.3,H1: Density Lowered by 25%,4.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.3 Density
 1733,200,0.3,H2: Density Lowered by 50%,10.0,50,LRA,nlsd,True,nlsd + LRA,200 Nodes & 0.3 Density
@@ -1742,9 +1742,9 @@
 1740,300,0.3,H0: Identical Graphs,0.0,50,Maximum Entropy,nlsd,False,nlsd + Maximum Entropy,300 Nodes & 0.3 Density
 1741,300,0.3,H1: Density Lowered by 25%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.3 Density
 1742,300,0.3,H2: Density Lowered by 50%,0.0,50,Maximum Entropy,nlsd,True,nlsd + Maximum Entropy,300 Nodes & 0.3 Density
-1743,300,0.3,H0: Identical Graphs,0.0,50,ChungLu,nlsd,False,nlsd + ChungLu,300 Nodes & 0.3 Density
-1744,300,0.3,H1: Density Lowered by 25%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.3 Density
-1745,300,0.3,H2: Density Lowered by 50%,0.0,50,ChungLu,nlsd,True,nlsd + ChungLu,300 Nodes & 0.3 Density
+1743,300,0.3,H0: Identical Graphs,0.0,50,Chung-Lu,nlsd,False,nlsd + Chung-Lu,300 Nodes & 0.3 Density
+1744,300,0.3,H1: Density Lowered by 25%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.3 Density
+1745,300,0.3,H2: Density Lowered by 50%,0.0,50,Chung-Lu,nlsd,True,nlsd + Chung-Lu,300 Nodes & 0.3 Density
 1746,300,0.3,H0: Identical Graphs,0.0,50,LRA,nlsd,False,nlsd + LRA,300 Nodes & 0.3 Density
 1747,300,0.3,H1: Density Lowered by 25%,0.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.3 Density
 1748,300,0.3,H2: Density Lowered by 50%,2.0,50,LRA,nlsd,True,nlsd + LRA,300 Nodes & 0.3 Density
