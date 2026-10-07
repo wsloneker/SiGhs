@@ -2,7 +2,7 @@ import numpy as np
 from .Formatter import Formatter
 from .Helper import Helper
 from .RandomSubnetwork import RandomSubnetwork
-
+# from https://github.com/hbj153/normlap/tree/master/normlap
 
 class RandomNetwork:
     @staticmethod

@@ -255,9 +255,7 @@ class SiGhs():
         return gr
     def networkx2adj(self, g):
         '''
-            Convert networkx graph to an adjacency matrix representing a graph. It will be an array of size (num_nodes, num_nodes).
-            If value at position (i, j) is zero, there is no edge between points i and j. If the value is a positive value, it suggest
-            there is an edge between these points. The weight will be denoted by the value -- all values will be one if the graph is unweighted.
+            Convert networkx graph to an adjacency matrix representing a graph. It will be an array of size (num_nodes, num_nodes). If value at position (i, j) is zero, there is no edge between points i and j. If the value is a positive value, it suggest there is an edge between these points. The weight will be denoted by the value -- all values will be one if the graph is unweighted.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -269,8 +267,7 @@ class SiGhs():
         return adj
     def networkx2adjuw(self, g):
         '''
-            Convert networkx graph to an adjacency matrix without representing edge weights (as relevent). It will be an array of size (num_nodes, 
-            num_nodes). If value at position (i, j) is zero, there is no edge between points i and j. One denotes this edge exists.
+            Convert networkx graph to an adjacency matrix without representing edge weights (as relevent). It will be an array of size (num_nodes, num_nodes). If value at position (i, j) is zero, there is no edge between points i and j. One denotes this edge exists.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -475,8 +472,7 @@ class SiGhs():
         return uniq1_ei, uniq2_ei
     def unaligned_graph(self):
         '''
-            Create graph with no known correspondance; edges will be not denoted in a specific color to indicate whether they are unique
-            to a given graph as there isn't a known node correspondance.
+            Create graph with no known correspondance; edges will be not denoted in a specific color to indicate whether they are unique to a given graph as there isn't a known node correspondance.
         '''
         el1 = self.networkx2adjuw(self.graph1)
         el2 = self.networkx2adjuw(self.graph2)

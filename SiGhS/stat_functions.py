@@ -22,8 +22,7 @@ class basic_spectral_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -42,10 +41,7 @@ class basic_spectral_difference():
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -98,8 +94,7 @@ class laplacian_spectral_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -118,10 +113,7 @@ class laplacian_spectral_difference():
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -183,8 +175,7 @@ class snlaplacian_spectral_difference():
         # https://www.sciencedirect.com/science/article/pii/S0031320308000927?via%3Dihub --> use Laplacian
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -203,10 +194,7 @@ class snlaplacian_spectral_difference():
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -292,8 +280,7 @@ class averagepath_difference():
         return round(total_path_length / (n * (n - 1)), 2)
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -313,10 +300,7 @@ class averagepath_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
@@ -419,8 +403,7 @@ class manhattan_adjacency_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -440,10 +423,7 @@ class manhattan_adjacency_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
@@ -470,8 +450,7 @@ class canberra_adjacency_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -491,10 +470,7 @@ class canberra_adjacency_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
@@ -522,8 +498,7 @@ class jaccard_adjacency_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -543,10 +518,7 @@ class jaccard_adjacency_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
@@ -574,8 +546,7 @@ class euclidean_adjacency_difference():
         '''
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -595,10 +566,7 @@ class euclidean_adjacency_difference():
         return np.array([l1, l2, w])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((g.number_of_nodes(), g.number_of_nodes()))
@@ -680,8 +648,7 @@ class deltacon_difference():
         return S
     def networkx2ei(self, g):
         '''
-            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected
-            if they are in different rows but the same column.
+            Convert a graph in networkx format to an edge index of shape (2, number_of_edges) where two points would be connected if they are in different rows but the same column.
         '''
         ei = [e for e in g.edges]
         l1 = []
@@ -700,10 +667,7 @@ class deltacon_difference():
         return np.array([l1, l2, ws])
     def networkx2adj(self, g):
         '''
-            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes).
-            A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by
-            a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted  
-            network.
+            Convert a graph in the networkx format to an adjacency matrix of size (number_of_nodes x number_of_nodes). A zero value in spot (i, j) indicates an edge doesn't exist between nodes i and j. When an edge exists, it will be denoted by a positive value in spot (i, j). This value will either be the weight (in a weighted network) or one in the case of an unweighted network.
         '''
         arr = self.networkx2ei(g)
         adj = np.zeros((self.num_nodes, self.num_nodes))
@@ -741,8 +705,7 @@ class deltacon_difference():
         return sim
     def graph_difference(self, graph1, graph2):
         '''
-            To calculate difference, we subtract the similarity from one as the similarity may take a value on the zero to one range.
-            The closer to one, the more different these two graphs will be. The closer to zero, the more similar.
+            To calculate difference, we subtract the similarity from one as the similarity may take a value on the zero to one range. The closer to one, the more different these two graphs will be. The closer to zero, the more similar.
         '''
         self.num_nodes = max(graph1.number_of_nodes(), graph2.number_of_nodes())
         diff = 1 - self.Similarity(graph1, graph2)
@@ -751,24 +714,28 @@ class deltacon_difference():
 class nlsd_difference():
     def __init__(self): 
         super(nlsd_difference, self).__init__()
+        '''
+            This function calculates the NetLSD difference between two graphs.
+        '''
     def graph_difference(self, g1, g2):
+        '''
+            Calculate the difference betwen the graphs.
+        '''
         desc1 = netlsd.heat(g1) # compute the signature
         desc2 = netlsd.heat(g2)
-        distance = netlsd.compare(desc1, desc2) # compare the signatures using l2 distance
+        distance = netlsd.compare(desc1, desc2) # compare the signatures using l2 distance to find the difference
         return distance
 
 class network_portrait_divergence():
     def __init__(self, weighted=True): 
         super(network_portrait_divergence, self).__init__()
         '''
-            This graph calculates the Network Portrait Divergence between two graphs, a method of judging the difference between two graphs 
-            without requiring a known node mapping. This divergence can take into account whether a graph is weighted or unweighted; the graphs
-            are assumed to be weighted unless specified.
+            This function calculates the Network Portrait Divergence between two graphs, a method of judging the difference between two graphs without requiring a known node mapping. This divergence can take into account whether a graph is weighted or unweighted; the graphs are assumed to be weighted unless specified.
         '''
         self.weighted = weighted
     def portrait(self, graph):
-        """Return matrix B where B[i,j] is the number of starting nodes in graph
-        with j nodes in shell i.
+        """
+        Return matrix B where B[i,j] is the number of starting nodes in graph with j nodes in shell i.
         
         If this function is too slow, consider portrait_cpp() instead.
         """
@@ -812,10 +779,8 @@ class network_portrait_divergence():
         return B[:max_path+1,:]
     
     def weighted_portrait(self, G, paths=None, binedges=None):
-        """Compute weighted portrait of G, using Dijkstra's algorithm for finding
-        shortest paths. G is a networkx object.
-        Return matrix B where B[i,j] is the number of starting nodes in graph with
-        j nodes at distance d_i <  d < d_{i+1}.
+        """Compute weighted portrait of G, using Dijkstra's algorithm for finding shortest paths. G is a networkx object.
+        Return matrix B where B[i,j] is the number of starting nodes in graph with j nodes at distance d_i <  d < d_{i+1}.
         """
         # all pairs path lengths
         if paths is None:
@@ -849,8 +814,8 @@ class network_portrait_divergence():
         return unique_path_lengths
     
     def pad_portraits_to_same_size(self, B1, B2):
-        """Make sure that two matrices are padded with zeros and/or trimmed of
-        zeros to be the same dimensions.
+        """
+        Make sure that two matrices are padded with zeros and/or trimmed of zeros to be the same dimensions.
         """
         ns,ms = B1.shape
         nl,ml = B2.shape
@@ -867,8 +832,7 @@ class network_portrait_divergence():
         return BigB1, BigB2
     
     def _graph_or_portrait(self, X):
-        """Check if X is a nx (di)graph. If it is, get its portrait. Otherwise
-        assume it's a portrait and just return it.
+        """Check if X is a nx (di)graph. If it is, get its portrait. Otherwise assume it's a portrait and just return it.
         """
         if isinstance(X, (nx.Graph, nx.DiGraph)):
             return portrait(X)

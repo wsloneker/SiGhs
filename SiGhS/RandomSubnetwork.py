@@ -3,7 +3,7 @@ from .Formatter import Formatter
 import random
 import numpy as np
 
-
+# from https://github.com/hbj153/normlap/tree/master/normlap
 class RandomSubnetwork:
 
     def optimize_alpha(G0dict0, G1dict0, iters=1000, probeNode=0):
