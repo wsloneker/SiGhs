@@ -25,7 +25,7 @@ warnings.simplefilter('ignore')
 class SiGhs():
     def __init__(self, g1, g2, p_calc='simple', import_node=False, sim=10**3, 
                     nn1='unknown', nn2='unknown', undirected1=True, undirected2=True, 
-                    compart_model='MaximumEntropy', metric_calculation=network_portrait_divergence(weighted=True), 
+                    compart_model='ChungLu', metric_calculation=network_portrait_divergence(weighted=True), 
                     chosen_metric='Weighted Network Portrait Divergence', weight1=False, weight2=False, 
                     aligned_nodes=True, convert=dict(), file_name='', bootstrap=False, return_graphs=True, 
                     sig_level=0.05, ty='bokeh', qualitative=False): 
