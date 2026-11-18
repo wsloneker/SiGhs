@@ -1,0 +1,49 @@
+Metadata-Version: 2.4
+Name: SiGhs
+Version: 0.0.1
+Summary: A package for determining whether the difference between two graphs are significant
+Home-page: https://github.com/wsloneker/SiGhs
+Author: WhitneySloneker
+Author-email: whitney_sloneker@brown.edu
+License: >=3.13.5
+Description-Content-Type: text/markdown
+Requires-Dist: bokeh>=3.1.6
+Requires-Dist: chromedriver>=2.24.1
+Requires-Dist: geckodriver_autoinstaller>=0.1.0
+Requires-Dist: graphviz>=0.21
+Requires-Dist: igraph>=1.0.0
+Requires-Dist: iqplot>=0.3.7
+Requires-Dist: joblib>=1.4.2
+Requires-Dist: matplotlib>=3.10.0
+Requires-Dist: netlsd>=1.0.2
+Requires-Dist: networkx>=3.10.0
+Requires-Dist: numba>=0.62.1
+Requires-Dist: numpy>=2.1.3
+Requires-Dist: pandas>=2.2.3
+Requires-Dist: pydot>=4.0.1
+Requires-Dist: torch>=2.9.0
+Requires-Dist: tqdm>=4.67.1
+Requires-Dist: scipy>=1.16.3
+Requires-Dist: seaborn>=0.13.2
+Requires-Dist: selenium>=3.02
+Requires-Dist: selenium_chrome>=0.0.29
+Requires-Dist: selenium_firefox>=2.0.8
+Requires-Dist: webdriver-manager>=4.0.2
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: summary
+
+# SiGhs
+
+We present SiGhs (SIgnificance of GrapH DifferenceS), a pipeline that allows users to determine whether the difference between two input networks is significant. Users are able to incorporate their own difference metrics, with Bagrow & Bollt's difference method [Network Portrait Divergence](https://appliednetsci.springeropen.com/articles/10.1007/s41109-019-0156-x) as the default, as this is a method that does not require node correspondence and has the most consistently high power and low false positive rates of metrics tested on graphs considered.
+
+We take advantage of the non-parametric randomization test to determine the significance: determining whether the difference between the input networks is larger than (1 - n)% of differences between randomized networks where n is the chosen significance level (i. e. 0.05). We allow users to chose from a set of configuration models to randomize graphs (Chung-Lu, LRA, Stubmatching, Curveball, and Maximum Entropy based methods). The default randomization method chosen is Chung-Lu, as this method has the best tradeoff on power and false positive rates on our experiments.
+
+Currently, this implementation focuses on undirected, unweighted graphs.
+
+This work has been accepted to the Asilomar Conference on Signals, Systems, and Computers.
