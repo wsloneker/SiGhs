@@ -12,3 +12,11 @@ To install this package please visit [SiGhS](https://pypi.org/project/SiGhS) or 
 ```python
 pip install SiGhS
 ```
+
+To determine whether your graphs G1 and G2 are significantly different, run the following:
+```python
+s = SiGhs(g1, g1)
+res = s.results()
+pval = res[0]
+difference = res[1]
+```
