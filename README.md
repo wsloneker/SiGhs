@@ -9,3 +9,6 @@ Currently, this implementation focuses on undirected, unweighted graphs.
 This work has been accepted to the Asilomar Conference on Signals, Systems, and Computers.
 
 To install this package please visit [SiGhS](https://pypi.org/project/SiGhS) or use the following command:
+```python
+pip install SiGhS
+```
