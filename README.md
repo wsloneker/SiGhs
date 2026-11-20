@@ -13,10 +13,11 @@ To install this package please visit [SiGhS](https://pypi.org/project/SiGhS) or 
 pip install SiGhS
 ```
 
-To determine whether your graphs G1 and G2 are significantly different, run the following:
+To determine whether your graphs G1 and G2 in networkx format are significantly different, run the following:
 ```python
-s = SiGhs(g1, g1)
+s = SiGhs(G1, G2)
 res = s.results()
 pval = res[0]
 difference = res[1]
 ```
+The returned value pval will indicate significance.
