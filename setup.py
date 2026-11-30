@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="SiGhs",
-    version="0.0.3",
+    version="0.0.6",
     author="WhitneySloneker",
     author_email="whitney_sloneker@brown.edu",
     packages=["SiGhs"],
