@@ -8,13 +8,14 @@ Currently, this implementation focuses on undirected, unweighted graphs.
 
 This work has been accepted to the Asilomar Conference on Signals, Systems, and Computers.
 
-To install this package please visit [SiGhS](https://pypi.org/project/SiGhS) or use the following command:
+To install this package please visit [SiGhS]([https://pypi.org/project/SiGhS](https://pypi.org/project/SiGhs/)) or use the following command:
 ```python
-pip install SiGhS
+pip install SiGhs
 ```
 
 To determine whether your graphs G1 and G2 in networkx format are significantly different, run the following:
 ```python
+from SiGhs import SiGhs
 s = SiGhs(G1, G2)
 res = s.results()
 pval = res[0]
