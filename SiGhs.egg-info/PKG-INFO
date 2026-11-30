@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: SiGhs
-Version: 0.0.1
+Version: 0.0.2
 Summary: A package for determining whether the difference between two graphs are significant
 Home-page: https://github.com/wsloneker/SiGhs
 Author: WhitneySloneker
@@ -16,7 +16,7 @@ Requires-Dist: iqplot>=0.3.7
 Requires-Dist: joblib>=1.4.2
 Requires-Dist: matplotlib>=3.10.0
 Requires-Dist: netlsd>=1.0.2
-Requires-Dist: networkx>=3.10.0
+Requires-Dist: networkx>=3.7.0
 Requires-Dist: numba>=0.62.1
 Requires-Dist: numpy>=2.1.3
 Requires-Dist: pandas>=2.2.3
@@ -47,3 +47,17 @@ We take advantage of the non-parametric randomization test to determine the sign
 Currently, this implementation focuses on undirected, unweighted graphs.
 
 This work has been accepted to the Asilomar Conference on Signals, Systems, and Computers.
+
+To install this package please visit [SiGhS](https://pypi.org/project/SiGhS) or use the following command:
+```python
+pip install SiGhS
+```
+
+To determine whether your graphs G1 and G2 in networkx format are significantly different, run the following:
+```python
+s = SiGhs(G1, G2)
+res = s.results()
+pval = res[0]
+difference = res[1]
+```
+The returned value pval will indicate significance.
