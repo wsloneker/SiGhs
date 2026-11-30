@@ -10,7 +10,7 @@ This work has been accepted to the Asilomar Conference on Signals, Systems, and 
 
 To install this package please visit [the PyPi installation page](https://pypi.org/project/SiGhs/) or use the following command:
 ```python
-pip install SiGhs
+pip install SiGhS
 ```
 
 To determine whether your graphs G1 and G2 in networkx format are significantly different, run the following:
