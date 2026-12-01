@@ -8,7 +8,7 @@ Currently, this implementation focuses on undirected, unweighted graphs.
 
 This work has been accepted to the Asilomar Conference on Signals, Systems, and Computers.
 
-To install this package please visit [the PyPi installation page](https://pypi.org/project/SiGhs/) or use the following command:
+To install this package please visit [the PyPi installation page](https://pypi.org/project/SiGhs/), [GitHub Page](https://github.com/wsloneker/SiGhs), or use the following command:
 ```python
 pip install SiGhS
 ```
